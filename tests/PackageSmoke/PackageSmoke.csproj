@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    A program that references the PythonWasm2Cs package as a consumer does, from the .nupkg that
+    `dotnet pack` wrote to artifacts/ (nuget.config), and runs Python on it. scripts/package-smoke.sh
+    runs it under the JIT and as a NativeAOT binary. Not in the solution: it builds only after a pack.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <NoWarn>$(NoWarn);CS8981</NoWarn>
+    <!-- A folder of its own, so that a package packed again under the same version is read again. -->
+    <RestorePackagesPath>$(MSBuildThisFileDirectory)../../.cache/package-smoke/packages</RestorePackagesPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Shared/Host.cs" Link="Host.cs" />
+    <PackageReference Include="PythonWasm2Cs" Version="$(PythonWasm2CsVersion)" />
+  </ItemGroup>
+</Project>

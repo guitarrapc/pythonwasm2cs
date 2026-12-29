@@ -4,5 +4,5 @@ obj/
 .vs/
 .idea/
 artifacts/
-# downloaded by scripts/gen-python.sh (src/PythonWasm2Cs/Generated, its output, is committed)
+# downloads, the guard helper, ReadyToRun images and the package smoke test (src/PythonWasm2Cs/Generated is committed)
 .cache/

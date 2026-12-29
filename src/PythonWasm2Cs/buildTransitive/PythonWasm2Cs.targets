@@ -1,0 +1,27 @@
+<Project>
+  <!--
+    NativeAOT: link wasm2cs's guard helper into the binary, so that a fault in the interpreter's
+    guarded memory becomes a trap in a single file. The JIT loads
+    runtimes/<rid>/native/libwasm2cs_guard.so (Linux) or libwasm2cs_guard.dylib (macOS). Windows
+    needs no helper: Wasm2Cs.Runtime installs a vectored exception handler of its own.
+  -->
+  <Target Name="PythonWasm2CsLinkGuard" BeforeTargets="SetupProperties;SetupOSSpecificProps" Condition="'$(PublishAot)' == 'true' And !$(RuntimeIdentifier.StartsWith('win'))">
+    <PropertyGroup>
+      <PythonWasm2CsGuardLib>$(MSBuildThisFileDirectory)../runtimes/$(RuntimeIdentifier)/native/libwasm2cs_guard.a</PythonWasm2CsGuardLib>
+    </PropertyGroup>
+    <Warning Condition="!Exists('$(PythonWasm2CsGuardLib)')" Text="PythonWasm2Cs carries no guard helper for $(RuntimeIdentifier): a fault in the interpreter's memory will end the process instead of trapping" />
+    <ItemGroup Condition="Exists('$(PythonWasm2CsGuardLib)')">
+      <DirectPInvoke Include="wasm2cs_guard" />
+      <NativeLibrary Include="$(PythonWasm2CsGuardLib)" />
+    </ItemGroup>
+  </Target>
+  <!--
+    The helper is linked into the NativeAOT binary, so the shared library and the archive are not
+    copied next to it: publish gives the binary alone.
+  -->
+  <Target Name="PythonWasm2CsDropGuardFiles" AfterTargets="ComputeResolvedFilesToPublishList" Condition="'$(PublishAot)' == 'true' And !$(RuntimeIdentifier.StartsWith('win'))">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(Filename)' == 'libwasm2cs_guard'" />
+    </ItemGroup>
+  </Target>
+</Project>

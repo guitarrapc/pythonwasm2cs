@@ -8,13 +8,100 @@
   <PropertyGroup>
     <RootNamespace>PythonWasm2Cs</RootNamespace>
     <Optimize>true</Optimize>
-    <NoWarn>$(NoWarn);CS8981</NoWarn>
+    <NoWarn>$(NoWarn);CS8981;NU5100</NoWarn>
     <IsAotCompatible>true</IsAotCompatible>
   </PropertyGroup>
+
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <PackageId>PythonWasm2Cs</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>guitarrapc</Authors>
+    <Description>CPython 3.14 as goccy/python-wasm builds it for WebAssembly, translated into C# by wasm2cs, with its standard library, the Wasm2Cs.Runtime it runs on and a WASI preview1 implementation (Wasm2Cs.Wasi) that gives the interpreter nothing of the host unless configured.</Description>
+    <!-- CPython's license stack (LICENSE). What else the interpreter carries: THIRD-PARTY.md, licenses/. -->
+    <PackageLicenseExpression>Python-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/guitarrapc/pythonwasm2cs</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>python;cpython;webassembly;wasm2cs</PackageTags>
+    <!-- Wasm2Cs.Runtime goes into the package next to this assembly (see IncludeWasm2CsRuntime). -->
+    <TargetsForTfmSpecificBuildOutput>$(TargetsForTfmSpecificBuildOutput);IncludeWasm2CsRuntime</TargetsForTfmSpecificBuildOutput>
+  </PropertyGroup>
+
   <ItemGroup>
-    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Runtime/Wasm2Cs.Runtime.csproj" />
-    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Wasi/Wasm2Cs.Wasi.csproj" />
+    <!--
+      wasm2cs is not a package: its runtime and WASI implementation ship inside this one, so a
+      consumer references PythonWasm2Cs alone and gets the runtime the interpreter was generated
+      against and the WasiPreview1 that PythonModule.WasiImports (made by gen-python.sh with
+      wasm2cs's wasi option) forwards to. A project that references this one from source
+      references the two wasm2cs projects itself.
+    -->
+    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Runtime/Wasm2Cs.Runtime.csproj" PrivateAssets="all" />
+    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Wasi/Wasm2Cs.Wasi.csproj" PrivateAssets="all" />
     <EmbeddedResource Include="Generated/PythonModule.data.deflate" LogicalName="PythonModule.data.deflate" />
     <EmbeddedResource Include="stdlib.zip" LogicalName="PythonWasm2Cs.stdlib.zip" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <!-- CPython's license and the notices of what the interpreter carries (THIRD-PARTY.md,
+         licenses/), which go with every copy of it. -->
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE-MIT" Pack="true" PackagePath="/" />
+    <None Include="../../THIRD-PARTY.md" Pack="true" PackagePath="/" />
+    <None Include="../../licenses/**/*" Pack="true" PackagePath="licenses" />
+    <!-- wasm2cs's guard helper per RID (scripts/build-guard.sh), and the targets that link it into a
+         NativeAOT binary. -->
+    <None Include="../../.cache/guard/linux-x64/libwasm2cs_guard.*" Pack="true" PackagePath="runtimes/linux-x64/native/" />
+    <None Include="../../.cache/guard/linux-arm64/libwasm2cs_guard.*" Pack="true" PackagePath="runtimes/linux-arm64/native/" />
+    <None Include="../../.cache/guard/osx-arm64/libwasm2cs_guard.*" Pack="true" PackagePath="runtimes/osx-arm64/native/" />
+    <None Include="../../.cache/guard/osx-x64/libwasm2cs_guard.*" Pack="true" PackagePath="runtimes/osx-x64/native/" />
+    <None Include="buildTransitive/PythonWasm2Cs.targets" Pack="true" PackagePath="buildTransitive/" />
+  </ItemGroup>
+
+  <!--
+    With ReadyToRunDir (set by CI after ReadyToRun publishes), the package also carries the
+    ReadyToRun images compiled in ReadyToRunDir/<rid> for each RID of ReadyToRunRids, in
+    runtimes/<rid>/lib/net11.0. An app on such a RID (a RID-less one too: its deps.json lists
+    the asset and the host picks it by RID) then starts from native code under the JIT
+    (dotnet run, dotnet test, an embedding host) instead of compiling the interpreter's 10,000
+    methods first. Every other platform gets the IL in lib/net11.0: CoreCLR refuses another
+    RID's image outright. NativeAOT compiles the IL either way.
+  -->
+  <PropertyGroup>
+    <ReadyToRunRids Condition="'$(ReadyToRunRids)' == ''">linux-x64;linux-arm64</ReadyToRunRids>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(ReadyToRunDir)' != ''">
+    <ReadyToRunRid Include="$(ReadyToRunRids)">
+      <Pack>true</Pack>
+      <PackagePath>runtimes/%(Identity)/lib/$(TargetFramework)/</PackagePath>
+    </ReadyToRunRid>
+    <!-- A RID's lib folder replaces lib/ whole, so the runtime goes there too. -->
+    <None Include="@(ReadyToRunRid->'$(ReadyToRunDir)/%(Identity)/PythonWasm2Cs.dll')" />
+    <None Include="@(ReadyToRunRid->'$(ReadyToRunDir)/%(Identity)/Wasm2Cs.Runtime.dll')" />
+    <None Include="@(ReadyToRunRid->'$(ReadyToRunDir)/%(Identity)/Wasm2Cs.Wasi.dll')" />
+  </ItemGroup>
+  <!--
+    The package's three assemblies form one ReadyToRun version bubble (crossgen2 inputbubble), so
+    the interpreter's code inlines Wasm2Cs.Runtime's helpers as NativeAOT does: across a bubble's
+    edge crossgen2 inlines nothing. They ship and load together from one package folder, which a
+    bubble needs.
+  -->
+  <Target Name="PythonWasm2CsReadyToRunBubble" AfterTargets="_PrepareForReadyToRunCompilation" BeforeTargets="_CreateR2RImages">
+    <ItemGroup>
+      <_PythonWasm2CsBubble Include="@(_ReadyToRunCompileList)" Condition="'%(Filename)' == 'PythonWasm2Cs' Or '%(Filename)' == 'Wasm2Cs.Runtime' Or '%(Filename)' == 'Wasm2Cs.Wasi'" />
+    </ItemGroup>
+    <Error Condition="'@(_PythonWasm2CsBubble->Count())' != '3'" Text="The ReadyToRun bubble needs the package's 3 assemblies, found: @(_PythonWasm2CsBubble->'%(Filename)')" />
+    <PropertyGroup>
+      <PublishReadyToRunCrossgen2ExtraArgs>$(PublishReadyToRunCrossgen2ExtraArgs);--inputbubble;@(_PythonWasm2CsBubble->'--inputbubbleref:%(FullPath)')</PublishReadyToRunCrossgen2ExtraArgs>
+    </PropertyGroup>
+  </Target>
+  <Target Name="CheckReadyToRunInterpreter" BeforeTargets="GenerateNuspec" Condition="'$(ReadyToRunDir)' != ''">
+    <Error Condition="!Exists('$(ReadyToRunDir)/%(ReadyToRunRid.Identity)/PythonWasm2Cs.dll') Or !Exists('$(ReadyToRunDir)/%(ReadyToRunRid.Identity)/Wasm2Cs.Runtime.dll') Or !Exists('$(ReadyToRunDir)/%(ReadyToRunRid.Identity)/Wasm2Cs.Wasi.dll')" Text="No ReadyToRun interpreter for %(ReadyToRunRid.Identity) in $(ReadyToRunDir)/%(ReadyToRunRid.Identity)" />
+  </Target>
+
+  <Target Name="IncludeWasm2CsRuntime" DependsOnTargets="ResolveReferences">
+    <ItemGroup>
+      <BuildOutputInPackage Include="@(ReferenceCopyLocalPaths)" Condition="'%(ReferenceCopyLocalPaths.ReferenceSourceTarget)' == 'ProjectReference' And ('%(ReferenceCopyLocalPaths.Extension)' == '.dll' Or '%(ReferenceCopyLocalPaths.Extension)' == '.xml')" />
+    </ItemGroup>
+  </Target>
 </Project>

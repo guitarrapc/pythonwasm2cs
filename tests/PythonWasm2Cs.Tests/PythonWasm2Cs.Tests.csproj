@@ -10,6 +10,12 @@
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="../Shared/Host.cs" Link="Host.cs" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="../../src/PythonWasm2Cs/PythonWasm2Cs.csproj" />
+    <!-- From source, the wasm2cs projects are referenced directly (the package carries them). -->
+    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Runtime/Wasm2Cs.Runtime.csproj" />
+    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Wasi/Wasm2Cs.Wasi.csproj" />
   </ItemGroup>
 </Project>
