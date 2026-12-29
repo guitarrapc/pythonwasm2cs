@@ -45,6 +45,27 @@ public sealed class InterpreterTests
     }
 
     [Fact]
+    public void ANonBlockingPipeDoesNotWait()
+    {
+        using var host = new Host();
+        string value = host.EvalString(
+            "import os\n" +
+            "r, w = os.pipe()\n" +
+            "os.set_blocking(r, False)\n" +
+            "try:\n" +
+            "    first = os.read(r, 5)\n" +
+            "except BlockingIOError:\n" +
+            "    first = 'would block'\n" +
+            "os.write(w, b'spam')\n" +
+            "second = os.read(r, 5)\n" +
+            "os.close(w)\n" +
+            "third = os.read(r, 5)\n" +
+            "os.close(r)\n" +
+            "repr((first, second, third))");
+        Assert.Equal("('would block', b'spam', b'')", value);
+    }
+
+    [Fact]
     public void GivesNothingOfTheHostByDefault()
     {
         // The interpreter's WASI imports are bound to a WasiPreview1, whose default configuration

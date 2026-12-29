@@ -15,7 +15,7 @@
   <PropertyGroup>
     <IsPackable>true</IsPackable>
     <PackageId>PythonWasm2Cs</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>guitarrapc</Authors>
     <Description>CPython 3.14 as goccy/python-wasm builds it for WebAssembly, translated into C# by wasm2cs, with its standard library, the Wasm2Cs.Runtime it runs on and a WASI preview1 implementation (Wasm2Cs.Wasi) that gives the interpreter nothing of the host unless configured.</Description>
     <!-- CPython's license stack (LICENSE). What else the interpreter carries: THIRD-PARTY.md, licenses/. -->
