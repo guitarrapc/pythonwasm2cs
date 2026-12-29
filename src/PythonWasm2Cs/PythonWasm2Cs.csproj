@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    CPython, built for WebAssembly by goccy/python-wasm (wasmify) and translated into C# by wasm2cs,
+    with the standard library archive of the same release. Generated/ and stdlib.zip are made by
+    scripts/gen-python.sh and committed. Both are derivative works of CPython and keep CPython's
+    license (LICENSE); see THIRD-PARTY.md.
+  -->
+  <PropertyGroup>
+    <RootNamespace>PythonWasm2Cs</RootNamespace>
+    <Optimize>true</Optimize>
+    <NoWarn>$(NoWarn);CS8981</NoWarn>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Runtime/Wasm2Cs.Runtime.csproj" />
+    <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Wasi/Wasm2Cs.Wasi.csproj" />
+    <EmbeddedResource Include="Generated/PythonModule.data.deflate" LogicalName="PythonModule.data.deflate" />
+    <EmbeddedResource Include="stdlib.zip" LogicalName="PythonWasm2Cs.stdlib.zip" />
+  </ItemGroup>
+</Project>

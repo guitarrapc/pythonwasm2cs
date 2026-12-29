@@ -1,0 +1,8 @@
+bin/
+obj/
+*.swp
+.vs/
+.idea/
+artifacts/
+# downloaded by scripts/gen-python.sh (src/PythonWasm2Cs/Generated, its output, is committed)
+.cache/

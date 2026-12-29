@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "claude/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+  DOTNET_NOLOGO: "1"
+
+jobs:
+  test:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fetch wasm2cs (submodule)
+        run: git submodule update --init --depth 1
+      # The submodule pins a wasm2cs release (a v* tag), not an arbitrary commit.
+      - name: Check wasm2cs is a tagged release
+        run: scripts/check-wasm2cs-tag.sh
+      - uses: actions/setup-dotnet@v6.1.0
+        with:
+          dotnet-version: "11.0.x"
+      # python-wasm attests python.wasm and python_stdlib.zip (SLSA build provenance signed by its
+      # release workflow): verify both before translating one and trusting the copy of the other.
+      - name: Verify the build provenance of python.wasm and the standard library
+        run: scripts/verify-attestation.sh
+      - name: Generate the interpreter
+        run: scripts/gen-python.sh
+      - name: Check the generated code against the manifest
+        run: scripts/verify-generated.sh
+      # The translation is deterministic: generating it again from the pinned python.wasm and the
+      # wasm2cs submodule commit must give the committed code and archive, byte for byte.
+      - name: Check the generated code is the committed code
+        run: |
+          changed=$(git status --porcelain --untracked-files=all -- src/PythonWasm2Cs/Generated src/PythonWasm2Cs/stdlib.zip)
+          if [ -n "$changed" ]; then
+            echo "::error::scripts/gen-python.sh gave code other than the committed src/PythonWasm2Cs/Generated: run it, then scripts/verify-generated.sh --update, and commit both"
+            echo "$changed"
+            exit 1
+          fi
+          echo "the generated code is the committed code ($(git ls-files src/PythonWasm2Cs/Generated | wc -l) files)"
+      - name: Build
+        run: dotnet build PythonWasm2Cs.slnx -c Release
+      - name: Test
+        run: dotnet test PythonWasm2Cs.slnx -c Release --no-build

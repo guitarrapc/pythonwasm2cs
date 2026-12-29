@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PythonWasm2Cs/PythonWasm2Cs.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PythonWasm2Cs.Tests/PythonWasm2Cs.Tests.csproj" />
+  </Folder>
+</Solution>
