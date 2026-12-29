@@ -3,8 +3,7 @@
 wasm2cs sources for python.wasm — a build of
 [CPython](https://github.com/python/cpython) 3.14.6 transpiled to C# by
 [wasm2cs](https://github.com/guitarrapc/wasm2cs), consumed by
-[cs-python](https://github.com/guitarrapc/cs-python). The .NET counterpart of
-[pythonwasm2go](https://github.com/goccy/pythonwasm2go).
+[cs-python](https://github.com/guitarrapc/cs-python).
 
 `python.wasm` and its standard library are released by
 [python-wasm](https://github.com/goccy/python-wasm). `scripts/gen-python.sh`
