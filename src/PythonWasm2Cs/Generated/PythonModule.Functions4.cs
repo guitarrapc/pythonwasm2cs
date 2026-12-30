@@ -13,6 +13,8235 @@ public sealed unsafe partial class PythonModule
 {
 internal static partial class F_29
 {
+    internal static void F6413(PythonModule m, int l0, int l1, int l2, int l3, int l4, int l5)
+    {
+        unchecked
+        {
+            long l6 = 0L;
+            long l7 = 0L;
+            long l8 = 0L;
+            long l9 = 0L;
+            long l10 = 0L;
+            long l11 = 0L;
+            long l12 = 0L;
+            long l13 = 0L;
+            long l14 = 0L;
+            long l15 = 0L;
+            long l16 = 0L;
+            long l17 = 0L;
+            long l18 = 0L;
+            long l19 = 0L;
+            long l20 = 0L;
+            long l21 = 0L;
+            long l22 = 0L;
+            long l23 = 0L;
+            long l24 = 0L;
+            long l25 = 0L;
+            long l26 = 0L;
+            long l27 = 0L;
+            long l28 = 0L;
+            long l29 = 0L;
+            long l30 = 0L;
+            long l31 = 0L;
+            long l32 = 0L;
+            long l33 = 0L;
+            long l34 = 0L;
+            long l35 = 0L;
+            long l36 = 0L;
+            long l37 = 0L;
+            long l38 = 0L;
+            long l39 = 0L;
+            long l40 = 0L;
+            int l41 = 0;
+            int l42 = 0;
+            int l43 = 0;
+            int l44 = 0;
+            int l45 = 0;
+            int l46 = 0;
+            int l47 = 0;
+            int l48 = 0;
+            int l49 = 0;
+            int l50 = 0;
+            int l51 = 0;
+            long j0 = 0L, j1 = 0L, j2 = 0L, j49 = 0L, j50 = 0L, j51 = 0L;
+            byte* M = m.Mem0.Base;
+            j0 = *(long*)(M + (uint)(l5 - (-64)));
+            l27 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 72));
+            l25 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 104));
+            l26 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 96));
+            l28 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 88));
+            l29 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 80));
+            l34 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 120));
+            l30 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 24));
+            l37 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 16));
+            l38 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 112));
+            l31 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 8));
+            l39 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 56));
+            l35 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 48));
+            l32 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 40));
+            l36 = j0;
+            j0 = *(long*)(M + (uint)(l5 + 32));
+            l33 = j0;
+            j0 = *(long*)(M + (uint)l4 + 8UL);
+            l11 = j0;
+            j0 = *(long*)(M + (uint)l5);
+            l40 = j0;
+            j0 = *(long*)(M + (uint)l4);
+            l12 = j0;
+            W.Copy(m.Mem0, (uint)l0, m.Mem0, (uint)l1, (uint)128);
+            l4 = (l0 + 24);
+            l5 = (l0 + 56);
+            j49 = *(long*)(M + (uint)l5);
+            l13 = j49;
+            j50 = *(long*)(M + (uint)l4);
+            l9 = (l32 + (l13 + j50));
+            l43 = (l0 + 120);
+            j49 = *(long*)(M + (uint)l43);
+            l14 = (long)BitOperations.RotateLeft((ulong)(l9 ^ (j49 ^ (0L - (long)(uint)l3))), (int)32L);
+            l3 = (l0 + 88);
+            j49 = *(long*)(M + (uint)l3);
+            l15 = (l14 + j49);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l13), (int)40L);
+            l9 = (l35 + (l13 + l9));
+            l14 = (long)BitOperations.RotateLeft((ulong)(l9 ^ l14), (int)48L);
+            l15 = (l14 + l15);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l13), (int)1L);
+            l44 = (l0 + 48);
+            j50 = *(long*)(M + (uint)l44);
+            l6 = j50;
+            l41 = (l0 + 16);
+            j51 = *(long*)(M + (uint)l41);
+            l10 = (l33 + (l6 + j51));
+            l45 = (l0 + 112);
+            j50 = *(long*)(M + (uint)l45);
+            l7 = (long)BitOperations.RotateLeft((ulong)(l10 ^ (j50 ^ (0L - (long)(uint)l2))), (int)32L);
+            l2 = (l0 + 80);
+            j50 = *(long*)(M + (uint)l2);
+            l8 = (l7 + j50);
+            l6 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l6), (int)40L);
+            l10 = (l36 + (l6 + l10));
+            l20 = (l28 + (l13 + l10));
+            l46 = (l0 + 40);
+            j49 = *(long*)(M + (uint)l46);
+            l17 = j49;
+            l42 = (l0 + 8);
+            j50 = *(long*)(M + (uint)l42);
+            l19 = (l38 + (l17 + j50));
+            l47 = (l0 + 104);
+            j50 = *(long*)(M + (uint)l47);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l19 ^ (l11 ^ j50)), (int)32L);
+            l48 = (l0 + 72);
+            j49 = *(long*)(M + (uint)l48);
+            l18 = (l11 + j49);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l18 ^ l17), (int)40L);
+            l19 = (l37 + (l17 + l19));
+            l11 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l11), (int)48L);
+            l21 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)32L);
+            l49 = (l0 + 32);
+            j49 = *(long*)(M + (uint)l49);
+            l16 = j49;
+            j50 = *(long*)(M + (uint)l0);
+            l22 = (l40 + (l16 + j50));
+            l50 = (l0 + 96);
+            j50 = *(long*)(M + (uint)l50);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l22 ^ (l12 ^ j50)), (int)32L);
+            l51 = (l0 - (-64));
+            j49 = *(long*)(M + (uint)l51);
+            l23 = (l12 + j49);
+            l16 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l16), (int)40L);
+            l22 = (l39 + (l16 + l22));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l22 ^ l12), (int)48L);
+            l23 = (l12 + l23);
+            l24 = (l21 + l23);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l13), (int)40L);
+            l20 = (l26 + (l13 + l20));
+            l21 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l21), (int)48L);
+            l24 = (l21 + l24);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l13), (int)1L);
+            l16 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l23), (int)1L);
+            l9 = (l31 + (l9 + l16));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l10), (int)48L);
+            l7 = (long)BitOperations.RotateLeft((ulong)(l9 ^ l10), (int)32L);
+            l11 = (l11 + l18);
+            l18 = (l7 + l11);
+            l16 = (long)BitOperations.RotateLeft((ulong)(l18 ^ l16), (int)40L);
+            l9 = (l30 + (l16 + l9));
+            l23 = (l26 + (l13 + l9));
+            l11 = (long)BitOperations.RotateLeft((ulong)(l11 ^ l17), (int)1L);
+            l17 = (l27 + (l11 + l22));
+            l14 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l17), (int)32L);
+            l10 = (l8 + l10);
+            l8 = (l14 + l10);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l11), (int)40L);
+            l17 = (l25 + (l11 + l17));
+            l14 = (long)BitOperations.RotateLeft((ulong)(l17 ^ l14), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l14), (int)32L);
+            l6 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l10), (int)1L);
+            l10 = (l34 + (l6 + l19));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l12 ^ l10), (int)32L);
+            l15 = (l15 + l12);
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)40L);
+            l10 = (l29 + (l6 + l10));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l12), (int)48L);
+            l15 = (l12 + l15);
+            l19 = (l22 + l15);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l23 = (l32 + (l13 + l23));
+            l22 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l22), (int)48L);
+            l19 = (l22 + l19);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)1L);
+            l15 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l15), (int)1L);
+            l6 = (l25 + (l15 + l20));
+            l9 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l9), (int)48L);
+            l7 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l9), (int)32L);
+            l14 = (l8 + l14);
+            l8 = (l7 + l14);
+            l15 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l15), (int)40L);
+            l6 = (l30 + (l15 + l6));
+            l20 = (l29 + (l13 + l6));
+            l11 = (long)BitOperations.RotateLeft((ulong)(l11 ^ l14), (int)1L);
+            l14 = (l33 + (l11 + l10));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l21), (int)32L);
+            l9 = (l9 + l18);
+            l18 = (l10 + l9);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l18 ^ l11), (int)40L);
+            l14 = (l27 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l21 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l10), (int)32L);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l9 ^ l16), (int)1L);
+            l17 = (l31 + (l9 + l17));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l12 ^ l17), (int)32L);
+            l16 = (l12 + l24);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l17 = (l34 + (l9 + l17));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l17 ^ l12), (int)48L);
+            l16 = (l12 + l16);
+            l24 = (l21 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l13), (int)40L);
+            l20 = (l35 + (l13 + l20));
+            l21 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l21), (int)48L);
+            l24 = (l21 + l24);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l13), (int)1L);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l9 ^ l16), (int)1L);
+            l16 = (l36 + (l23 + l9));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l7), (int)48L);
+            l7 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l6), (int)32L);
+            l10 = (l10 + l18);
+            l18 = (l7 + l10);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l18 ^ l9), (int)40L);
+            l16 = (l37 + (l9 + l16));
+            l23 = (l30 + (l13 + l16));
+            l11 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l11), (int)1L);
+            l10 = (l39 + (l11 + l17));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l22), (int)32L);
+            l6 = (l6 + l8);
+            l8 = (l17 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l11), (int)40L);
+            l10 = (l28 + (l11 + l10));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l17), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l17), (int)32L);
+            l15 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l15), (int)1L);
+            l14 = (l40 + (l14 + l15));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l12 ^ l14), (int)32L);
+            l6 = (l12 + l19);
+            l15 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l15), (int)40L);
+            l14 = (l38 + (l15 + l14));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l12), (int)48L);
+            l6 = (l12 + l6);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l23 = (l26 + (l13 + l23));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l16), (int)48L);
+            l18 = (l7 + l18);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l9 ^ l18), (int)1L);
+            l10 = (l29 + (l10 + l9));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l12 ^ l10), (int)32L);
+            l16 = (l12 + l24);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l10 = (l27 + (l9 + l10));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l12), (int)48L);
+            l16 = (l12 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l24 = (l25 + (l23 + l9));
+            l15 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l15), (int)1L);
+            l6 = (l36 + (l15 + l20));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l6), (int)32L);
+            l8 = (l8 + l17);
+            l20 = (l7 + l8);
+            l15 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l15), (int)40L);
+            l6 = (l38 + (l15 + l6));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l7), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l7), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l11), (int)1L);
+            l14 = (l28 + (l11 + l14));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l21), (int)32L);
+            l18 = (l18 + l8);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l18 ^ l11), (int)40L);
+            l14 = (l40 + (l11 + l14));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l8), (int)48L);
+            l18 = (l8 + l18);
+            l21 = (l17 + l18);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l33 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l11 ^ l18), (int)1L);
+            l10 = (l34 + (l11 + l10));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l22 ^ l23), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l18), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l22 + l7);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l10 = (l31 + (l11 + l10));
+            l23 = (l35 + (l9 + l10));
+            l15 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l15), (int)1L);
+            l14 = (l37 + (l14 + l15));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l12 ^ l14), (int)32L);
+            l7 = (l18 + l19);
+            l19 = (l12 + l7);
+            l15 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l15), (int)40L);
+            l14 = (l32 + (l15 + l14));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l12), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l12), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l13), (int)1L);
+            l6 = (l35 + (l13 + l6));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l6), (int)32L);
+            l8 = (l7 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l6 = (l39 + (l13 + l6));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l7), (int)48L);
+            l8 = (l7 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l25 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l29 + (l13 + l24));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l10), (int)32L);
+            l12 = (l12 + l19);
+            l19 = (l22 + l12);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l31 + (l13 + l8));
+            l24 = (l30 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l12 ^ l15), (int)1L);
+            l15 = (l26 + (l12 + l6));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l10 = (l10 + l20);
+            l20 = (l6 + l10);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l28 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l11), (int)1L);
+            l14 = (l37 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l7), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l39 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l27 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l38 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l32 + (l11 + l7));
+            l23 = (l25 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l36 + (l14 + l12));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l34 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l33 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l10 ^ l15), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l40 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l40 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l34 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l30 + (l13 + l8));
+            l24 = (l37 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l15 = (l38 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l6 + l7);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l33 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l14 = (l36 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l35 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l26 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l31 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l39 + (l11 + l7));
+            l23 = (l38 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l29 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l28 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l32 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l27 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l28 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l27 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l37 + (l13 + l8));
+            l24 = (l39 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l15 = (l40 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l6 + l7);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l29 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l14 = (l32 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l34 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l25 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l33 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l26 + (l11 + l7));
+            l23 = (l28 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l35 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l36 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l30 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l31 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l36 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l33 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l34 + (l13 + l8));
+            l24 = (l27 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l15 = (l31 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l6 + l7);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l26 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l14 = (l39 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l30 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l29 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l40 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l35 + (l11 + l7));
+            l23 = (l26 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l32 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l37 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l25 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l38 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l29 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l37 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l25 + (l13 + l8));
+            l24 = (l38 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l15 = (l28 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l6 + l7);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l39 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l14 = (l35 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l31 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l34 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l36 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l40 + (l11 + l7));
+            l23 = (l32 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l30 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l33 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l27 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l32 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l30 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l40 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l27 + (l13 + l8));
+            l24 = (l34 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l15 = (l29 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l6 + l7);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l37 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l14 = (l31 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l25 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l36 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l28 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l38 + (l11 + l7));
+            l23 = (l34 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l26 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l35 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l39 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l33 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l38 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l39 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l36 + (l13 + l8));
+            l24 = (l26 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l15 = (l35 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l6 + l7);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l32 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l14 = (l27 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l33 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l40 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l30 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l29 + (l11 + l7));
+            l23 = (l40 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l25 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l31 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l37 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l28 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l23 = (l39 + (l9 + l23));
+            l18 = (long)BitOperations.RotateLeft((ulong)(l23 ^ l18), (int)48L);
+            l16 = (l18 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l8 = (l32 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l22 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l8 = (l35 + (l13 + l8));
+            l24 = (l31 + (l9 + l8));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l15 = (l33 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l17), (int)32L);
+            l7 = (l7 + l20);
+            l20 = (l6 + l7);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l12), (int)40L);
+            l15 = (l36 + (l12 + l15));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l6), (int)48L);
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l6), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l14 = (l38 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)32L);
+            l7 = (l10 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)40L);
+            l14 = (l37 + (l11 + l14));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l10), (int)48L);
+            l7 = (l10 + l7);
+            l21 = (l17 + l7);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)40L);
+            l24 = (l30 + (l9 + l24));
+            l17 = (long)BitOperations.RotateLeft((ulong)(l24 ^ l17), (int)48L);
+            l21 = (l17 + l21);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l21 ^ l9), (int)1L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l11), (int)1L);
+            l7 = (l27 + (l11 + l23));
+            l8 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l22), (int)48L);
+            l22 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l8), (int)32L);
+            l6 = (l6 + l20);
+            l20 = (l22 + l6);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l20 ^ l11), (int)40L);
+            l7 = (l25 + (l11 + l7));
+            l31 = (l31 + (l9 + l7));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l14 = (l34 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l18), (int)32L);
+            l8 = (l8 + l19);
+            l19 = (l6 + l8);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l12), (int)40L);
+            l14 = (l29 + (l12 + l14));
+            l6 = (long)BitOperations.RotateLeft((ulong)(l14 ^ l6), (int)48L);
+            l18 = (long)BitOperations.RotateLeft((ulong)(l31 ^ l6), (int)32L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l15 = (l28 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)32L);
+            l8 = (l10 + l16);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)40L);
+            l15 = (l26 + (l13 + l15));
+            l10 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l10), (int)48L);
+            l8 = (l10 + l8);
+            l16 = (l18 + l8);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l16 ^ l9), (int)40L);
+            l34 = (l34 + (l9 + l31));
+            l31 = (long)BitOperations.RotateLeft((ulong)(l34 ^ l18), (int)48L);
+            l18 = (l31 + l16);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l18 ^ l9), (int)1L);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l13), (int)1L);
+            l26 = (l26 + (l13 + l24));
+            l7 = (long)BitOperations.RotateLeft((ulong)(l7 ^ l22), (int)48L);
+            l8 = (long)BitOperations.RotateLeft((ulong)(l26 ^ l7), (int)32L);
+            l6 = (l6 + l19);
+            l19 = (l8 + l6);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l19 ^ l13), (int)40L);
+            l26 = (l32 + (l13 + l26));
+            l32 = (l36 + (l9 + l26));
+            l36 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l12), (int)1L);
+            l25 = (l25 + (l36 + l15));
+            l12 = (long)BitOperations.RotateLeft((ulong)(l25 ^ l17), (int)32L);
+            l15 = (l7 + l20);
+            l6 = (l12 + l15);
+            l36 = (long)BitOperations.RotateLeft((ulong)(l6 ^ l36), (int)40L);
+            l25 = (l30 + (l36 + l25));
+            l30 = (long)BitOperations.RotateLeft((ulong)(l25 ^ l12), (int)48L);
+            l12 = (long)BitOperations.RotateLeft((ulong)(l32 ^ l30), (int)32L);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l11 ^ l15), (int)1L);
+            l33 = (l33 + (l11 + l14));
+            l14 = (long)BitOperations.RotateLeft((ulong)(l33 ^ l10), (int)32L);
+            l15 = (l14 + l21);
+            l11 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l11), (int)40L);
+            l27 = (l27 + (l11 + l33));
+            l33 = (long)BitOperations.RotateLeft((ulong)(l27 ^ l14), (int)48L);
+            l14 = (l33 + l15);
+            l15 = (l12 + l14);
+            l9 = (long)BitOperations.RotateLeft((ulong)(l15 ^ l9), (int)40L);
+            l37 = (l37 + (l9 + l32));
+            *(long*)(M + (uint)l4) = l37;
+            l26 = (long)BitOperations.RotateLeft((ulong)(l8 ^ l26), (int)48L);
+            l32 = (l26 + l19);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l32 ^ l13), (int)1L);
+            l25 = (l29 + (l25 + l13));
+            l29 = (long)BitOperations.RotateLeft((ulong)(l33 ^ l25), (int)32L);
+            l33 = (l29 + l18);
+            l13 = (long)BitOperations.RotateLeft((ulong)(l33 ^ l13), (int)40L);
+            l25 = (l35 + (l13 + l25));
+            *(long*)(M + (uint)l41) = l25;
+            l30 = (l6 + l30);
+            l35 = (long)BitOperations.RotateLeft((ulong)(l30 ^ l36), (int)1L);
+            l27 = (l40 + (l27 + l35));
+            l31 = (long)BitOperations.RotateLeft((ulong)(l31 ^ l27), (int)32L);
+            l32 = (l32 + l31);
+            l35 = (long)BitOperations.RotateLeft((ulong)(l32 ^ l35), (int)40L);
+            l38 = (l38 + (l35 + l27));
+            *(long*)(M + (uint)l42) = l38;
+            l27 = (long)BitOperations.RotateLeft((ulong)(l11 ^ l14), (int)1L);
+            l34 = (l39 + (l27 + l34));
+            l26 = (long)BitOperations.RotateLeft((ulong)(l26 ^ l34), (int)32L);
+            l30 = (l30 + l26);
+            l39 = (long)BitOperations.RotateLeft((ulong)(l30 ^ l27), (int)40L);
+            l27 = (l28 + (l39 + l34));
+            *(long*)(M + (uint)l0) = l27;
+            l26 = (long)BitOperations.RotateLeft((ulong)(l26 ^ l27), (int)48L);
+            *(long*)(M + (uint)l43) = l26;
+            l28 = (long)BitOperations.RotateLeft((ulong)(l12 ^ l37), (int)48L);
+            *(long*)(M + (uint)l45) = l28;
+            l25 = (long)BitOperations.RotateLeft((ulong)(l25 ^ l29), (int)48L);
+            *(long*)(M + (uint)l47) = l25;
+            l29 = (long)BitOperations.RotateLeft((ulong)(l31 ^ l38), (int)48L);
+            *(long*)(M + (uint)l50) = l29;
+            l29 = (l29 + l32);
+            *(long*)(M + (uint)l3) = l29;
+            l26 = (l26 + l30);
+            *(long*)(M + (uint)l2) = l26;
+            l28 = (l15 + l28);
+            *(long*)(M + (uint)l48) = l28;
+            l25 = (l25 + l33);
+            *(long*)(M + (uint)l51) = l25;
+            *(long*)(M + (uint)l5) = (long)BitOperations.RotateLeft((ulong)(l13 ^ l25), (int)1L);
+            *(long*)(M + (uint)l44) = (long)BitOperations.RotateLeft((ulong)(l29 ^ l35), (int)1L);
+            *(long*)(M + (uint)l46) = (long)BitOperations.RotateLeft((ulong)(l26 ^ l39), (int)1L);
+            *(long*)(M + (uint)l49) = (long)BitOperations.RotateLeft((ulong)(l9 ^ l28), (int)1L);
+            j2 = *(long*)(M + (uint)l1);
+            l27 = (l27 ^ j2);
+            *(long*)(M + (uint)l1) = l27;
+            l0 = (l1 + 8);
+            j1 = *(long*)(M + (uint)l42);
+            j2 = *(long*)(M + (uint)l0);
+            l25 = (j1 ^ j2);
+            *(long*)(M + (uint)l0) = l25;
+            l42 = (l1 + 16);
+            j1 = *(long*)(M + (uint)l41);
+            j2 = *(long*)(M + (uint)l42);
+            l26 = (j1 ^ j2);
+            *(long*)(M + (uint)l42) = l26;
+            l41 = (l1 + 24);
+            j1 = *(long*)(M + (uint)l4);
+            j2 = *(long*)(M + (uint)l41);
+            l28 = (j1 ^ j2);
+            *(long*)(M + (uint)l41) = l28;
+            j1 = *(long*)(M + (uint)l51);
+            *(long*)(M + (uint)l1) = (j1 ^ l27);
+            j1 = *(long*)(M + (uint)l48);
+            *(long*)(M + (uint)l0) = (j1 ^ l25);
+            j1 = *(long*)(M + (uint)l2);
+            *(long*)(M + (uint)l42) = (j1 ^ l26);
+            j1 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l41) = (j1 ^ l28);
+            l0 = (l1 + 32);
+            j1 = *(long*)(M + (uint)l49);
+            j2 = *(long*)(M + (uint)l0);
+            l27 = (j1 ^ j2);
+            *(long*)(M + (uint)l0) = l27;
+            l2 = (l1 + 40);
+            j1 = *(long*)(M + (uint)l46);
+            j2 = *(long*)(M + (uint)l2);
+            l25 = (j1 ^ j2);
+            *(long*)(M + (uint)l2) = l25;
+            l3 = (l1 + 48);
+            j1 = *(long*)(M + (uint)l44);
+            j2 = *(long*)(M + (uint)l3);
+            l26 = (j1 ^ j2);
+            *(long*)(M + (uint)l3) = l26;
+            l1 = (l1 + 56);
+            j1 = *(long*)(M + (uint)l5);
+            j2 = *(long*)(M + (uint)l1);
+            l28 = (j1 ^ j2);
+            *(long*)(M + (uint)l1) = l28;
+            j1 = *(long*)(M + (uint)l50);
+            *(long*)(M + (uint)l0) = (j1 ^ l27);
+            j1 = *(long*)(M + (uint)l47);
+            *(long*)(M + (uint)l2) = (j1 ^ l25);
+            j1 = *(long*)(M + (uint)l45);
+            *(long*)(M + (uint)l3) = (j1 ^ l26);
+            j1 = *(long*)(M + (uint)l43);
+            *(long*)(M + (uint)l1) = (j1 ^ l28);
+            return;
+        }
+    }
+
+    internal static void F6414(PythonModule m, int l0, int l1, int l2, int l3, int l4, int l5, int l6)
+    {
+        unchecked
+        {
+            int l7 = 0;
+            int l8 = 0;
+            long l9 = 0L;
+            long l10 = 0L;
+            long l11 = 0L;
+            int i0 = 0;
+            long j0 = 0L, j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l7 = (i0 - 160);
+            m.G0 = l7;
+            l8 = (l7 + 32);
+            W.Fill(m.Mem0, (uint)l8, 0, (uint)128);
+            if (!(l5 != 0)) goto L1;
+            W.Copy(m.Mem0, (uint)l8, m.Mem0, (uint)((l0 + l6) - l5), (uint)l5);
+            L1:;
+            j1 = *(long*)(M + (uint)l4);
+            l10 = j1;
+            l9 = (l10 + (long)(uint)l0);
+            *(long*)(M + (uint)l7 + 16UL) = l9;
+            j0 = *(long*)(M + (uint)l4 + 8UL);
+            l11 = j0;
+            *(long*)(M + (uint)l7) = l9;
+            l9 = (l11 + ((l10 & (l9 ^ (-1L))) >>> (int)63L));
+            *(long*)(M + (uint)l7 + 24UL) = l9;
+            *(long*)(M + (uint)l7 + 8UL) = l9;
+            l0 = (l7 + 32);
+            F_29.F6413(m, l1, l2, 1, l3, l7, l0);
+            F_29.F6410(m, l0, 128L);
+            m.G0 = (l7 + 160);
+            return;
+        }
+    }
+
+    internal static void F6415(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l3 = (i0 + (-64));
+            m.G0 = l3;
+            j1 = *(long*)(M + (uint)l2);
+            *(long*)(M + (uint)l3) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 8));
+            *(long*)(M + (uint)l3 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 16));
+            *(long*)(M + (uint)l3 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 24));
+            *(long*)(M + (uint)l3 + 24UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 32));
+            *(long*)(M + (uint)l3 + 32UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 40));
+            *(long*)(M + (uint)l3 + 40UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 48));
+            *(long*)(M + (uint)l3 + 48UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 56));
+            *(long*)(M + (uint)l3 + 56UL) = j1;
+            if (!(l0 != 0)) goto L1;
+            W.Copy(m.Mem0, (uint)l1, m.Mem0, (uint)l3, (uint)l0);
+            L1:;
+            F_29.F6410(m, l3, 64L);
+            m.G0 = (l3 - (-64));
+            return;
+        }
+    }
+
+    internal static int F6416(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            long l8 = 0L;
+            long l9 = 0L;
+            int l10 = 0;
+            int i0 = 0, i2 = 0, i6 = 0, i7 = 0;
+            long j0 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l2 = (i0 - 320);
+            m.G0 = l2;
+            i0 = (int)*(byte*)(M + (uint)l0 + 1UL);
+            l10 = i0;
+            i0 = (int)*(byte*)(M + (uint)l0 + 2UL);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l0 + 12UL);
+            l4 = i0;
+            j0 = *(long*)(M + (uint)l0 + 16UL);
+            l8 = j0;
+            i0 = *(int*)(M + (uint)l0 + 8UL);
+            l3 = i0;
+            l6 = (l2 + 192);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)128);
+            l5 = (l2 - (-64));
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)l3, (uint)128);
+            *(long*)(M + (uint)l2 + 56UL) = 0L;
+            *(long*)(M + (uint)l2 + 24UL) = 0L;
+            l9 = (l8 & 127L);
+            l3 = (int)l9;
+            i2 = ((l9 == 0L) ? 128 : l3);
+            i2 = ((l8 != 0L) ? i2 : l3);
+            l3 = i2;
+            l8 = (l8 - (long)(uint)l3);
+            *(long*)(M + (uint)l2 + 48UL) = l8;
+            *(long*)(M + (uint)l2 + 16UL) = l8;
+            F_29.F6412(m, l6, l5, (l2 + 16), l4, 0);
+            *(long*)(M + (uint)l2 + 40UL) = 0L;
+            *(long*)(M + (uint)l2 + 32UL) = l8;
+            *(long*)(M + (uint)l2) = l8;
+            *(long*)(M + (uint)l2 + 8UL) = 0L;
+            i6 = (l3 + l4);
+            l4 = (l3 & 127);
+            i7 = ((l4 != 0) ? l4 : 128);
+            i7 = ((l3 != 0) ? i7 : l4);
+            F_29.F6414(m, l3, l6, l5, (l7 & 1), l2, l3, (i6 - i7));
+            F_29.F6415(m, l10, l1, l5);
+            i0 = (int)*(byte*)(M + (uint)l0 + 1UL);
+            l10 = i0;
+            m.G0 = (l2 + 320);
+            return l10;
+        }
+    }
+
+    internal static void F6418(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int i0 = 0, i4 = 0, i5 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l3 = (i0 - 256);
+            m.G0 = l3;
+            W.Fill(m.Mem0, (uint)l3, 0, (uint)128);
+            *(long*)(M + (uint)l3 + 248UL) = 6620516959819538809L;
+            *(long*)(M + (uint)l3 + 240UL) = 2270897969802886507L;
+            *(long*)(M + (uint)l3 + 232UL) = (-7276294671716946913L);
+            *(long*)(M + (uint)l3 + 224UL) = 5840696475078001361L;
+            *(long*)(M + (uint)l3 + 216UL) = (-6534734903238641935L);
+            *(long*)(M + (uint)l3 + 208UL) = 4354685564936845355L;
+            *(long*)(M + (uint)l3 + 200UL) = (-4942790177534073029L);
+            *(long*)(M + (uint)l3 + 184UL) = 6620516959819538809L;
+            *(long*)(M + (uint)l3 + 176UL) = 2270897969802886507L;
+            *(long*)(M + (uint)l3 + 168UL) = (-7276294671716946913L);
+            *(long*)(M + (uint)l3 + 160UL) = 5840696475078001361L;
+            *(long*)(M + (uint)l3 + 152UL) = (-6534734903238641935L);
+            *(long*)(M + (uint)l3 + 144UL) = 4354685564936845355L;
+            *(long*)(M + (uint)l3 + 136UL) = (-4942790177534073029L);
+            *(long*)(M + (uint)l3 + 192UL) = 7640891576956012808L;
+            *(long*)(M + (uint)l3 + 128UL) = 7640891576939301192L;
+            i0 = m.G0;
+            l4 = (i0 - 224);
+            m.G0 = l4;
+            *(long*)(M + (uint)l4 + 72UL) = 0L;
+            *(long*)(M + (uint)l4 + 64UL) = 128L;
+            *(long*)(M + (uint)l4 + 56UL) = 0L;
+            *(long*)(M + (uint)l4 + 48UL) = 0L;
+            *(long*)(M + (uint)l4) = 0L;
+            *(long*)(M + (uint)l4 + 8UL) = 0L;
+            i0 = m.G0;
+            l5 = (i0 - 32);
+            m.G0 = l5;
+            j1 = *(long*)(M + (uint)l4 + 8UL);
+            *(long*)(M + (uint)l5 + 24UL) = j1;
+            j1 = *(long*)(M + (uint)l4);
+            *(long*)(M + (uint)l5 + 16UL) = j1;
+            l6 = (l3 + 128);
+            l7 = (l2 >>> 7);
+            l8 = (l2 & 127);
+            i4 = l7;
+            l7 = (((l8 == 0) ? 1 : 0) & ((l7 != 0) ? 1 : 0));
+            F_29.F6412(m, l3, l6, (l5 + 16), l1, (i4 - l7));
+            j1 = *(long*)(M + (uint)l4 + 8UL);
+            *(long*)(M + (uint)l5 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l4);
+            *(long*)(M + (uint)l5) = j1;
+            i5 = ((l7 != 0) ? 128 : l8);
+            F_29.F6414(m, l2, l3, l6, 0, l5, i5, l1);
+            m.G0 = (l5 + 32);
+            m.G0 = (l4 + 224);
+            F_29.F6415(m, 64, l0, l6);
+            F_29.F6410(m, l3, 128L);
+            F_29.F6410(m, l6, 128L);
+            m.G0 = (l3 + 256);
+            return;
+        }
+    }
+
+    internal static void F6419(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            byte* M = m.Mem0.Base;
+            *(int*)(M + (uint)(l0 + 60)) = 1541459225;
+            *(long*)(M + (uint)(l0 + 52)) = 2270897968188319884L;
+            *(long*)(M + (uint)(l0 + 44)) = 5840696474933916986L;
+            *(long*)(M + (uint)(l0 + 36)) = 4354685563809803909L;
+            *(long*)(M + (uint)(l0 + 28)) = 7640891574408236313L;
+            *(long*)(M + (uint)(l0 + 20)) = 2270897968188319884L;
+            *(long*)(M + (uint)(l0 + 12)) = 5840696474933916986L;
+            *(long*)(M + (uint)(l0 + 4)) = 4354685563809803909L;
+            *(int*)(M + (uint)l0) = 1795745351;
+            return;
+        }
+    }
+
+    internal static void F6420(PythonModule m, int l0, int l1, long l2, int l3, int l4)
+    {
+        unchecked
+        {
+            long l5 = 0L;
+            L0:;
+            if (!(l5 == ((long)(uint)l4 << (int)6L))) goto L2;
+            return;
+            L2:;
+            l5 = (l5 - (-64L));
+            F_29.F6421(m, l0, l1, 0, 0, (l2 + (l5 & 4294967232L)), l3);
+            l3 = (l3 - (-64));
+            goto L0;
+            throw W.Unreachable();
+        }
+    }
+
+    internal static void F6421(PythonModule m, int l0, int l1, int l2, int l3, long l4, int l5)
+    {
+        unchecked
+        {
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            int l11 = 0;
+            int l12 = 0;
+            int l13 = 0;
+            int l14 = 0;
+            int l15 = 0;
+            int l16 = 0;
+            int l17 = 0;
+            int l18 = 0;
+            int l19 = 0;
+            int l20 = 0;
+            int l21 = 0;
+            int l22 = 0;
+            int l23 = 0;
+            int l24 = 0;
+            int l25 = 0;
+            int l26 = 0;
+            int l27 = 0;
+            int l28 = 0;
+            int l29 = 0;
+            int l30 = 0;
+            int l31 = 0;
+            int l32 = 0;
+            int l33 = 0;
+            int l34 = 0;
+            int l35 = 0;
+            int l36 = 0;
+            int l37 = 0;
+            int l38 = 0;
+            int l39 = 0;
+            int l40 = 0;
+            int l41 = 0;
+            int l42 = 0;
+            int l43 = 0;
+            int l44 = 0;
+            int l45 = 0;
+            int l46 = 0;
+            int l47 = 0;
+            int l48 = 0;
+            int l49 = 0;
+            int l50 = 0;
+            int l51 = 0;
+            int l52 = 0;
+            int i0 = 0, i1 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i2 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i3 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i34 = 0, i35 = 0, i36 = 0, i37 = 0, i38 = 0, i39 = 0, i4 = 0, i40 = 0, i41 = 0, i42 = 0, i43 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = *(int*)(M + (uint)(l5 + 32));
+            l25 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 36));
+            l27 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 52));
+            l26 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 48));
+            l29 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 44));
+            l37 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 40));
+            l30 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 60));
+            l38 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 12));
+            l31 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 8));
+            l33 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 56));
+            l39 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 4));
+            l28 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 28));
+            l32 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 24));
+            l34 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 20));
+            l35 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 16));
+            l36 = i0;
+            i0 = *(int*)(M + (uint)l5);
+            l5 = i0;
+            W.Copy(m.Mem0, (uint)l0, m.Mem0, (uint)l1, (uint)64);
+            l48 = (l0 + 12);
+            l49 = (l0 + 28);
+            i41 = *(int*)(M + (uint)l49);
+            l40 = i41;
+            i42 = *(int*)(M + (uint)l48);
+            l42 = (l34 + (l40 + i42));
+            l50 = (l0 + 60);
+            i41 = *(int*)(M + (uint)l50);
+            i40 = (l42 ^ (i41 ^ (0 - l3)));
+            l43 = (int)(((uint)i40 << 16) | ((uint)i40 >> (32 - 16)));
+            l3 = (l0 + 44);
+            i41 = *(int*)(M + (uint)l3);
+            l41 = (l43 + i41);
+            i40 = (l41 ^ l40);
+            l40 = (int)(((uint)i40 << 20) | ((uint)i40 >> (32 - 20)));
+            l9 = (l32 + (l40 + l42));
+            i39 = (l9 ^ l43);
+            l11 = (int)(((uint)i39 << 24) | ((uint)i39 >> (32 - 24)));
+            l13 = (l11 + l41);
+            i39 = (l13 ^ l40);
+            l12 = (int)(((uint)i39 << 25) | ((uint)i39 >> (32 - 25)));
+            l40 = (l0 + 24);
+            i42 = *(int*)(M + (uint)l40);
+            l41 = i42;
+            l42 = (l0 + 8);
+            i43 = *(int*)(M + (uint)l42);
+            l44 = (l36 + (l41 + i43));
+            l43 = (l0 + 56);
+            i42 = *(int*)(M + (uint)l43);
+            i41 = (l44 ^ (i42 ^ (0 - l2)));
+            l10 = (int)(((uint)i41 << 16) | ((uint)i41 >> (32 - 16)));
+            l2 = (l0 + 40);
+            i42 = *(int*)(M + (uint)l2);
+            l15 = (l10 + i42);
+            i41 = (l15 ^ l41);
+            l14 = (int)(((uint)i41 << 20) | ((uint)i41 >> (32 - 20)));
+            l7 = (l35 + (l14 + l44));
+            l8 = (l29 + (l12 + l7));
+            l41 = (l0 + 20);
+            i41 = *(int*)(M + (uint)l41);
+            l45 = i41;
+            l44 = (l0 + 4);
+            i42 = *(int*)(M + (uint)l44);
+            l46 = (l33 + (l45 + i42));
+            l51 = (l0 + 52);
+            i41 = *(int*)(M + (uint)l51);
+            i40 = (l46 ^ (i41 ^ (int)(l4 >>> (int)32L)));
+            l47 = (int)(((uint)i40 << 16) | ((uint)i40 >> (32 - 16)));
+            l52 = (l0 + 36);
+            i41 = *(int*)(M + (uint)l52);
+            l6 = (l47 + i41);
+            i40 = (l6 ^ l45);
+            l18 = (int)(((uint)i40 << 20) | ((uint)i40 >> (32 - 20)));
+            l19 = (l31 + (l18 + l46));
+            i39 = (l19 ^ l47);
+            l17 = (int)(((uint)i39 << 24) | ((uint)i39 >> (32 - 24)));
+            i38 = (l8 ^ l17);
+            l20 = (int)(((uint)i38 << 16) | ((uint)i38 >> (32 - 16)));
+            l45 = (l0 + 16);
+            i41 = *(int*)(M + (uint)l45);
+            l16 = i41;
+            i42 = *(int*)(M + (uint)l0);
+            l21 = (l5 + (l16 + i42));
+            l46 = (l0 + 48);
+            i41 = *(int*)(M + (uint)l46);
+            i40 = (l21 ^ (i41 ^ (int)l4));
+            l22 = (int)(((uint)i40 << 16) | ((uint)i40 >> (32 - 16)));
+            l47 = (l0 + 32);
+            i41 = *(int*)(M + (uint)l47);
+            l23 = (l22 + i41);
+            i40 = (l23 ^ l16);
+            l16 = (int)(((uint)i40 << 20) | ((uint)i40 >> (32 - 20)));
+            l21 = (l28 + (l16 + l21));
+            i39 = (l21 ^ l22);
+            l22 = (int)(((uint)i39 << 24) | ((uint)i39 >> (32 - 24)));
+            l23 = (l22 + l23);
+            l24 = (l20 + l23);
+            i38 = (l24 ^ l12);
+            l12 = (int)(((uint)i38 << 20) | ((uint)i38 >> (32 - 20)));
+            l8 = (l26 + (l12 + l8));
+            i37 = (l8 ^ l20);
+            l20 = (int)(((uint)i37 << 24) | ((uint)i37 >> (32 - 24)));
+            l24 = (l20 + l24);
+            i37 = (l24 ^ l12);
+            l12 = (int)(((uint)i37 << 25) | ((uint)i37 >> (32 - 25)));
+            i41 = (l16 ^ l23);
+            l16 = (int)(((uint)i41 << 25) | ((uint)i41 >> (32 - 25)));
+            l9 = (l39 + (l9 + l16));
+            i40 = (l7 ^ l10);
+            l10 = (int)(((uint)i40 << 24) | ((uint)i40 >> (32 - 24)));
+            i39 = (l9 ^ l10);
+            l7 = (int)(((uint)i39 << 16) | ((uint)i39 >> (32 - 16)));
+            l6 = (l6 + l17);
+            l17 = (l7 + l6);
+            i39 = (l17 ^ l16);
+            l16 = (int)(((uint)i39 << 20) | ((uint)i39 >> (32 - 20)));
+            l9 = (l38 + (l16 + l9));
+            l23 = (l26 + (l12 + l9));
+            i40 = (l6 ^ l18);
+            l6 = (int)(((uint)i40 << 25) | ((uint)i40 >> (32 - 25)));
+            l18 = (l25 + (l6 + l21));
+            i38 = (l11 ^ l18);
+            l11 = (int)(((uint)i38 << 16) | ((uint)i38 >> (32 - 16)));
+            l10 = (l10 + l15);
+            l15 = (l11 + l10);
+            i38 = (l15 ^ l6);
+            l6 = (int)(((uint)i38 << 20) | ((uint)i38 >> (32 - 20)));
+            l18 = (l27 + (l6 + l18));
+            i37 = (l18 ^ l11);
+            l11 = (int)(((uint)i37 << 24) | ((uint)i37 >> (32 - 24)));
+            i36 = (l23 ^ l11);
+            l21 = (int)(((uint)i36 << 16) | ((uint)i36 >> (32 - 16)));
+            i40 = (l10 ^ l14);
+            l10 = (int)(((uint)i40 << 25) | ((uint)i40 >> (32 - 25)));
+            l14 = (l30 + (l10 + l19));
+            i39 = (l14 ^ l22);
+            l19 = (int)(((uint)i39 << 16) | ((uint)i39 >> (32 - 16)));
+            l13 = (l13 + l19);
+            i38 = (l13 ^ l10);
+            l10 = (int)(((uint)i38 << 20) | ((uint)i38 >> (32 - 20)));
+            l14 = (l37 + (l10 + l14));
+            i37 = (l14 ^ l19);
+            l19 = (int)(((uint)i37 << 24) | ((uint)i37 >> (32 - 24)));
+            l13 = (l19 + l13);
+            l22 = (l21 + l13);
+            i36 = (l22 ^ l12);
+            l12 = (int)(((uint)i36 << 20) | ((uint)i36 >> (32 - 20)));
+            l23 = (l34 + (l12 + l23));
+            i35 = (l23 ^ l21);
+            l21 = (int)(((uint)i35 << 24) | ((uint)i35 >> (32 - 24)));
+            l22 = (l21 + l22);
+            i35 = (l22 ^ l12);
+            l12 = (int)(((uint)i35 << 25) | ((uint)i35 >> (32 - 25)));
+            i38 = (l10 ^ l13);
+            l13 = (int)(((uint)i38 << 25) | ((uint)i38 >> (32 - 25)));
+            l10 = (l27 + (l13 + l8));
+            i38 = (l7 ^ l9);
+            l9 = (int)(((uint)i38 << 24) | ((uint)i38 >> (32 - 24)));
+            i37 = (l10 ^ l9);
+            l7 = (int)(((uint)i37 << 16) | ((uint)i37 >> (32 - 16)));
+            l11 = (l11 + l15);
+            l15 = (l7 + l11);
+            i37 = (l15 ^ l13);
+            l13 = (int)(((uint)i37 << 20) | ((uint)i37 >> (32 - 20)));
+            l10 = (l38 + (l13 + l10));
+            l8 = (l37 + (l12 + l10));
+            i37 = (l6 ^ l11);
+            l11 = (int)(((uint)i37 << 25) | ((uint)i37 >> (32 - 25)));
+            l14 = (l36 + (l11 + l14));
+            i36 = (l14 ^ l20);
+            l6 = (int)(((uint)i36 << 16) | ((uint)i36 >> (32 - 16)));
+            l9 = (l9 + l17);
+            l17 = (l6 + l9);
+            i36 = (l17 ^ l11);
+            l11 = (int)(((uint)i36 << 20) | ((uint)i36 >> (32 - 20)));
+            l14 = (l25 + (l11 + l14));
+            i35 = (l14 ^ l6);
+            l6 = (int)(((uint)i35 << 24) | ((uint)i35 >> (32 - 24)));
+            i34 = (l8 ^ l6);
+            l20 = (int)(((uint)i34 << 16) | ((uint)i34 >> (32 - 16)));
+            i38 = (l9 ^ l16);
+            l9 = (int)(((uint)i38 << 25) | ((uint)i38 >> (32 - 25)));
+            l18 = (l39 + (l9 + l18));
+            i36 = (l19 ^ l18);
+            l19 = (int)(((uint)i36 << 16) | ((uint)i36 >> (32 - 16)));
+            l16 = (l19 + l24);
+            i36 = (l16 ^ l9);
+            l9 = (int)(((uint)i36 << 20) | ((uint)i36 >> (32 - 20)));
+            l18 = (l30 + (l9 + l18));
+            i35 = (l18 ^ l19);
+            l19 = (int)(((uint)i35 << 24) | ((uint)i35 >> (32 - 24)));
+            l16 = (l19 + l16);
+            l24 = (l20 + l16);
+            i34 = (l24 ^ l12);
+            l12 = (int)(((uint)i34 << 20) | ((uint)i34 >> (32 - 20)));
+            l8 = (l32 + (l12 + l8));
+            i33 = (l8 ^ l20);
+            l20 = (int)(((uint)i33 << 24) | ((uint)i33 >> (32 - 24)));
+            l24 = (l20 + l24);
+            i33 = (l24 ^ l12);
+            l12 = (int)(((uint)i33 << 25) | ((uint)i33 >> (32 - 25)));
+            i37 = (l9 ^ l16);
+            l9 = (int)(((uint)i37 << 25) | ((uint)i37 >> (32 - 25)));
+            l16 = (l35 + (l23 + l9));
+            i36 = (l7 ^ l10);
+            l10 = (int)(((uint)i36 << 24) | ((uint)i36 >> (32 - 24)));
+            i35 = (l16 ^ l10);
+            l7 = (int)(((uint)i35 << 16) | ((uint)i35 >> (32 - 16)));
+            l6 = (l6 + l17);
+            l17 = (l7 + l6);
+            i35 = (l17 ^ l9);
+            l9 = (int)(((uint)i35 << 20) | ((uint)i35 >> (32 - 20)));
+            l16 = (l31 + (l9 + l16));
+            l23 = (l38 + (l12 + l16));
+            i35 = (l6 ^ l11);
+            l11 = (int)(((uint)i35 << 25) | ((uint)i35 >> (32 - 25)));
+            l6 = (l28 + (l11 + l18));
+            i34 = (l6 ^ l21);
+            l18 = (int)(((uint)i34 << 16) | ((uint)i34 >> (32 - 16)));
+            l10 = (l10 + l15);
+            l15 = (l18 + l10);
+            i34 = (l15 ^ l11);
+            l11 = (int)(((uint)i34 << 20) | ((uint)i34 >> (32 - 20)));
+            l6 = (l29 + (l11 + l6));
+            i33 = (l6 ^ l18);
+            l18 = (int)(((uint)i33 << 24) | ((uint)i33 >> (32 - 24)));
+            i32 = (l23 ^ l18);
+            l21 = (int)(((uint)i32 << 16) | ((uint)i32 >> (32 - 16)));
+            i35 = (l10 ^ l13);
+            l13 = (int)(((uint)i35 << 25) | ((uint)i35 >> (32 - 25)));
+            l10 = (l5 + (l13 + l14));
+            i34 = (l10 ^ l19);
+            l14 = (int)(((uint)i34 << 16) | ((uint)i34 >> (32 - 16)));
+            l19 = (l14 + l22);
+            i34 = (l19 ^ l13);
+            l13 = (int)(((uint)i34 << 20) | ((uint)i34 >> (32 - 20)));
+            l10 = (l33 + (l13 + l10));
+            i33 = (l10 ^ l14);
+            l14 = (int)(((uint)i33 << 24) | ((uint)i33 >> (32 - 24)));
+            l19 = (l14 + l19);
+            l22 = (l21 + l19);
+            i32 = (l22 ^ l12);
+            l12 = (int)(((uint)i32 << 20) | ((uint)i32 >> (32 - 20)));
+            l23 = (l26 + (l12 + l23));
+            i37 = (l7 ^ l16);
+            l7 = (int)(((uint)i37 << 24) | ((uint)i37 >> (32 - 24)));
+            l17 = (l7 + l17);
+            i36 = (l9 ^ l17);
+            l9 = (int)(((uint)i36 << 25) | ((uint)i36 >> (32 - 25)));
+            l6 = (l37 + (l6 + l9));
+            i33 = (l14 ^ l6);
+            l14 = (int)(((uint)i33 << 16) | ((uint)i33 >> (32 - 16)));
+            l16 = (l14 + l24);
+            i33 = (l16 ^ l9);
+            l9 = (int)(((uint)i33 << 20) | ((uint)i33 >> (32 - 20)));
+            l6 = (l25 + (l9 + l6));
+            i32 = (l6 ^ l14);
+            l14 = (int)(((uint)i32 << 24) | ((uint)i32 >> (32 - 24)));
+            l16 = (l14 + l16);
+            i32 = (l16 ^ l9);
+            l9 = (int)(((uint)i32 << 25) | ((uint)i32 >> (32 - 25)));
+            l24 = (l27 + (l23 + l9));
+            i34 = (l13 ^ l19);
+            l13 = (int)(((uint)i34 << 25) | ((uint)i34 >> (32 - 25)));
+            l8 = (l35 + (l13 + l8));
+            i32 = (l7 ^ l8);
+            l7 = (int)(((uint)i32 << 16) | ((uint)i32 >> (32 - 16)));
+            l15 = (l15 + l18);
+            l18 = (l7 + l15);
+            i32 = (l18 ^ l13);
+            l13 = (int)(((uint)i32 << 20) | ((uint)i32 >> (32 - 20)));
+            l8 = (l33 + (l13 + l8));
+            i31 = (l8 ^ l7);
+            l7 = (int)(((uint)i31 << 24) | ((uint)i31 >> (32 - 24)));
+            i30 = (l24 ^ l7);
+            l19 = (int)(((uint)i30 << 16) | ((uint)i30 >> (32 - 16)));
+            i34 = (l11 ^ l15);
+            l11 = (int)(((uint)i34 << 25) | ((uint)i34 >> (32 - 25)));
+            l10 = (l29 + (l11 + l10));
+            i33 = (l10 ^ l20);
+            l15 = (int)(((uint)i33 << 16) | ((uint)i33 >> (32 - 16)));
+            l17 = (l17 + l15);
+            i32 = (l17 ^ l11);
+            l11 = (int)(((uint)i32 << 20) | ((uint)i32 >> (32 - 20)));
+            l10 = (l5 + (l11 + l10));
+            i31 = (l10 ^ l15);
+            l15 = (int)(((uint)i31 << 24) | ((uint)i31 >> (32 - 24)));
+            l17 = (l15 + l17);
+            l20 = (l19 + l17);
+            i30 = (l20 ^ l9);
+            l9 = (int)(((uint)i30 << 20) | ((uint)i30 >> (32 - 20)));
+            l24 = (l36 + (l9 + l24));
+            i29 = (l24 ^ l19);
+            l19 = (int)(((uint)i29 << 24) | ((uint)i29 >> (32 - 24)));
+            l20 = (l19 + l20);
+            i29 = (l20 ^ l9);
+            l9 = (int)(((uint)i29 << 25) | ((uint)i29 >> (32 - 25)));
+            i32 = (l11 ^ l17);
+            l11 = (int)(((uint)i32 << 25) | ((uint)i32 >> (32 - 25)));
+            l6 = (l30 + (l11 + l6));
+            i32 = (l21 ^ l23);
+            l17 = (int)(((uint)i32 << 24) | ((uint)i32 >> (32 - 24)));
+            i31 = (l6 ^ l17);
+            l21 = (int)(((uint)i31 << 16) | ((uint)i31 >> (32 - 16)));
+            l7 = (l7 + l18);
+            l18 = (l21 + l7);
+            i31 = (l18 ^ l11);
+            l11 = (int)(((uint)i31 << 20) | ((uint)i31 >> (32 - 20)));
+            l6 = (l39 + (l11 + l6));
+            l23 = (l32 + (l9 + l6));
+            i31 = (l7 ^ l13);
+            l13 = (int)(((uint)i31 << 25) | ((uint)i31 >> (32 - 25)));
+            l10 = (l31 + (l13 + l10));
+            i30 = (l10 ^ l14);
+            l14 = (int)(((uint)i30 << 16) | ((uint)i30 >> (32 - 16)));
+            l7 = (l17 + l22);
+            l17 = (l14 + l7);
+            i30 = (l17 ^ l13);
+            l13 = (int)(((uint)i30 << 20) | ((uint)i30 >> (32 - 20)));
+            l10 = (l34 + (l13 + l10));
+            i29 = (l10 ^ l14);
+            l14 = (int)(((uint)i29 << 24) | ((uint)i29 >> (32 - 24)));
+            i28 = (l23 ^ l14);
+            l22 = (int)(((uint)i28 << 16) | ((uint)i28 >> (32 - 16)));
+            i33 = (l7 ^ l12);
+            l12 = (int)(((uint)i33 << 25) | ((uint)i33 >> (32 - 25)));
+            l7 = (l32 + (l8 + l12));
+            i30 = (l15 ^ l7);
+            l15 = (int)(((uint)i30 << 16) | ((uint)i30 >> (32 - 16)));
+            l8 = (l15 + l16);
+            i30 = (l8 ^ l12);
+            l12 = (int)(((uint)i30 << 20) | ((uint)i30 >> (32 - 20)));
+            l7 = (l28 + (l12 + l7));
+            i29 = (l7 ^ l15);
+            l15 = (int)(((uint)i29 << 24) | ((uint)i29 >> (32 - 24)));
+            l8 = (l15 + l8);
+            l16 = (l22 + l8);
+            i28 = (l16 ^ l9);
+            l9 = (int)(((uint)i28 << 20) | ((uint)i28 >> (32 - 20)));
+            l23 = (l27 + (l9 + l23));
+            i27 = (l23 ^ l22);
+            l22 = (int)(((uint)i27 << 24) | ((uint)i27 >> (32 - 24)));
+            l16 = (l22 + l16);
+            i27 = (l16 ^ l9);
+            l9 = (int)(((uint)i27 << 25) | ((uint)i27 >> (32 - 25)));
+            i30 = (l8 ^ l12);
+            l12 = (int)(((uint)i30 << 25) | ((uint)i30 >> (32 - 25)));
+            l8 = (l37 + (l12 + l24));
+            i30 = (l6 ^ l21);
+            l6 = (int)(((uint)i30 << 24) | ((uint)i30 >> (32 - 24)));
+            i29 = (l8 ^ l6);
+            l21 = (int)(((uint)i29 << 16) | ((uint)i29 >> (32 - 16)));
+            l14 = (l14 + l17);
+            l17 = (l21 + l14);
+            i29 = (l17 ^ l12);
+            l12 = (int)(((uint)i29 << 20) | ((uint)i29 >> (32 - 20)));
+            l8 = (l39 + (l12 + l8));
+            l24 = (l38 + (l9 + l8));
+            i29 = (l13 ^ l14);
+            l13 = (int)(((uint)i29 << 25) | ((uint)i29 >> (32 - 25)));
+            l14 = (l26 + (l13 + l7));
+            i28 = (l14 ^ l19);
+            l7 = (int)(((uint)i28 << 16) | ((uint)i28 >> (32 - 16)));
+            l6 = (l6 + l18);
+            l18 = (l7 + l6);
+            i28 = (l18 ^ l13);
+            l13 = (int)(((uint)i28 << 20) | ((uint)i28 >> (32 - 20)));
+            l14 = (l29 + (l13 + l14));
+            i27 = (l14 ^ l7);
+            l7 = (int)(((uint)i27 << 24) | ((uint)i27 >> (32 - 24)));
+            i26 = (l24 ^ l7);
+            l19 = (int)(((uint)i26 << 16) | ((uint)i26 >> (32 - 16)));
+            i29 = (l6 ^ l11);
+            l11 = (int)(((uint)i29 << 25) | ((uint)i29 >> (32 - 25)));
+            l10 = (l31 + (l11 + l10));
+            i28 = (l10 ^ l15);
+            l15 = (int)(((uint)i28 << 16) | ((uint)i28 >> (32 - 16)));
+            l6 = (l15 + l20);
+            i28 = (l6 ^ l11);
+            l11 = (int)(((uint)i28 << 20) | ((uint)i28 >> (32 - 20)));
+            l10 = (l28 + (l11 + l10));
+            i27 = (l10 ^ l15);
+            l15 = (int)(((uint)i27 << 24) | ((uint)i27 >> (32 - 24)));
+            l6 = (l15 + l6);
+            l20 = (l19 + l6);
+            i26 = (l20 ^ l9);
+            l9 = (int)(((uint)i26 << 20) | ((uint)i26 >> (32 - 20)));
+            l24 = (l25 + (l9 + l24));
+            i25 = (l24 ^ l19);
+            l19 = (int)(((uint)i25 << 24) | ((uint)i25 >> (32 - 24)));
+            l20 = (l19 + l20);
+            i25 = (l20 ^ l9);
+            l9 = (int)(((uint)i25 << 25) | ((uint)i25 >> (32 - 25)));
+            i28 = (l6 ^ l11);
+            l11 = (int)(((uint)i28 << 25) | ((uint)i28 >> (32 - 25)));
+            l6 = (l33 + (l11 + l23));
+            i28 = (l8 ^ l21);
+            l8 = (int)(((uint)i28 << 24) | ((uint)i28 >> (32 - 24)));
+            i27 = (l6 ^ l8);
+            l21 = (int)(((uint)i27 << 16) | ((uint)i27 >> (32 - 16)));
+            l7 = (l7 + l18);
+            l18 = (l21 + l7);
+            i27 = (l18 ^ l11);
+            l11 = (int)(((uint)i27 << 20) | ((uint)i27 >> (32 - 20)));
+            l6 = (l34 + (l11 + l6));
+            l23 = (l27 + (l9 + l6));
+            i27 = (l7 ^ l13);
+            l13 = (int)(((uint)i27 << 25) | ((uint)i27 >> (32 - 25)));
+            l10 = (l35 + (l13 + l10));
+            i26 = (l10 ^ l22);
+            l7 = (int)(((uint)i26 << 16) | ((uint)i26 >> (32 - 16)));
+            l8 = (l8 + l17);
+            l17 = (l7 + l8);
+            i26 = (l17 ^ l13);
+            l13 = (int)(((uint)i26 << 20) | ((uint)i26 >> (32 - 20)));
+            l10 = (l30 + (l13 + l10));
+            i25 = (l10 ^ l7);
+            l7 = (int)(((uint)i25 << 24) | ((uint)i25 >> (32 - 24)));
+            i24 = (l23 ^ l7);
+            l22 = (int)(((uint)i24 << 16) | ((uint)i24 >> (32 - 16)));
+            i28 = (l8 ^ l12);
+            l12 = (int)(((uint)i28 << 25) | ((uint)i28 >> (32 - 25)));
+            l14 = (l36 + (l12 + l14));
+            i26 = (l15 ^ l14);
+            l15 = (int)(((uint)i26 << 16) | ((uint)i26 >> (32 - 16)));
+            l8 = (l15 + l16);
+            i26 = (l8 ^ l12);
+            l12 = (int)(((uint)i26 << 20) | ((uint)i26 >> (32 - 20)));
+            l14 = (l5 + (l12 + l14));
+            i25 = (l14 ^ l15);
+            l15 = (int)(((uint)i25 << 24) | ((uint)i25 >> (32 - 24)));
+            l8 = (l15 + l8);
+            l16 = (l22 + l8);
+            i24 = (l16 ^ l9);
+            l9 = (int)(((uint)i24 << 20) | ((uint)i24 >> (32 - 20)));
+            l23 = (l5 + (l9 + l23));
+            i23 = (l23 ^ l22);
+            l22 = (int)(((uint)i23 << 24) | ((uint)i23 >> (32 - 24)));
+            l16 = (l22 + l16);
+            i23 = (l16 ^ l9);
+            l9 = (int)(((uint)i23 << 25) | ((uint)i23 >> (32 - 25)));
+            i26 = (l8 ^ l12);
+            l12 = (int)(((uint)i26 << 25) | ((uint)i26 >> (32 - 25)));
+            l8 = (l30 + (l12 + l24));
+            i26 = (l6 ^ l21);
+            l6 = (int)(((uint)i26 << 24) | ((uint)i26 >> (32 - 24)));
+            i25 = (l8 ^ l6);
+            l21 = (int)(((uint)i25 << 16) | ((uint)i25 >> (32 - 16)));
+            l7 = (l7 + l17);
+            l17 = (l21 + l7);
+            i25 = (l17 ^ l12);
+            l12 = (int)(((uint)i25 << 20) | ((uint)i25 >> (32 - 20)));
+            l8 = (l38 + (l12 + l8));
+            l24 = (l31 + (l9 + l8));
+            i25 = (l7 ^ l13);
+            l13 = (int)(((uint)i25 << 25) | ((uint)i25 >> (32 - 25)));
+            l14 = (l33 + (l13 + l14));
+            i24 = (l14 ^ l19);
+            l7 = (int)(((uint)i24 << 16) | ((uint)i24 >> (32 - 16)));
+            l6 = (l6 + l18);
+            l18 = (l7 + l6);
+            i24 = (l18 ^ l13);
+            l13 = (int)(((uint)i24 << 20) | ((uint)i24 >> (32 - 20)));
+            l14 = (l36 + (l13 + l14));
+            i23 = (l14 ^ l7);
+            l7 = (int)(((uint)i23 << 24) | ((uint)i23 >> (32 - 24)));
+            i22 = (l24 ^ l7);
+            l19 = (int)(((uint)i22 << 16) | ((uint)i22 >> (32 - 16)));
+            i25 = (l6 ^ l11);
+            l11 = (int)(((uint)i25 << 25) | ((uint)i25 >> (32 - 25)));
+            l10 = (l35 + (l11 + l10));
+            i24 = (l10 ^ l15);
+            l15 = (int)(((uint)i24 << 16) | ((uint)i24 >> (32 - 16)));
+            l6 = (l15 + l20);
+            i24 = (l6 ^ l11);
+            l11 = (int)(((uint)i24 << 20) | ((uint)i24 >> (32 - 20)));
+            l10 = (l32 + (l11 + l10));
+            i23 = (l10 ^ l15);
+            l15 = (int)(((uint)i23 << 24) | ((uint)i23 >> (32 - 24)));
+            l6 = (l15 + l6);
+            l20 = (l19 + l6);
+            i22 = (l20 ^ l9);
+            l9 = (int)(((uint)i22 << 20) | ((uint)i22 >> (32 - 20)));
+            l24 = (l26 + (l9 + l24));
+            i21 = (l24 ^ l19);
+            l19 = (int)(((uint)i21 << 24) | ((uint)i21 >> (32 - 24)));
+            l20 = (l19 + l20);
+            i21 = (l20 ^ l9);
+            l9 = (int)(((uint)i21 << 25) | ((uint)i21 >> (32 - 25)));
+            i24 = (l6 ^ l11);
+            l11 = (int)(((uint)i24 << 25) | ((uint)i24 >> (32 - 25)));
+            l6 = (l39 + (l11 + l23));
+            i24 = (l8 ^ l21);
+            l8 = (int)(((uint)i24 << 24) | ((uint)i24 >> (32 - 24)));
+            i23 = (l6 ^ l8);
+            l21 = (int)(((uint)i23 << 16) | ((uint)i23 >> (32 - 16)));
+            l7 = (l7 + l18);
+            l18 = (l21 + l7);
+            i23 = (l18 ^ l11);
+            l11 = (int)(((uint)i23 << 20) | ((uint)i23 >> (32 - 20)));
+            l6 = (l28 + (l11 + l6));
+            l23 = (l33 + (l9 + l6));
+            i23 = (l7 ^ l13);
+            l13 = (int)(((uint)i23 << 25) | ((uint)i23 >> (32 - 25)));
+            l10 = (l37 + (l13 + l10));
+            i22 = (l10 ^ l22);
+            l7 = (int)(((uint)i22 << 16) | ((uint)i22 >> (32 - 16)));
+            l8 = (l8 + l17);
+            l17 = (l7 + l8);
+            i22 = (l17 ^ l13);
+            l13 = (int)(((uint)i22 << 20) | ((uint)i22 >> (32 - 20)));
+            l10 = (l29 + (l13 + l10));
+            i21 = (l10 ^ l7);
+            l7 = (int)(((uint)i21 << 24) | ((uint)i21 >> (32 - 24)));
+            i20 = (l23 ^ l7);
+            l22 = (int)(((uint)i20 << 16) | ((uint)i20 >> (32 - 16)));
+            i24 = (l8 ^ l12);
+            l12 = (int)(((uint)i24 << 25) | ((uint)i24 >> (32 - 25)));
+            l14 = (l34 + (l12 + l14));
+            i22 = (l15 ^ l14);
+            l15 = (int)(((uint)i22 << 16) | ((uint)i22 >> (32 - 16)));
+            l8 = (l15 + l16);
+            i22 = (l8 ^ l12);
+            l12 = (int)(((uint)i22 << 20) | ((uint)i22 >> (32 - 20)));
+            l14 = (l25 + (l12 + l14));
+            i21 = (l14 ^ l15);
+            l15 = (int)(((uint)i21 << 24) | ((uint)i21 >> (32 - 24)));
+            l8 = (l15 + l8);
+            l16 = (l22 + l8);
+            i20 = (l16 ^ l9);
+            l9 = (int)(((uint)i20 << 20) | ((uint)i20 >> (32 - 20)));
+            l23 = (l29 + (l9 + l23));
+            i19 = (l23 ^ l22);
+            l22 = (int)(((uint)i19 << 24) | ((uint)i19 >> (32 - 24)));
+            l16 = (l22 + l16);
+            i19 = (l16 ^ l9);
+            l9 = (int)(((uint)i19 << 25) | ((uint)i19 >> (32 - 25)));
+            i22 = (l8 ^ l12);
+            l12 = (int)(((uint)i22 << 25) | ((uint)i22 >> (32 - 25)));
+            l8 = (l25 + (l12 + l24));
+            i22 = (l6 ^ l21);
+            l6 = (int)(((uint)i22 << 24) | ((uint)i22 >> (32 - 24)));
+            i21 = (l8 ^ l6);
+            l21 = (int)(((uint)i21 << 16) | ((uint)i21 >> (32 - 16)));
+            l7 = (l7 + l17);
+            l17 = (l21 + l7);
+            i21 = (l17 ^ l12);
+            l12 = (int)(((uint)i21 << 20) | ((uint)i21 >> (32 - 20)));
+            l8 = (l31 + (l12 + l8));
+            l24 = (l28 + (l9 + l8));
+            i21 = (l7 ^ l13);
+            l13 = (int)(((uint)i21 << 25) | ((uint)i21 >> (32 - 25)));
+            l14 = (l5 + (l13 + l14));
+            i20 = (l14 ^ l19);
+            l7 = (int)(((uint)i20 << 16) | ((uint)i20 >> (32 - 16)));
+            l6 = (l6 + l18);
+            l18 = (l7 + l6);
+            i20 = (l18 ^ l13);
+            l13 = (int)(((uint)i20 << 20) | ((uint)i20 >> (32 - 20)));
+            l14 = (l37 + (l13 + l14));
+            i19 = (l14 ^ l7);
+            l7 = (int)(((uint)i19 << 24) | ((uint)i19 >> (32 - 24)));
+            i18 = (l24 ^ l7);
+            l19 = (int)(((uint)i18 << 16) | ((uint)i18 >> (32 - 16)));
+            i21 = (l6 ^ l11);
+            l11 = (int)(((uint)i21 << 25) | ((uint)i21 >> (32 - 25)));
+            l10 = (l34 + (l11 + l10));
+            i20 = (l10 ^ l15);
+            l15 = (int)(((uint)i20 << 16) | ((uint)i20 >> (32 - 16)));
+            l6 = (l15 + l20);
+            i20 = (l6 ^ l11);
+            l11 = (int)(((uint)i20 << 20) | ((uint)i20 >> (32 - 20)));
+            l10 = (l30 + (l11 + l10));
+            i19 = (l10 ^ l15);
+            l15 = (int)(((uint)i19 << 24) | ((uint)i19 >> (32 - 24)));
+            l6 = (l15 + l6);
+            l20 = (l19 + l6);
+            i18 = (l20 ^ l9);
+            l9 = (int)(((uint)i18 << 20) | ((uint)i18 >> (32 - 20)));
+            l24 = (l27 + (l9 + l24));
+            i17 = (l24 ^ l19);
+            l19 = (int)(((uint)i17 << 24) | ((uint)i17 >> (32 - 24)));
+            l20 = (l19 + l20);
+            i17 = (l20 ^ l9);
+            l9 = (int)(((uint)i17 << 25) | ((uint)i17 >> (32 - 25)));
+            i20 = (l6 ^ l11);
+            l11 = (int)(((uint)i20 << 25) | ((uint)i20 >> (32 - 25)));
+            l6 = (l36 + (l11 + l23));
+            i20 = (l8 ^ l21);
+            l8 = (int)(((uint)i20 << 24) | ((uint)i20 >> (32 - 24)));
+            i19 = (l6 ^ l8);
+            l21 = (int)(((uint)i19 << 16) | ((uint)i19 >> (32 - 16)));
+            l7 = (l7 + l18);
+            l18 = (l21 + l7);
+            i19 = (l18 ^ l11);
+            l11 = (int)(((uint)i19 << 20) | ((uint)i19 >> (32 - 20)));
+            l6 = (l26 + (l11 + l6));
+            l23 = (l29 + (l9 + l6));
+            i19 = (l7 ^ l13);
+            l13 = (int)(((uint)i19 << 25) | ((uint)i19 >> (32 - 25)));
+            l10 = (l32 + (l13 + l10));
+            i18 = (l10 ^ l22);
+            l7 = (int)(((uint)i18 << 16) | ((uint)i18 >> (32 - 16)));
+            l8 = (l8 + l17);
+            l17 = (l7 + l8);
+            i18 = (l17 ^ l13);
+            l13 = (int)(((uint)i18 << 20) | ((uint)i18 >> (32 - 20)));
+            l10 = (l35 + (l13 + l10));
+            i17 = (l10 ^ l7);
+            l7 = (int)(((uint)i17 << 24) | ((uint)i17 >> (32 - 24)));
+            i16 = (l23 ^ l7);
+            l22 = (int)(((uint)i16 << 16) | ((uint)i16 >> (32 - 16)));
+            i20 = (l8 ^ l12);
+            l12 = (int)(((uint)i20 << 25) | ((uint)i20 >> (32 - 25)));
+            l14 = (l38 + (l12 + l14));
+            i18 = (l15 ^ l14);
+            l15 = (int)(((uint)i18 << 16) | ((uint)i18 >> (32 - 16)));
+            l8 = (l15 + l16);
+            i18 = (l8 ^ l12);
+            l12 = (int)(((uint)i18 << 20) | ((uint)i18 >> (32 - 20)));
+            l14 = (l39 + (l12 + l14));
+            i17 = (l14 ^ l15);
+            l15 = (int)(((uint)i17 << 24) | ((uint)i17 >> (32 - 24)));
+            l8 = (l15 + l8);
+            l16 = (l22 + l8);
+            i16 = (l16 ^ l9);
+            l9 = (int)(((uint)i16 << 20) | ((uint)i16 >> (32 - 20)));
+            l23 = (l35 + (l9 + l23));
+            i15 = (l23 ^ l22);
+            l22 = (int)(((uint)i15 << 24) | ((uint)i15 >> (32 - 24)));
+            l16 = (l22 + l16);
+            i15 = (l16 ^ l9);
+            l9 = (int)(((uint)i15 << 25) | ((uint)i15 >> (32 - 25)));
+            i18 = (l8 ^ l12);
+            l12 = (int)(((uint)i18 << 25) | ((uint)i18 >> (32 - 25)));
+            l8 = (l36 + (l12 + l24));
+            i18 = (l6 ^ l21);
+            l6 = (int)(((uint)i18 << 24) | ((uint)i18 >> (32 - 24)));
+            i17 = (l8 ^ l6);
+            l21 = (int)(((uint)i17 << 16) | ((uint)i17 >> (32 - 16)));
+            l7 = (l7 + l17);
+            l17 = (l21 + l7);
+            i17 = (l17 ^ l12);
+            l12 = (int)(((uint)i17 << 20) | ((uint)i17 >> (32 - 20)));
+            l8 = (l30 + (l12 + l8));
+            l24 = (l25 + (l9 + l8));
+            i17 = (l7 ^ l13);
+            l13 = (int)(((uint)i17 << 25) | ((uint)i17 >> (32 - 25)));
+            l14 = (l39 + (l13 + l14));
+            i16 = (l14 ^ l19);
+            l7 = (int)(((uint)i16 << 16) | ((uint)i16 >> (32 - 16)));
+            l6 = (l6 + l18);
+            l18 = (l7 + l6);
+            i16 = (l18 ^ l13);
+            l13 = (int)(((uint)i16 << 20) | ((uint)i16 >> (32 - 20)));
+            l14 = (l26 + (l13 + l14));
+            i15 = (l14 ^ l7);
+            l7 = (int)(((uint)i15 << 24) | ((uint)i15 >> (32 - 24)));
+            i14 = (l24 ^ l7);
+            l19 = (int)(((uint)i14 << 16) | ((uint)i14 >> (32 - 16)));
+            i17 = (l6 ^ l11);
+            l11 = (int)(((uint)i17 << 25) | ((uint)i17 >> (32 - 25)));
+            l10 = (l28 + (l11 + l10));
+            i16 = (l10 ^ l15);
+            l15 = (int)(((uint)i16 << 16) | ((uint)i16 >> (32 - 16)));
+            l6 = (l15 + l20);
+            i16 = (l6 ^ l11);
+            l11 = (int)(((uint)i16 << 20) | ((uint)i16 >> (32 - 20)));
+            l10 = (l38 + (l11 + l10));
+            i15 = (l10 ^ l15);
+            l15 = (int)(((uint)i15 << 24) | ((uint)i15 >> (32 - 24)));
+            l6 = (l15 + l6);
+            l20 = (l19 + l6);
+            i14 = (l20 ^ l9);
+            l9 = (int)(((uint)i14 << 20) | ((uint)i14 >> (32 - 20)));
+            l24 = (l37 + (l9 + l24));
+            i13 = (l24 ^ l19);
+            l19 = (int)(((uint)i13 << 24) | ((uint)i13 >> (32 - 24)));
+            l20 = (l19 + l20);
+            i13 = (l20 ^ l9);
+            l9 = (int)(((uint)i13 << 25) | ((uint)i13 >> (32 - 25)));
+            i16 = (l6 ^ l11);
+            l11 = (int)(((uint)i16 << 25) | ((uint)i16 >> (32 - 25)));
+            l6 = (l5 + (l11 + l23));
+            i16 = (l8 ^ l21);
+            l8 = (int)(((uint)i16 << 24) | ((uint)i16 >> (32 - 24)));
+            i15 = (l6 ^ l8);
+            l21 = (int)(((uint)i15 << 16) | ((uint)i15 >> (32 - 16)));
+            l7 = (l7 + l18);
+            l18 = (l21 + l7);
+            i15 = (l18 ^ l11);
+            l11 = (int)(((uint)i15 << 20) | ((uint)i15 >> (32 - 20)));
+            l6 = (l32 + (l11 + l6));
+            l23 = (l26 + (l9 + l6));
+            i15 = (l7 ^ l13);
+            l13 = (int)(((uint)i15 << 25) | ((uint)i15 >> (32 - 25)));
+            l10 = (l34 + (l13 + l10));
+            i14 = (l10 ^ l22);
+            l7 = (int)(((uint)i14 << 16) | ((uint)i14 >> (32 - 16)));
+            l8 = (l8 + l17);
+            l17 = (l7 + l8);
+            i14 = (l17 ^ l13);
+            l13 = (int)(((uint)i14 << 20) | ((uint)i14 >> (32 - 20)));
+            l10 = (l31 + (l13 + l10));
+            i13 = (l10 ^ l7);
+            l7 = (int)(((uint)i13 << 24) | ((uint)i13 >> (32 - 24)));
+            i12 = (l23 ^ l7);
+            l22 = (int)(((uint)i12 << 16) | ((uint)i12 >> (32 - 16)));
+            i16 = (l8 ^ l12);
+            l12 = (int)(((uint)i16 << 25) | ((uint)i16 >> (32 - 25)));
+            l14 = (l27 + (l12 + l14));
+            i14 = (l15 ^ l14);
+            l15 = (int)(((uint)i14 << 16) | ((uint)i14 >> (32 - 16)));
+            l8 = (l15 + l16);
+            i14 = (l8 ^ l12);
+            l12 = (int)(((uint)i14 << 20) | ((uint)i14 >> (32 - 20)));
+            l14 = (l33 + (l12 + l14));
+            i13 = (l14 ^ l15);
+            l15 = (int)(((uint)i13 << 24) | ((uint)i13 >> (32 - 24)));
+            l8 = (l15 + l8);
+            l16 = (l22 + l8);
+            i12 = (l16 ^ l9);
+            l9 = (int)(((uint)i12 << 20) | ((uint)i12 >> (32 - 20)));
+            l23 = (l37 + (l9 + l23));
+            i11 = (l23 ^ l22);
+            l22 = (int)(((uint)i11 << 24) | ((uint)i11 >> (32 - 24)));
+            l16 = (l22 + l16);
+            i11 = (l16 ^ l9);
+            l9 = (int)(((uint)i11 << 25) | ((uint)i11 >> (32 - 25)));
+            i14 = (l8 ^ l12);
+            l12 = (int)(((uint)i14 << 25) | ((uint)i14 >> (32 - 25)));
+            l8 = (l31 + (l12 + l24));
+            i14 = (l6 ^ l21);
+            l6 = (int)(((uint)i14 << 24) | ((uint)i14 >> (32 - 24)));
+            i13 = (l8 ^ l6);
+            l21 = (int)(((uint)i13 << 16) | ((uint)i13 >> (32 - 16)));
+            l7 = (l7 + l17);
+            l17 = (l21 + l7);
+            i13 = (l17 ^ l12);
+            l12 = (int)(((uint)i13 << 20) | ((uint)i13 >> (32 - 20)));
+            l8 = (l27 + (l12 + l8));
+            l24 = (l33 + (l9 + l8));
+            i13 = (l7 ^ l13);
+            l13 = (int)(((uint)i13 << 25) | ((uint)i13 >> (32 - 25)));
+            l14 = (l29 + (l13 + l14));
+            i12 = (l14 ^ l19);
+            l7 = (int)(((uint)i12 << 16) | ((uint)i12 >> (32 - 16)));
+            l6 = (l6 + l18);
+            l18 = (l7 + l6);
+            i12 = (l18 ^ l13);
+            l13 = (int)(((uint)i12 << 20) | ((uint)i12 >> (32 - 20)));
+            l14 = (l28 + (l13 + l14));
+            i11 = (l14 ^ l7);
+            l7 = (int)(((uint)i11 << 24) | ((uint)i11 >> (32 - 24)));
+            i10 = (l24 ^ l7);
+            l19 = (int)(((uint)i10 << 16) | ((uint)i10 >> (32 - 16)));
+            i13 = (l6 ^ l11);
+            l11 = (int)(((uint)i13 << 25) | ((uint)i13 >> (32 - 25)));
+            l10 = (l32 + (l11 + l10));
+            i12 = (l10 ^ l15);
+            l15 = (int)(((uint)i12 << 16) | ((uint)i12 >> (32 - 16)));
+            l6 = (l15 + l20);
+            i12 = (l6 ^ l11);
+            l11 = (int)(((uint)i12 << 20) | ((uint)i12 >> (32 - 20)));
+            l10 = (l39 + (l11 + l10));
+            i11 = (l10 ^ l15);
+            l15 = (int)(((uint)i11 << 24) | ((uint)i11 >> (32 - 24)));
+            l6 = (l15 + l6);
+            l20 = (l19 + l6);
+            i10 = (l20 ^ l9);
+            l9 = (int)(((uint)i10 << 20) | ((uint)i10 >> (32 - 20)));
+            l24 = (l30 + (l9 + l24));
+            i9 = (l24 ^ l19);
+            l19 = (int)(((uint)i9 << 24) | ((uint)i9 >> (32 - 24)));
+            l20 = (l19 + l20);
+            i9 = (l20 ^ l9);
+            l9 = (int)(((uint)i9 << 25) | ((uint)i9 >> (32 - 25)));
+            i12 = (l6 ^ l11);
+            l11 = (int)(((uint)i12 << 25) | ((uint)i12 >> (32 - 25)));
+            l6 = (l35 + (l11 + l23));
+            i12 = (l8 ^ l21);
+            l8 = (int)(((uint)i12 << 24) | ((uint)i12 >> (32 - 24)));
+            i11 = (l6 ^ l8);
+            l21 = (int)(((uint)i11 << 16) | ((uint)i11 >> (32 - 16)));
+            l7 = (l7 + l18);
+            l18 = (l21 + l7);
+            i11 = (l18 ^ l11);
+            l11 = (int)(((uint)i11 << 20) | ((uint)i11 >> (32 - 20)));
+            l6 = (l5 + (l11 + l6));
+            l23 = (l34 + (l9 + l6));
+            i11 = (l7 ^ l13);
+            l13 = (int)(((uint)i11 << 25) | ((uint)i11 >> (32 - 25)));
+            l10 = (l38 + (l13 + l10));
+            i10 = (l10 ^ l22);
+            l7 = (int)(((uint)i10 << 16) | ((uint)i10 >> (32 - 16)));
+            l8 = (l8 + l17);
+            l17 = (l7 + l8);
+            i10 = (l17 ^ l13);
+            l13 = (int)(((uint)i10 << 20) | ((uint)i10 >> (32 - 20)));
+            l10 = (l36 + (l13 + l10));
+            i9 = (l10 ^ l7);
+            l7 = (int)(((uint)i9 << 24) | ((uint)i9 >> (32 - 24)));
+            i8 = (l23 ^ l7);
+            l22 = (int)(((uint)i8 << 16) | ((uint)i8 >> (32 - 16)));
+            i12 = (l8 ^ l12);
+            l12 = (int)(((uint)i12 << 25) | ((uint)i12 >> (32 - 25)));
+            l14 = (l25 + (l12 + l14));
+            i10 = (l15 ^ l14);
+            l15 = (int)(((uint)i10 << 16) | ((uint)i10 >> (32 - 16)));
+            l8 = (l15 + l16);
+            i10 = (l8 ^ l12);
+            l12 = (int)(((uint)i10 << 20) | ((uint)i10 >> (32 - 20)));
+            l14 = (l34 + (l12 + l14));
+            i9 = (l14 ^ l15);
+            l15 = (int)(((uint)i9 << 24) | ((uint)i9 >> (32 - 24)));
+            l8 = (l15 + l8);
+            l16 = (l22 + l8);
+            i8 = (l16 ^ l9);
+            l9 = (int)(((uint)i8 << 20) | ((uint)i8 >> (32 - 20)));
+            l23 = (l38 + (l9 + l23));
+            i7 = (l23 ^ l22);
+            l22 = (int)(((uint)i7 << 24) | ((uint)i7 >> (32 - 24)));
+            l16 = (l22 + l16);
+            i7 = (l16 ^ l9);
+            l9 = (int)(((uint)i7 << 25) | ((uint)i7 >> (32 - 25)));
+            i10 = (l8 ^ l12);
+            l12 = (int)(((uint)i10 << 25) | ((uint)i10 >> (32 - 25)));
+            l8 = (l5 + (l12 + l24));
+            i10 = (l6 ^ l21);
+            l6 = (int)(((uint)i10 << 24) | ((uint)i10 >> (32 - 24)));
+            i9 = (l8 ^ l6);
+            l21 = (int)(((uint)i9 << 16) | ((uint)i9 >> (32 - 16)));
+            l7 = (l7 + l17);
+            l17 = (l21 + l7);
+            i9 = (l17 ^ l12);
+            l12 = (int)(((uint)i9 << 20) | ((uint)i9 >> (32 - 20)));
+            l8 = (l25 + (l12 + l8));
+            l24 = (l30 + (l9 + l8));
+            i9 = (l7 ^ l13);
+            l13 = (int)(((uint)i9 << 25) | ((uint)i9 >> (32 - 25)));
+            l14 = (l37 + (l13 + l14));
+            i8 = (l14 ^ l19);
+            l7 = (int)(((uint)i8 << 16) | ((uint)i8 >> (32 - 16)));
+            l6 = (l6 + l18);
+            l18 = (l7 + l6);
+            i8 = (l18 ^ l13);
+            l13 = (int)(((uint)i8 << 20) | ((uint)i8 >> (32 - 20)));
+            l14 = (l31 + (l13 + l14));
+            i7 = (l14 ^ l7);
+            l7 = (int)(((uint)i7 << 24) | ((uint)i7 >> (32 - 24)));
+            i6 = (l24 ^ l7);
+            l19 = (int)(((uint)i6 << 16) | ((uint)i6 >> (32 - 16)));
+            i9 = (l6 ^ l11);
+            l11 = (int)(((uint)i9 << 25) | ((uint)i9 >> (32 - 25)));
+            l10 = (l39 + (l11 + l10));
+            i8 = (l10 ^ l15);
+            l15 = (int)(((uint)i8 << 16) | ((uint)i8 >> (32 - 16)));
+            l6 = (l15 + l20);
+            i8 = (l6 ^ l11);
+            l11 = (int)(((uint)i8 << 20) | ((uint)i8 >> (32 - 20)));
+            l10 = (l27 + (l11 + l10));
+            i7 = (l10 ^ l15);
+            l15 = (int)(((uint)i7 << 24) | ((uint)i7 >> (32 - 24)));
+            l6 = (l15 + l6);
+            l20 = (l19 + l6);
+            i6 = (l20 ^ l9);
+            l9 = (int)(((uint)i6 << 20) | ((uint)i6 >> (32 - 20)));
+            l24 = (l35 + (l9 + l24));
+            i5 = (l24 ^ l19);
+            l19 = (int)(((uint)i5 << 24) | ((uint)i5 >> (32 - 24)));
+            l20 = (l19 + l20);
+            i5 = (l20 ^ l9);
+            l9 = (int)(((uint)i5 << 25) | ((uint)i5 >> (32 - 25)));
+            i8 = (l6 ^ l11);
+            l11 = (int)(((uint)i8 << 25) | ((uint)i8 >> (32 - 25)));
+            l6 = (l29 + (l11 + l23));
+            i8 = (l8 ^ l21);
+            l8 = (int)(((uint)i8 << 24) | ((uint)i8 >> (32 - 24)));
+            i7 = (l6 ^ l8);
+            l21 = (int)(((uint)i7 << 16) | ((uint)i7 >> (32 - 16)));
+            l7 = (l7 + l18);
+            l18 = (l21 + l7);
+            i7 = (l18 ^ l11);
+            l11 = (int)(((uint)i7 << 20) | ((uint)i7 >> (32 - 20)));
+            l6 = (l33 + (l11 + l6));
+            l30 = (l30 + (l9 + l6));
+            i7 = (l7 ^ l13);
+            l13 = (int)(((uint)i7 << 25) | ((uint)i7 >> (32 - 25)));
+            l10 = (l26 + (l13 + l10));
+            i6 = (l10 ^ l22);
+            l7 = (int)(((uint)i6 << 16) | ((uint)i6 >> (32 - 16)));
+            l8 = (l8 + l17);
+            l17 = (l7 + l8);
+            i6 = (l17 ^ l13);
+            l13 = (int)(((uint)i6 << 20) | ((uint)i6 >> (32 - 20)));
+            l10 = (l32 + (l13 + l10));
+            i5 = (l10 ^ l7);
+            l7 = (int)(((uint)i5 << 24) | ((uint)i5 >> (32 - 24)));
+            i4 = (l30 ^ l7);
+            l22 = (int)(((uint)i4 << 16) | ((uint)i4 >> (32 - 16)));
+            i8 = (l8 ^ l12);
+            l12 = (int)(((uint)i8 << 25) | ((uint)i8 >> (32 - 25)));
+            l14 = (l28 + (l12 + l14));
+            i6 = (l15 ^ l14);
+            l15 = (int)(((uint)i6 << 16) | ((uint)i6 >> (32 - 16)));
+            l8 = (l15 + l16);
+            i6 = (l8 ^ l12);
+            l12 = (int)(((uint)i6 << 20) | ((uint)i6 >> (32 - 20)));
+            l14 = (l36 + (l12 + l14));
+            i5 = (l14 ^ l15);
+            l15 = (int)(((uint)i5 << 24) | ((uint)i5 >> (32 - 24)));
+            l8 = (l15 + l8);
+            l16 = (l22 + l8);
+            i4 = (l16 ^ l9);
+            l9 = (int)(((uint)i4 << 20) | ((uint)i4 >> (32 - 20)));
+            l30 = (l33 + (l9 + l30));
+            i3 = (l30 ^ l22);
+            l33 = (int)(((uint)i3 << 24) | ((uint)i3 >> (32 - 24)));
+            l16 = (l33 + l16);
+            i3 = (l16 ^ l9);
+            l9 = (int)(((uint)i3 << 25) | ((uint)i3 >> (32 - 25)));
+            i6 = (l8 ^ l12);
+            l12 = (int)(((uint)i6 << 25) | ((uint)i6 >> (32 - 25)));
+            l28 = (l28 + (l12 + l24));
+            i6 = (l6 ^ l21);
+            l8 = (int)(((uint)i6 << 24) | ((uint)i6 >> (32 - 24)));
+            i5 = (l28 ^ l8);
+            l6 = (int)(((uint)i5 << 16) | ((uint)i5 >> (32 - 16)));
+            l7 = (l7 + l17);
+            l17 = (l6 + l7);
+            i5 = (l17 ^ l12);
+            l12 = (int)(((uint)i5 << 20) | ((uint)i5 >> (32 - 20)));
+            l28 = (l35 + (l12 + l28));
+            l26 = (l26 + (l9 + l28));
+            i5 = (l7 ^ l13);
+            l35 = (int)(((uint)i5 << 25) | ((uint)i5 >> (32 - 25)));
+            l32 = (l32 + (l35 + l14));
+            i4 = (l32 ^ l19);
+            l13 = (int)(((uint)i4 << 16) | ((uint)i4 >> (32 - 16)));
+            l14 = (l8 + l18);
+            l7 = (l13 + l14);
+            i4 = (l7 ^ l35);
+            l35 = (int)(((uint)i4 << 20) | ((uint)i4 >> (32 - 20)));
+            l32 = (l34 + (l35 + l32));
+            i3 = (l32 ^ l13);
+            l34 = (int)(((uint)i3 << 24) | ((uint)i3 >> (32 - 24)));
+            i2 = (l26 ^ l34);
+            l13 = (int)(((uint)i2 << 16) | ((uint)i2 >> (32 - 16)));
+            i5 = (l11 ^ l14);
+            l11 = (int)(((uint)i5 << 25) | ((uint)i5 >> (32 - 25)));
+            l25 = (l25 + (l11 + l10));
+            i4 = (l25 ^ l15);
+            l10 = (int)(((uint)i4 << 16) | ((uint)i4 >> (32 - 16)));
+            l15 = (l10 + l20);
+            i4 = (l15 ^ l11);
+            l11 = (int)(((uint)i4 << 20) | ((uint)i4 >> (32 - 20)));
+            l25 = (l36 + (l11 + l25));
+            i3 = (l25 ^ l10);
+            l36 = (int)(((uint)i3 << 24) | ((uint)i3 >> (32 - 24)));
+            l10 = (l36 + l15);
+            l15 = (l13 + l10);
+            i2 = (l15 ^ l9);
+            l9 = (int)(((uint)i2 << 20) | ((uint)i2 >> (32 - 20)));
+            l5 = (l5 + (l9 + l26));
+            *(int*)(M + (uint)l48) = l5;
+            i5 = (l6 ^ l28);
+            l26 = (int)(((uint)i5 << 24) | ((uint)i5 >> (32 - 24)));
+            l28 = (l26 + l17);
+            i5 = (l28 ^ l12);
+            l12 = (int)(((uint)i5 << 25) | ((uint)i5 >> (32 - 25)));
+            l31 = (l31 + (l32 + l12));
+            i2 = (l36 ^ l31);
+            l32 = (int)(((uint)i2 << 16) | ((uint)i2 >> (32 - 16)));
+            l36 = (l32 + l16);
+            i2 = (l36 ^ l12);
+            l12 = (int)(((uint)i2 << 20) | ((uint)i2 >> (32 - 20)));
+            l29 = (l29 + (l12 + l31));
+            *(int*)(M + (uint)l42) = l29;
+            l31 = (l7 + l34);
+            i6 = (l31 ^ l35);
+            l34 = (int)(((uint)i6 << 25) | ((uint)i6 >> (32 - 25)));
+            l25 = (l27 + (l25 + l34));
+            i3 = (l33 ^ l25);
+            l27 = (int)(((uint)i3 << 16) | ((uint)i3 >> (32 - 16)));
+            l33 = (l28 + l27);
+            i2 = (l33 ^ l34);
+            l28 = (int)(((uint)i2 << 20) | ((uint)i2 >> (32 - 20)));
+            l25 = (l39 + (l28 + l25));
+            *(int*)(M + (uint)l44) = l25;
+            i5 = (l10 ^ l11);
+            i0 = l0;
+            l0 = (int)(((uint)i5 << 25) | ((uint)i5 >> (32 - 25)));
+            l30 = (l38 + (l0 + l30));
+            i3 = (l26 ^ l30);
+            l26 = (int)(((uint)i3 << 16) | ((uint)i3 >> (32 - 16)));
+            l38 = (l31 + l26);
+            i2 = (l38 ^ l0);
+            l31 = (int)(((uint)i2 << 20) | ((uint)i2 >> (32 - 20)));
+            l0 = (l37 + (l31 + l30));
+            *(int*)(M + (uint)i0) = l0;
+            i1 = (l0 ^ l26);
+            l26 = (int)(((uint)i1 << 24) | ((uint)i1 >> (32 - 24)));
+            *(int*)(M + (uint)l50) = l26;
+            i1 = (l5 ^ l13);
+            l5 = (int)(((uint)i1 << 24) | ((uint)i1 >> (32 - 24)));
+            *(int*)(M + (uint)l43) = l5;
+            i1 = (l29 ^ l32);
+            l29 = (int)(((uint)i1 << 24) | ((uint)i1 >> (32 - 24)));
+            *(int*)(M + (uint)l51) = l29;
+            i1 = (l25 ^ l27);
+            l25 = (int)(((uint)i1 << 24) | ((uint)i1 >> (32 - 24)));
+            *(int*)(M + (uint)l46) = l25;
+            l25 = (l25 + l33);
+            *(int*)(M + (uint)l3) = l25;
+            l27 = (l26 + l38);
+            *(int*)(M + (uint)l2) = l27;
+            l5 = (l5 + l15);
+            *(int*)(M + (uint)l52) = l5;
+            l26 = (l29 + l36);
+            *(int*)(M + (uint)l47) = l26;
+            i1 = (l12 ^ l26);
+            *(int*)(M + (uint)l49) = (int)(((uint)i1 << 25) | ((uint)i1 >> (32 - 25)));
+            i1 = (l25 ^ l28);
+            *(int*)(M + (uint)l40) = (int)(((uint)i1 << 25) | ((uint)i1 >> (32 - 25)));
+            i1 = (l27 ^ l31);
+            *(int*)(M + (uint)l41) = (int)(((uint)i1 << 25) | ((uint)i1 >> (32 - 25)));
+            i1 = (l5 ^ l9);
+            *(int*)(M + (uint)l45) = (int)(((uint)i1 << 25) | ((uint)i1 >> (32 - 25)));
+            i2 = *(int*)(M + (uint)l1);
+            l27 = (l0 ^ i2);
+            *(int*)(M + (uint)l1) = l27;
+            l0 = (l1 + 4);
+            i1 = *(int*)(M + (uint)l44);
+            i2 = *(int*)(M + (uint)l0);
+            l26 = (i1 ^ i2);
+            *(int*)(M + (uint)l0) = l26;
+            l5 = (l1 + 8);
+            i1 = *(int*)(M + (uint)l42);
+            i2 = *(int*)(M + (uint)l5);
+            l29 = (i1 ^ i2);
+            *(int*)(M + (uint)l5) = l29;
+            l25 = (l1 + 12);
+            i1 = *(int*)(M + (uint)l48);
+            i2 = *(int*)(M + (uint)l25);
+            l37 = (i1 ^ i2);
+            *(int*)(M + (uint)l25) = l37;
+            i1 = *(int*)(M + (uint)l47);
+            *(int*)(M + (uint)l1) = (i1 ^ l27);
+            i1 = *(int*)(M + (uint)l52);
+            *(int*)(M + (uint)l0) = (i1 ^ l26);
+            i1 = *(int*)(M + (uint)l2);
+            *(int*)(M + (uint)l5) = (i1 ^ l29);
+            i1 = *(int*)(M + (uint)l3);
+            *(int*)(M + (uint)l25) = (i1 ^ l37);
+            l0 = (l1 + 16);
+            i1 = *(int*)(M + (uint)l45);
+            i2 = *(int*)(M + (uint)l0);
+            l5 = (i1 ^ i2);
+            *(int*)(M + (uint)l0) = l5;
+            l2 = (l1 + 20);
+            i1 = *(int*)(M + (uint)l41);
+            i2 = *(int*)(M + (uint)l2);
+            l25 = (i1 ^ i2);
+            *(int*)(M + (uint)l2) = l25;
+            l3 = (l1 + 24);
+            i1 = *(int*)(M + (uint)l40);
+            i2 = *(int*)(M + (uint)l3);
+            l27 = (i1 ^ i2);
+            *(int*)(M + (uint)l3) = l27;
+            l1 = (l1 + 28);
+            i1 = *(int*)(M + (uint)l49);
+            i2 = *(int*)(M + (uint)l1);
+            l26 = (i1 ^ i2);
+            *(int*)(M + (uint)l1) = l26;
+            i1 = *(int*)(M + (uint)l46);
+            *(int*)(M + (uint)l0) = (i1 ^ l5);
+            i1 = *(int*)(M + (uint)l51);
+            *(int*)(M + (uint)l2) = (i1 ^ l25);
+            i1 = *(int*)(M + (uint)l43);
+            *(int*)(M + (uint)l3) = (i1 ^ l27);
+            i1 = *(int*)(M + (uint)l50);
+            *(int*)(M + (uint)l1) = (i1 ^ l26);
+            return;
+        }
+    }
+
+    internal static void F6422(PythonModule m, int l0, int l1, int l2, int l3, long l4, int l5, int l6)
+    {
+        unchecked
+        {
+            int l7 = 0;
+            int i0 = 0;
+            i0 = m.G0;
+            l7 = (i0 + (-64));
+            m.G0 = l7;
+            W.Fill(m.Mem0, (uint)l7, 0, (uint)64);
+            if (!(l5 != 0)) goto L1;
+            W.Copy(m.Mem0, (uint)l7, m.Mem0, (uint)((l0 + l6) - l5), (uint)l5);
+            L1:;
+            F_29.F6421(m, l1, l2, 1, l3, (l4 + (long)(uint)l0), l7);
+            F_29.F6410(m, l7, 64L);
+            m.G0 = (l7 - (-64));
+            return;
+        }
+    }
+
+    internal static void F6423(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l3 = (i0 - 32);
+            m.G0 = l3;
+            j1 = *(long*)(M + (uint)l2);
+            *(long*)(M + (uint)l3) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 8));
+            *(long*)(M + (uint)l3 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 16));
+            *(long*)(M + (uint)l3 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)(l2 + 24));
+            *(long*)(M + (uint)l3 + 24UL) = j1;
+            if (!(l0 != 0)) goto L1;
+            W.Copy(m.Mem0, (uint)l1, m.Mem0, (uint)l3, (uint)l0);
+            L1:;
+            F_29.F6410(m, l3, 32L);
+            m.G0 = (l3 + 32);
+            return;
+        }
+    }
+
+    internal static int F6424(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            long l7 = 0L;
+            long l8 = 0L;
+            int l9 = 0;
+            int i0 = 0, i3 = 0, i6 = 0, i7 = 0;
+            long j0 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l3 = (i0 - 128);
+            m.G0 = l3;
+            i0 = (int)*(byte*)(M + (uint)l0 + 1UL);
+            l9 = i0;
+            i0 = (int)*(byte*)(M + (uint)l0 + 2UL);
+            l6 = i0;
+            i0 = *(int*)(M + (uint)l0 + 12UL);
+            l4 = i0;
+            j0 = *(long*)(M + (uint)l0 + 16UL);
+            l7 = j0;
+            i0 = *(int*)(M + (uint)l0 + 8UL);
+            l2 = i0;
+            l5 = (l3 - (-64));
+            W.Fill(m.Mem0, (uint)l5, 0, (uint)64);
+            W.Copy(m.Mem0, (uint)l3, m.Mem0, (uint)l2, (uint)64);
+            l8 = (l7 & 63L);
+            l2 = (int)l8;
+            i3 = ((l8 == 0L) ? 64 : l2);
+            i3 = ((l7 != 0L) ? i3 : l2);
+            l2 = i3;
+            l7 = (l7 - (long)(uint)l2);
+            F_29.F6420(m, l5, l3, l7, l4, 0);
+            i6 = (l2 + l4);
+            l4 = (l2 & 63);
+            i7 = ((l4 != 0) ? l4 : 64);
+            i7 = ((l2 != 0) ? i7 : l4);
+            F_29.F6422(m, l2, l5, l3, (l6 & 1), l7, l2, (i6 - i7));
+            F_29.F6423(m, l9, l1, l3);
+            i0 = (int)*(byte*)(M + (uint)l0 + 1UL);
+            l9 = i0;
+            m.G0 = (l3 + 128);
+            return l9;
+        }
+    }
+
+    internal static void F6425(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int i0 = 0, i4 = 0, i5 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l3 = (i0 - 128);
+            m.G0 = l3;
+            W.Fill(m.Mem0, (uint)l3, 0, (uint)64);
+            *(int*)(M + (uint)l3 + 124UL) = 1541459225;
+            *(long*)(M + (uint)l3 + 116UL) = 2270897968188319884L;
+            *(long*)(M + (uint)l3 + 108UL) = 5840696474933916986L;
+            *(long*)(M + (uint)l3 + 100UL) = 4354685563809803909L;
+            *(long*)(M + (uint)l3 + 92UL) = 7640891574408236313L;
+            *(long*)(M + (uint)l3 + 84UL) = 2270897968188319884L;
+            *(long*)(M + (uint)l3 + 76UL) = 5840696474933916986L;
+            *(long*)(M + (uint)l3 + 68UL) = 4354685563809803909L;
+            *(int*)(M + (uint)l3 + 64UL) = 1795745351;
+            i0 = m.G0;
+            l6 = (i0 + (-64));
+            m.G0 = l6;
+            l4 = (l3 - (-64));
+            l5 = (l2 >>> 6);
+            l7 = (l2 & 63);
+            i4 = l5;
+            l5 = (((l7 == 0) ? 1 : 0) & ((l5 != 0) ? 1 : 0));
+            F_29.F6420(m, l3, l4, 0L, l1, (i4 - l5));
+            i5 = ((l5 != 0) ? 64 : l7);
+            F_29.F6422(m, l2, l3, l4, 0, 0L, i5, l1);
+            m.G0 = (l6 - (-64));
+            F_29.F6423(m, 32, l0, l4);
+            F_29.F6410(m, l3, 64L);
+            F_29.F6410(m, l4, 64L);
+            m.G0 = (l3 + 128);
+            return;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6426(PythonModule m)
+    {
+        unchecked
+        {
+            int i0 = 0;
+            i0 = F_5.F1676(m, 11482704);
+            return i0;
+        }
+    }
+
+    internal static int F6427(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int l2 = 0;
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int i0 = 0, i1 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = *(int*)(M + (uint)(l0 + 16));
+            l4 = i0;
+            l1 = (l4 + 16);
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 0)) goto L1;
+            *(byte*)(M + (uint)l1) = (byte)1;
+            *(long*)(M + (uint)(l4 + 8)) = 0L;
+            L1:;
+            l6 = (-1);
+            i0 = F_18.F4244(m, l0, 8606346, 2048);
+            if (i0 < 0) goto L2;
+            i1 = F_6.F2320(m, l0, 11482800, 0);
+            l1 = i1;
+            *(int*)(M + (uint)l4) = l1;
+            if (l1 == 0) goto L2;
+            i0 = F_18.F4246(m, l0, l1);
+            if (i0 < 0) goto L2;
+            i0 = *(int*)(M + (uint)l4);
+            i0 = *(int*)(M + (uint)(i0 + 132));
+            l1 = i0;
+            i0 = F_3.F1287(m, 16);
+            l2 = i0;
+            if (l2 == 0) goto L2;
+            i0 = F_4.F1495(m, l1, 8605977, l2);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l2);
+            l5 = i0;
+            if (l5 > 1073741823) goto L3;
+            l5 = (l5 - 1);
+            *(int*)(M + (uint)l2) = l5;
+            if (l5 != 0) goto L3;
+            F_5.F1799(m, l2);
+            L3:;
+            if (l7 < 0) goto L2;
+            i0 = F_3.F1287(m, 16);
+            l2 = i0;
+            if (l2 == 0) goto L2;
+            i0 = F_4.F1495(m, l1, 8606213, l2);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l2);
+            l5 = i0;
+            if (l5 > 1073741823) goto L4;
+            l5 = (l5 - 1);
+            *(int*)(M + (uint)l2) = l5;
+            if (l5 != 0) goto L4;
+            F_5.F1799(m, l2);
+            L4:;
+            if (l7 < 0) goto L2;
+            i0 = F_3.F1287(m, 64);
+            l2 = i0;
+            if (l2 == 0) goto L2;
+            i0 = F_4.F1495(m, l1, 8605869, l2);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l2);
+            l5 = i0;
+            if (l5 > 1073741823) goto L5;
+            l5 = (l5 - 1);
+            *(int*)(M + (uint)l2) = l5;
+            if (l5 != 0) goto L5;
+            F_5.F1799(m, l2);
+            L5:;
+            if (l7 < 0) goto L2;
+            i0 = F_3.F1287(m, 64);
+            l2 = i0;
+            if (l2 == 0) goto L2;
+            i0 = F_4.F1495(m, l1, 8605935, l2);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l2);
+            l3 = i0;
+            if (l3 > 1073741823) goto L6;
+            l3 = (l3 - 1);
+            *(int*)(M + (uint)l2) = l3;
+            if (l3 != 0) goto L6;
+            F_5.F1799(m, l2);
+            L6:;
+            if (l7 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8605969, 16);
+            if (i0 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8606205, 16);
+            if (i0 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8605861, 64);
+            if (i0 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8605927, 64);
+            if (i0 < 0) goto L2;
+            l1 = (l4 + 4);
+            i1 = F_6.F2320(m, l0, 11482820, 0);
+            l4 = i1;
+            *(int*)(M + (uint)l1) = l4;
+            if (l4 == 0) goto L2;
+            i0 = F_18.F4246(m, l0, l4);
+            if (i0 < 0) goto L2;
+            i0 = *(int*)(M + (uint)l1);
+            i0 = *(int*)(M + (uint)(i0 + 132));
+            l4 = i0;
+            i0 = F_3.F1287(m, 8);
+            l1 = i0;
+            if (l1 == 0) goto L2;
+            i0 = F_4.F1495(m, l4, 8605977, l1);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l1);
+            l3 = i0;
+            if (l3 > 1073741823) goto L7;
+            l3 = (l3 - 1);
+            *(int*)(M + (uint)l1) = l3;
+            if (l3 != 0) goto L7;
+            F_5.F1799(m, l1);
+            L7:;
+            if (l7 < 0) goto L2;
+            i0 = F_3.F1287(m, 8);
+            l1 = i0;
+            if (l1 == 0) goto L2;
+            i0 = F_4.F1495(m, l4, 8606213, l1);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l1);
+            l3 = i0;
+            if (l3 > 1073741823) goto L8;
+            l3 = (l3 - 1);
+            *(int*)(M + (uint)l1) = l3;
+            if (l3 != 0) goto L8;
+            F_5.F1799(m, l1);
+            L8:;
+            if (l7 < 0) goto L2;
+            i0 = F_3.F1287(m, 32);
+            l1 = i0;
+            if (l1 == 0) goto L2;
+            i0 = F_4.F1495(m, l4, 8605869, l1);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l1);
+            l3 = i0;
+            if (l3 > 1073741823) goto L9;
+            l3 = (l3 - 1);
+            *(int*)(M + (uint)l1) = l3;
+            if (l3 != 0) goto L9;
+            F_5.F1799(m, l1);
+            L9:;
+            if (l7 < 0) goto L2;
+            i0 = F_3.F1287(m, 32);
+            l1 = i0;
+            if (l1 == 0) goto L2;
+            i0 = F_4.F1495(m, l4, 8605935, l1);
+            l7 = i0;
+            i0 = *(int*)(M + (uint)l1);
+            l2 = i0;
+            if (l2 > 1073741823) goto L10;
+            l2 = (l2 - 1);
+            *(int*)(M + (uint)l1) = l2;
+            if (l2 != 0) goto L10;
+            F_5.F1799(m, l1);
+            L10:;
+            if (l7 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8605951, 8);
+            if (i0 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8606185, 8);
+            if (i0 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8605840, 32);
+            if (i0 < 0) goto L2;
+            i0 = F_18.F4244(m, l0, 8605903, 32);
+            l6 = (i0 >> 31);
+            L2:;
+            return l6;
+        }
+    }
+
+    internal static int F6428(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int l2 = 0;
+            int l3 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            l1 = (l0 + 8);
+            i0 = *(int*)(M + (uint)l1);
+            l0 = i0;
+            if (!(l0 != 0)) goto L1;
+            i0 = *(int*)(M + (uint)l0 + 12UL);
+            l2 = i0;
+            i0 = *(int*)(M + (uint)l0 + 8UL);
+            l3 = i0;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            F_42.F10078(m, i0);
+            F_42.F10078(m, l3);
+            F_42.F10078(m, l2);
+            F_42.F10078(m, l0);
+            *(int*)(M + (uint)l1) = 0;
+            L1:;
+            return 0;
+        }
+    }
+
+    internal static void F6429(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int i0 = 0, i1 = 0;
+            byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
+            i0 = *(int*)(M + (uint)(l0 + 4));
+            l1 = i0;
+            F_16.F3829(m, l0);
+            i0 = F_29.F6428(m, l0);
+            i1 = *(int*)(M + (uint)(l1 + 160));
+            { ref TableEntry ce = ref m.Tab0.Callee((uint)i1, Ti_); ((delegate*<object, int, void>)ce.Fn)(ce.Instance, l0); }
+            i0 = *(int*)(M + (uint)l1);
+            l0 = i0;
+            if (l0 > 1073741823) goto L0;
+            l0 = (l0 - 1);
+            *(int*)(M + (uint)l1) = l0;
+            if (l0 != 0) goto L0;
+            F_5.F1799(m, l1);
+            L0:;
+            return;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6430(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0;
+            i0 = F_42.F10255(m, l0, l1, l2, 64, 11483152);
+            return i0;
+        }
+    }
+
+    internal static int F6431(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            long l9 = 0L;
+            int l10 = 0;
+            int i0 = 0, i1 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = *(int*)(M + (uint)(l0 + 4));
+            i0 = F_29.F6432(m, i0);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = (int)*(byte*)(M + (uint)(l0 + 16));
+            if (!(i0 == 1)) goto L2;
+            F_5.F2008(m, (l0 + 17));
+            L2:;
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            l2 = i0;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            if (!(i0 == 1)) goto L7;
+            l10 = (l1 + 8);
+            i0 = l10;
+            i1 = (int)*(byte*)(M + (uint)l2 + 2UL);
+            l7 = i1;
+            j1 = *(long*)(M + (uint)l2 + 16UL);
+            l9 = j1;
+            i1 = *(int*)(M + (uint)l2 + 12UL);
+            l4 = i1;
+            i1 = *(int*)(M + (uint)l2 + 8UL);
+            l3 = i1;
+            i1 = (int)*(byte*)(M + (uint)l2 + 1UL);
+            l8 = i1;
+            i1 = (int)*(byte*)(M + (uint)l2);
+            l2 = i1;
+            i1 = F_42.F10079(m, 128, 1);
+            l5 = i1;
+            if (!(l5 != 0)) goto L10;
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)l4, (uint)128);
+            i1 = F_42.F10079(m, 16, 8);
+            l6 = i1;
+            if (l6 == 0) goto L11;
+            i1 = F_42.F10079(m, 16, 8);
+            l4 = i1;
+            if (!(l4 == 0)) goto L13;
+            F_42.F10078(m, l6);
+            goto L11;
+            L13:;
+            W.Copy(m.Mem0, (uint)l4, m.Mem0, (uint)l3, (uint)128);
+            i1 = F_42.F10077(m, 24);
+            l3 = i1;
+            if (!(l3 != 0)) goto L15;
+            *(long*)(M + (uint)l3 + 16UL) = l9;
+            *(int*)(M + (uint)l3 + 12UL) = l5;
+            *(int*)(M + (uint)l3 + 8UL) = l4;
+            *(int*)(M + (uint)l3 + 4UL) = l6;
+            *(int*)(M + (uint)l3) = ((((l7 & 1) << 16) | (l8 << 8)) | l2);
+            i1 = l3;
+            goto L8;
+            L15:;
+            F_42.F10078(m, l6);
+            F_42.F10078(m, l4);
+            L11:;
+            F_42.F10078(m, l5);
+            L10:;
+            i1 = 0;
+            L8:;
+            l2 = i1;
+            *(int*)(M + (uint)i0) = l2;
+            if (l2 != 0) goto L5;
+            goto L4;
+            L7:;
+            l10 = (l1 + 8);
+            i0 = l10;
+            i1 = (int)*(byte*)(M + (uint)l2 + 2UL);
+            l7 = i1;
+            j1 = *(long*)(M + (uint)l2 + 16UL);
+            l9 = j1;
+            i1 = *(int*)(M + (uint)l2 + 12UL);
+            l4 = i1;
+            i1 = *(int*)(M + (uint)l2 + 8UL);
+            l3 = i1;
+            i1 = (int)*(byte*)(M + (uint)l2 + 1UL);
+            l8 = i1;
+            i1 = (int)*(byte*)(M + (uint)l2);
+            l2 = i1;
+            i1 = F_42.F10079(m, 64, 1);
+            l5 = i1;
+            if (!(l5 != 0)) goto L18;
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)l4, (uint)64);
+            i1 = F_42.F10079(m, 16, 4);
+            l6 = i1;
+            if (l6 == 0) goto L19;
+            i1 = F_42.F10079(m, 16, 4);
+            l4 = i1;
+            if (!(l4 == 0)) goto L21;
+            F_42.F10078(m, l6);
+            goto L19;
+            L21:;
+            W.Copy(m.Mem0, (uint)l4, m.Mem0, (uint)l3, (uint)64);
+            i1 = F_42.F10077(m, 24);
+            l3 = i1;
+            if (!(l3 != 0)) goto L23;
+            *(long*)(M + (uint)l3 + 16UL) = l9;
+            *(int*)(M + (uint)l3 + 12UL) = l5;
+            *(int*)(M + (uint)l3 + 8UL) = l4;
+            *(int*)(M + (uint)l3 + 4UL) = l6;
+            *(int*)(M + (uint)l3) = ((((l7 & 1) << 16) | (l8 << 8)) | l2);
+            i1 = l3;
+            goto L16;
+            L23:;
+            F_42.F10078(m, l6);
+            F_42.F10078(m, l4);
+            L19:;
+            F_42.F10078(m, l5);
+            L18:;
+            i1 = 0;
+            L16:;
+            l2 = i1;
+            *(int*)(M + (uint)i0) = l2;
+            if (l2 == 0) goto L4;
+            L5:;
+            i1 = *(int*)(M + (uint)(l0 + 12));
+            *(int*)(M + (uint)(l1 + 12)) = i1;
+            i0 = 0;
+            goto L3;
+            L4:;
+            i0 = F_16.F3736(m);
+            i0 = 1;
+            L3:;
+            l10 = i0;
+            i0 = (int)*(byte*)(M + (uint)(l0 + 16));
+            if (!(i0 == 1)) goto L25;
+            F_5.F2010(m, (l0 + 17));
+            L25:;
+            if (!(l10 == 0)) goto L27;
+            return l1;
+            L27:;
+            i0 = *(int*)(M + (uint)l1);
+            l0 = i0;
+            if (l0 > 1073741823) goto L0;
+            l0 = (l0 - 1);
+            *(int*)(M + (uint)l1) = l0;
+            if (l0 != 0) goto L0;
+            F_5.F1799(m, l1);
+            L0:;
+            return 0;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6432(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = F_16.F3832(m, l0);
+            l0 = i0;
+            if (!(l0 != 0)) goto L1;
+            *(short*)(M + (uint)(l0 + 16)) = (short)0;
+            F_16.F3828(m, l0);
+            L1:;
+            return l0;
+        }
+    }
+
+    internal static int F6433(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l1 = (i0 + (-64));
+            m.G0 = l1;
+            i0 = (int)*(byte*)(M + (uint)(l0 + 16));
+            if (!(i0 == 1)) goto L1;
+            F_5.F2008(m, (l0 + 17));
+            L1:;
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            l2 = i0;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            if (!(i0 == 1)) goto L4;
+            i0 = F_29.F6416(m, l2, l1);
+            goto L2;
+            L4:;
+            i0 = F_29.F6424(m, l2, l1);
+            L2:;
+            l2 = i0;
+            i0 = (int)*(byte*)(M + (uint)(l0 + 16));
+            if (!(i0 == 1)) goto L6;
+            F_5.F2010(m, (l0 + 17));
+            L6:;
+            i0 = F_1.F435(m, l1, l2);
+            l3 = i0;
+            m.G0 = (l1 - (-64));
+            return l3;
+        }
+    }
+
+    internal static int F6434(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l1 = (i0 + (-64));
+            m.G0 = l1;
+            i0 = (int)*(byte*)(M + (uint)(l0 + 16));
+            if (!(i0 == 1)) goto L1;
+            F_5.F2008(m, (l0 + 17));
+            L1:;
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            l2 = i0;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            if (!(i0 == 1)) goto L4;
+            i0 = F_29.F6416(m, l2, l1);
+            goto L2;
+            L4:;
+            i0 = F_29.F6424(m, l2, l1);
+            L2:;
+            l2 = i0;
+            i0 = (int)*(byte*)(M + (uint)(l0 + 16));
+            if (!(i0 == 1)) goto L6;
+            F_5.F2010(m, (l0 + 17));
+            L6:;
+            i0 = F_23.F4969(m, l1, l2);
+            l3 = i0;
+            m.G0 = (l1 - (-64));
+            return l3;
+        }
+    }
+
+    internal static int F6435(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l2 = (i0 - 48);
+            m.G0 = l2;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l2 + 4);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l2 + 24UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            l1 = (l0 + 16);
+            i0 = (int)*(byte*)(M + (uint)l1);
+            l3 = i0;
+            i1 = *(int*)(M + (uint)l2 + 12UL);
+            l4 = i1;
+            if (!((l3 | ((l4 < 2048) ? 1 : 0)) == 0)) goto L11;
+            *(byte*)(M + (uint)l1) = (byte)1;
+            goto L9;
+            L11:;
+            if (l3 == 0) goto L8;
+            L9:;
+            i0 = F_17.F3879(m);
+            l5 = i0;
+            l3 = (l0 + 17);
+            F_5.F2008(m, l3);
+            i1 = *(int*)(M + (uint)l2 + 4UL);
+            i2 = *(int*)(M + (uint)l2 + 12UL);
+            F_29.F6436(m, l0, i1, i2);
+            F_5.F2010(m, l3);
+            F_17.F3880(m, l5);
+            goto L7;
+            L8:;
+            i1 = *(int*)(M + (uint)l2 + 4UL);
+            F_29.F6436(m, l0, i1, l4);
+            L7:;
+            F_0.F200(m, (l2 + 4));
+            l3 = 11253016;
+            L0:;
+            m.G0 = (l2 + 48);
+            return l3;
+        }
+    }
+
+    internal static void F6436(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            long l10 = 0L;
+            long l11 = 0L;
+            long l12 = 0L;
+            int i0 = 0, i1 = 0, i2 = 0, i6 = 0;
+            long j1 = 0L, j2 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            l3 = i0;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            if (!(i0 == 1)) goto L1;
+            i0 = m.G0;
+            l0 = (i0 - 128);
+            m.G0 = l0;
+            l12 = (long)(uint)l2;
+            j1 = *(long*)(M + (uint)l3 + 16UL);
+            l10 = j1;
+            if (!((ulong)l12 <= (ulong)(l10 ^ (-1L)))) goto L3;
+            i0 = l3;
+            l11 = (l10 & 127L);
+            l4 = (int)l11;
+            i2 = ((l11 == 0L) ? 128 : l4);
+            i2 = ((l10 != 0L) ? i2 : l4);
+            l5 = i2;
+            l4 = (128 - l5);
+            if (!((uint)l4 >= (uint)l2)) goto L6;
+            i2 = *(int*)(M + (uint)l3 + 8UL);
+            *(int*)(M + (uint)l0 + 120UL) = i2;
+            j2 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0 + 112UL) = j2;
+            i1 = *(int*)(M + (uint)l3 + 12UL);
+            l4 = i1;
+            if (!(l2 != 0)) goto L8;
+            W.Copy(m.Mem0, (uint)(l4 + l5), m.Mem0, (uint)l1, (uint)l2);
+            L8:;
+            *(int*)(M + (uint)l3 + 12UL) = l4;
+            i2 = *(int*)(M + (uint)l0 + 120UL);
+            *(int*)(M + (uint)l3 + 8UL) = i2;
+            j2 = *(long*)(M + (uint)l0 + 112UL);
+            *(long*)(M + (uint)l3) = j2;
+            j1 = (l10 + l12);
+            goto L4;
+            L6:;
+            if (!(l5 == 0)) goto L10;
+            *(long*)(M + (uint)l0 + 104UL) = 0L;
+            *(long*)(M + (uint)l0 + 96UL) = l10;
+            i1 = *(int*)(M + (uint)l3);
+            l8 = i1;
+            i1 = *(int*)(M + (uint)l3 + 12UL);
+            l4 = i1;
+            i1 = *(int*)(M + (uint)l3 + 8UL);
+            l7 = i1;
+            i1 = *(int*)(M + (uint)l3 + 4UL);
+            l5 = i1;
+            *(long*)(M + (uint)l0) = l10;
+            *(long*)(M + (uint)l0 + 8UL) = 0L;
+            l11 = (l12 & 127L);
+            i6 = ((l11 == 0L) ? 128 : (int)l11);
+            l6 = (l2 - i6);
+            F_29.F6412(m, l5, l7, l0, l1, (l6 >>> 7));
+            i1 = l2;
+            l2 = (l6 & (-128));
+            l6 = (i1 - l2);
+            if (!(l6 != 0)) goto L12;
+            W.Copy(m.Mem0, (uint)l4, m.Mem0, (uint)(l1 + l2), (uint)l6);
+            L12:;
+            *(int*)(M + (uint)l3 + 12UL) = l4;
+            *(int*)(M + (uint)l3 + 8UL) = l7;
+            *(int*)(M + (uint)l3 + 4UL) = l5;
+            *(int*)(M + (uint)l3) = l8;
+            j1 = (l10 + l12);
+            goto L4;
+            L10:;
+            i2 = *(int*)(M + (uint)l3 + 8UL);
+            *(int*)(M + (uint)l0 + 88UL) = i2;
+            j2 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0 + 80UL) = j2;
+            i1 = *(int*)(M + (uint)l3 + 12UL);
+            l7 = i1;
+            if (!(l4 != 0)) goto L14;
+            W.Copy(m.Mem0, (uint)(l5 + l7), m.Mem0, (uint)l1, (uint)l4);
+            L14:;
+            j2 = *(long*)(M + (uint)l0 + 80UL);
+            l12 = j2;
+            *(long*)(M + (uint)l3) = l12;
+            l10 = (l10 + (long)(uint)l4);
+            *(long*)(M + (uint)l3 + 16UL) = l10;
+            *(int*)(M + (uint)l3 + 12UL) = l7;
+            i2 = *(int*)(M + (uint)l0 + 88UL);
+            l5 = i2;
+            *(int*)(M + (uint)l3 + 8UL) = l5;
+            i1 = *(int*)(M + (uint)l3 + 4UL);
+            l8 = i1;
+            l11 = (l10 & 127L);
+            l6 = (int)l11;
+            i1 = ((l11 == 0L) ? 128 : l6);
+            i1 = ((l10 != 0L) ? i1 : l6);
+            l6 = i1;
+            if (!(l6 != 0)) goto L16;
+            *(long*)(M + (uint)l0 + 72UL) = 0L;
+            *(long*)(M + (uint)l0 + 40UL) = 0L;
+            l11 = (l10 - (long)(uint)l6);
+            *(long*)(M + (uint)l0 + 64UL) = l11;
+            *(long*)(M + (uint)l0 + 32UL) = l11;
+            F_29.F6412(m, l8, l5, (l0 + 32), l7, 1);
+            L16:;
+            l6 = (int)l12;
+            *(long*)(M + (uint)l0 + 56UL) = 0L;
+            *(long*)(M + (uint)l0 + 48UL) = l10;
+            *(long*)(M + (uint)l0 + 16UL) = l10;
+            *(long*)(M + (uint)l0 + 24UL) = 0L;
+            l9 = (l1 + l4);
+            l1 = (l2 - l4);
+            l12 = (long)(uint)l1;
+            l11 = (l12 & 127L);
+            i6 = ((l11 == 0L) ? 128 : (int)l11);
+            l2 = (l1 - i6);
+            F_29.F6412(m, l8, l5, (l0 + 16), l9, (l2 >>> 7));
+            i1 = l1;
+            l1 = (l2 & (-128));
+            l2 = (i1 - l1);
+            if (!(l2 != 0)) goto L18;
+            W.Copy(m.Mem0, (uint)l7, m.Mem0, (uint)(l1 + l9), (uint)l2);
+            L18:;
+            *(int*)(M + (uint)l3 + 12UL) = l7;
+            *(int*)(M + (uint)l3 + 8UL) = l5;
+            *(int*)(M + (uint)l3 + 4UL) = l8;
+            *(int*)(M + (uint)l3) = l6;
+            j1 = (l10 + l12);
+            L4:;
+            *(long*)(M + (uint)i0 + 16UL) = j1;
+            L3:;
+            m.G0 = (l0 + 128);
+            return;
+            L1:;
+            i0 = m.G0;
+            l0 = (i0 - 32);
+            m.G0 = l0;
+            l12 = (long)(uint)l2;
+            j1 = *(long*)(M + (uint)l3 + 16UL);
+            l10 = j1;
+            if (!((ulong)l12 <= (ulong)(l10 ^ (-1L)))) goto L20;
+            i0 = l3;
+            l11 = (l10 & 63L);
+            l4 = (int)l11;
+            i2 = ((l11 == 0L) ? 64 : l4);
+            i2 = ((l10 != 0L) ? i2 : l4);
+            l5 = i2;
+            l4 = (64 - l5);
+            if (!((uint)l4 >= (uint)l2)) goto L23;
+            i2 = *(int*)(M + (uint)l3 + 8UL);
+            *(int*)(M + (uint)l0 + 24UL) = i2;
+            j2 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0 + 16UL) = j2;
+            i1 = *(int*)(M + (uint)l3 + 12UL);
+            l4 = i1;
+            if (!(l2 != 0)) goto L25;
+            W.Copy(m.Mem0, (uint)(l4 + l5), m.Mem0, (uint)l1, (uint)l2);
+            L25:;
+            *(int*)(M + (uint)l3 + 12UL) = l4;
+            i2 = *(int*)(M + (uint)l0 + 24UL);
+            *(int*)(M + (uint)l3 + 8UL) = i2;
+            j2 = *(long*)(M + (uint)l0 + 16UL);
+            *(long*)(M + (uint)l3) = j2;
+            j1 = (l10 + l12);
+            goto L21;
+            L23:;
+            if (!(l5 == 0)) goto L27;
+            i1 = *(int*)(M + (uint)l3);
+            l7 = i1;
+            i1 = *(int*)(M + (uint)l3 + 12UL);
+            l4 = i1;
+            i1 = *(int*)(M + (uint)l3 + 4UL);
+            l5 = i1;
+            i2 = *(int*)(M + (uint)l3 + 8UL);
+            l8 = i2;
+            l11 = (l12 & 63L);
+            i6 = ((l11 == 0L) ? 64 : (int)l11);
+            l6 = (l2 - i6);
+            F_29.F6420(m, l5, l8, l10, l1, (l6 >>> 6));
+            i1 = l2;
+            l2 = (l6 & (-64));
+            l6 = (i1 - l2);
+            if (!(l6 != 0)) goto L29;
+            W.Copy(m.Mem0, (uint)l4, m.Mem0, (uint)(l1 + l2), (uint)l6);
+            L29:;
+            *(int*)(M + (uint)l3 + 12UL) = l4;
+            *(int*)(M + (uint)l3 + 8UL) = l8;
+            *(int*)(M + (uint)l3 + 4UL) = l5;
+            *(int*)(M + (uint)l3) = l7;
+            j1 = (l10 + l12);
+            goto L21;
+            L27:;
+            i2 = *(int*)(M + (uint)l3 + 8UL);
+            *(int*)(M + (uint)l0 + 8UL) = i2;
+            j2 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0) = j2;
+            i1 = *(int*)(M + (uint)l3 + 12UL);
+            l7 = i1;
+            if (!(l4 != 0)) goto L31;
+            W.Copy(m.Mem0, (uint)(l5 + l7), m.Mem0, (uint)l1, (uint)l4);
+            L31:;
+            j2 = *(long*)(M + (uint)l0);
+            l12 = j2;
+            *(long*)(M + (uint)l3) = l12;
+            l10 = (l10 + (long)(uint)l4);
+            *(long*)(M + (uint)l3 + 16UL) = l10;
+            *(int*)(M + (uint)l3 + 12UL) = l7;
+            i2 = *(int*)(M + (uint)l0 + 8UL);
+            l5 = i2;
+            *(int*)(M + (uint)l3 + 8UL) = l5;
+            i1 = *(int*)(M + (uint)l3 + 4UL);
+            l8 = i1;
+            l11 = (l10 & 63L);
+            l6 = (int)l11;
+            i1 = ((l11 == 0L) ? 64 : l6);
+            i1 = ((l10 != 0L) ? i1 : l6);
+            l6 = i1;
+            if (!(l6 != 0)) goto L33;
+            F_29.F6420(m, l8, l5, (l10 - (long)(uint)l6), l7, 1);
+            L33:;
+            l6 = (int)l12;
+            l9 = (l1 + l4);
+            l1 = (l2 - l4);
+            l12 = (long)(uint)l1;
+            l11 = (l12 & 63L);
+            i6 = ((l11 == 0L) ? 64 : (int)l11);
+            l2 = (l1 - i6);
+            F_29.F6420(m, l8, l5, l10, l9, (l2 >>> 6));
+            i1 = l1;
+            l1 = (l2 & (-64));
+            l2 = (i1 - l1);
+            if (!(l2 != 0)) goto L35;
+            W.Copy(m.Mem0, (uint)l7, m.Mem0, (uint)(l1 + l9), (uint)l2);
+            L35:;
+            *(int*)(M + (uint)l3 + 12UL) = l7;
+            *(int*)(M + (uint)l3 + 8UL) = l5;
+            *(int*)(M + (uint)l3 + 4UL) = l8;
+            *(int*)(M + (uint)l3) = l6;
+            j1 = (l10 + l12);
+            L21:;
+            *(long*)(M + (uint)i0 + 16UL) = j1;
+            L20:;
+            m.G0 = (l0 + 32);
+            return;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6437(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int i0 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            i2 = *(int*)(M + (uint)(l0 + 12));
+            i0 = (((i2 & (-3)) == 1) ? 8578571 : 8442650);
+            i0 = F_7.F2664(m, i0);
+            return i0;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6438(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int i0 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            i2 = *(int*)(M + (uint)(l0 + 12));
+            i0 = (((i2 & (-3)) == 1) ? 128 : 64);
+            i0 = F_3.F1287(m, i0);
+            return i0;
+        }
+    }
+
+    internal static int F6439(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int l4 = 0;
+            int i0 = 0, i1 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l1 = (i0 - 16);
+            m.G0 = l1;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            if (!(i0 == 1)) goto L2;
+            l2 = (l1 + 13);
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            l3 = i0;
+            i1 = (int)*(ushort*)(M + (uint)l3);
+            *(short*)(M + (uint)l2) = (short)i1;
+            i1 = (int)*(byte*)(M + (uint)l3 + 2UL);
+            *(byte*)(M + (uint)l2 + 2UL) = (byte)(i1 & 1);
+            i0 = (int)*(byte*)(M + (uint)l1 + 14UL);
+            i0 = F_3.F1287(m, i0);
+            goto L0;
+            L2:;
+            l2 = (l1 + 10);
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            l3 = i0;
+            i1 = (int)*(ushort*)(M + (uint)l3);
+            *(short*)(M + (uint)l2) = (short)i1;
+            i1 = (int)*(byte*)(M + (uint)l3 + 2UL);
+            *(byte*)(M + (uint)l2 + 2UL) = (byte)(i1 & 1);
+            i0 = (int)*(byte*)(M + (uint)l1 + 11UL);
+            i0 = F_3.F1287(m, i0);
+            L0:;
+            l4 = i0;
+            m.G0 = (l1 + 16);
+            return l4;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6440(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0;
+            i0 = F_42.F10255(m, l0, l1, l2, 32, 11483344);
+            return i0;
+        }
+    }
+
+    internal static int F6441(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l1 = (i0 - 16);
+            m.G0 = l1;
+            i0 = (int)*(byte*)(M + (uint)l0);
+            l0 = i0;
+            if (!((uint)l0 >= (uint)14)) goto L1;
+            *(int*)(M + (uint)l1 + 8UL) = 8677753;
+            *(int*)(M + (uint)l1 + 4UL) = 175;
+            *(int*)(M + (uint)l1) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, l1);
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L1:;
+            m.G0 = (l1 + 16);
+            return l0;
+        }
+    }
+
+    internal static int F6442(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int l2 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l1 = (i0 - 16);
+            m.G0 = l1;
+            if (!((uint)l0 >= (uint)14)) goto L1;
+            *(int*)(M + (uint)l1 + 4UL) = 109;
+            *(int*)(M + (uint)l1) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8695447, l1);
+            F_41.F9924(m, 253);
+            throw W.Unreachable();
+            L1:;
+            i0 = (int)*(byte*)(M + (uint)l0 + 9224472UL);
+            l2 = i0;
+            m.G0 = (l1 + 16);
+            return l2;
+        }
+    }
+
+    internal static int F6444(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int l2 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l2 = (i0 - 48);
+            m.G0 = l2;
+            switch (l0)
+            {
+            case 0:
+            {
+                goto L16;
+            }
+            case 1:
+            {
+                goto L15;
+            }
+            case 2:
+            {
+                goto L14;
+            }
+            case 3:
+            {
+                goto L13;
+            }
+            case 4:
+            {
+                goto L12;
+            }
+            case 5:
+            {
+                goto L11;
+            }
+            case 6:
+            {
+                goto L10;
+            }
+            case 7:
+            {
+                goto L9;
+            }
+            case 8:
+            {
+                goto L8;
+            }
+            case 9:
+            {
+                goto L7;
+            }
+            case 10:
+            {
+                goto L6;
+            }
+            case 11:
+            {
+                goto L5;
+            }
+            case 12:
+            {
+                goto L4;
+            }
+            case 13:
+            {
+                goto L3;
+            }
+            default:
+            {
+                goto L2;
+            }
+            }
+            L16:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 4, 4);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (l0 == 0) goto L1;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(int*)(M + (uint)l0) = 0;
+            goto L0;
+            L15:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 5, 4);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L18;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)1;
+            goto L0;
+            L18:;
+            goto L1;
+            L14:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 8, 4);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L20;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)2;
+            goto L0;
+            L20:;
+            goto L1;
+            L13:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 8, 4);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L22;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)3;
+            goto L0;
+            L22:;
+            goto L1;
+            L12:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 8, 8);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L24;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)4;
+            goto L0;
+            L24:;
+            goto L1;
+            L11:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 8, 8);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L26;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)5;
+            goto L0;
+            L26:;
+            goto L1;
+            L10:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 25, 8);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L28;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)6;
+            goto L0;
+            L28:;
+            goto L1;
+            L9:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 25, 8);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L30;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)7;
+            goto L0;
+            L30:;
+            goto L1;
+            L8:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 25, 8);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L32;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)8;
+            goto L0;
+            L32:;
+            goto L1;
+            L7:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 25, 8);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L34;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)9;
+            goto L0;
+            L34:;
+            goto L1;
+            L6:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 16, 4);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L36;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)10;
+            goto L0;
+            L36:;
+            goto L1;
+            L5:;
+            *(int*)(M + (uint)l2 + 24UL) = 8610694;
+            *(int*)(M + (uint)l2 + 20UL) = 505;
+            *(int*)(M + (uint)l2 + 16UL) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, (l2 + 16));
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L4:;
+            l0 = 0;
+            i0 = F_42.F10079(m, 16, 8);
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            i0 = F_42.F10077(m, 8);
+            l0 = i0;
+            if (!(l0 != 0)) goto L38;
+            *(byte*)(M + (uint)l0 + 3UL) = (byte)0;
+            *(short*)(M + (uint)l0 + 1UL) = (short)0;
+            *(int*)(M + (uint)l0 + 4UL) = l1;
+            *(byte*)(M + (uint)l0) = (byte)12;
+            goto L0;
+            L38:;
+            goto L1;
+            L3:;
+            *(int*)(M + (uint)l2 + 40UL) = 8610694;
+            *(int*)(M + (uint)l2 + 36UL) = 568;
+            *(int*)(M + (uint)l2 + 32UL) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, (l2 + 32));
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L2:;
+            *(int*)(M + (uint)l2 + 4UL) = 576;
+            *(int*)(M + (uint)l2) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8695447, l2);
+            F_41.F9924(m, 253);
+            throw W.Unreachable();
+            L1:;
+            F_42.F10078(m, l1);
+            l0 = 0;
+            L0:;
+            m.G0 = (l2 + 48);
+            return l0;
+        }
+    }
+
+    internal static void F6445(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l1 = (i0 - 16);
+            m.G0 = l1;
+            i0 = (int)*(byte*)(M + (uint)l0);
+            if (!((uint)i0 >= (uint)14)) goto L1;
+            *(int*)(M + (uint)l1 + 8UL) = 8677753;
+            *(int*)(M + (uint)l1 + 4UL) = 1152;
+            *(int*)(M + (uint)l1) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, l1);
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L1:;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            F_42.F10078(m, i0);
+            F_42.F10078(m, l0);
+            m.G0 = (l1 + 16);
+            return;
+        }
+    }
+
+    internal static void F6446(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            int l11 = 0;
+            long l12 = 0L;
+            long l13 = 0L;
+            long l14 = 0L;
+            int l15 = 0;
+            int l16 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
+            long j0 = 0L, j1 = 0L, j2 = 0L, j3 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l7 = (i0 - 32);
+            m.G0 = l7;
+            j0 = *(long*)(M + (uint)l0 + 16UL);
+            l12 = j0;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            i0 = F_29.F6441(m, i0);
+            l3 = i0;
+            i0 = F_29.F6442(m, l3);
+            j0 = *(long*)(M + (uint)(i0 << 3) + 9224376UL);
+            l14 = (long)(uint)l2;
+            if (!((ulong)(j0 - l12) >= (ulong)l14)) goto L1;
+            j0 = l12;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            j0 = (long)((ulong)j0 % (ulong)(long)(uint)i1);
+            l13 = j0;
+            i0 = F_29.F6442(m, l3);
+            l15 = i0;
+            i0 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l5 = i0;
+            if (!(((!(l12 == 0L) ? 1 : 0) & ((l13 == 0L) ? 1 : 0)) == 0)) goto L5;
+            j0 = (long)((ulong)l12 % (ulong)(long)(uint)l5);
+            l5 = (int)j0;
+            L5:;
+            i0 = l0;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            if (!((uint)(i1 - l5) >= (uint)l2)) goto L9;
+            i2 = *(int*)(M + (uint)l0 + 8UL);
+            *(int*)(M + (uint)l7 + 24UL) = i2;
+            j2 = *(long*)(M + (uint)l0);
+            *(long*)(M + (uint)l7 + 16UL) = j2;
+            i1 = *(int*)(M + (uint)l0 + 12UL);
+            l5 = i1;
+            j1 = *(long*)(M + (uint)l0 + 16UL);
+            l12 = j1;
+            j1 = l12;
+            i2 = F_29.F6442(m, l3);
+            l15 = i2;
+            i2 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            j1 = (long)((ulong)j1 % (ulong)(long)(uint)i2);
+            l13 = j1;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l3 = i1;
+            if (!(((!(l12 == 0L) ? 1 : 0) & ((l13 == 0L) ? 1 : 0)) == 0)) goto L13;
+            j1 = (long)((ulong)l12 % (ulong)(long)(uint)l3);
+            l3 = (int)j1;
+            L13:;
+            if (!(l2 != 0)) goto L15;
+            W.Copy(m.Mem0, (uint)(l3 + l5), m.Mem0, (uint)l1, (uint)l2);
+            L15:;
+            i2 = *(int*)(M + (uint)l7 + 24UL);
+            *(int*)(M + (uint)l0 + 8UL) = i2;
+            j2 = *(long*)(M + (uint)l7 + 16UL);
+            *(long*)(M + (uint)l0) = j2;
+            j1 = (l12 + l14);
+            goto L6;
+            L9:;
+            if (!(l5 == 0)) goto L17;
+            i1 = *(int*)(M + (uint)l0 + 12UL);
+            l5 = i1;
+            i1 = *(int*)(M + (uint)l0 + 8UL);
+            l8 = i1;
+            i1 = *(int*)(M + (uint)l0 + 4UL);
+            l6 = i1;
+            i1 = *(int*)(M + (uint)l0);
+            l10 = i1;
+            j1 = *(long*)(M + (uint)l0 + 16UL);
+            l12 = j1;
+            j1 = l12;
+            i2 = F_29.F6442(m, l3);
+            l15 = i2;
+            i2 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            j1 = (long)((ulong)j1 % (ulong)(long)(uint)i2);
+            l13 = j1;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l4 = i1;
+            i1 = l6;
+            j2 = l12;
+            if (!(((!(l12 == 0L) ? 1 : 0) & ((l13 == 0L) ? 1 : 0)) != 0)) goto L22;
+            i3 = l4;
+            goto L21;
+            L22:;
+            j3 = (long)((ulong)l12 % (ulong)(long)(uint)l4);
+            l13 = j3;
+            if (l13 == 0L) goto L20;
+            i3 = (int)l13;
+            L21:;
+            j2 = (j2 - (long)(uint)i3);
+            i3 = l5;
+            i4 = F_29.F6442(m, l3);
+            l15 = i4;
+            i4 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            F_29.F6447(m, i1, j2, i3, i4);
+            L20:;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l9 = i1;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l4 = i1;
+            i1 = (int)((uint)l2 % (uint)l9);
+            if (!(i1 != 0)) goto L27;
+            i1 = (int)((uint)l2 % (uint)l4);
+            l4 = i1;
+            L27:;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l9 = i1;
+            i1 = l6;
+            j2 = l12;
+            i3 = l1;
+            i4 = F_29.F6442(m, l3);
+            l15 = i4;
+            i4 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            i5 = (int)((uint)(l2 - l4) / (uint)l9);
+            l3 = (i4 * i5);
+            F_29.F6447(m, i1, j2, i3, l3);
+            l2 = (l2 - l3);
+            if (!(l2 != 0)) goto L31;
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)(l1 + l3), (uint)l2);
+            L31:;
+            *(int*)(M + (uint)l0 + 8UL) = l8;
+            *(int*)(M + (uint)l0 + 4UL) = l6;
+            *(int*)(M + (uint)l0) = l10;
+            j1 = (l12 + l14);
+            goto L6;
+            L17:;
+            i1 = F_29.F6442(m, l3);
+            l16 = i1;
+            i2 = *(int*)(M + (uint)l0 + 8UL);
+            *(int*)(M + (uint)l7 + 8UL) = i2;
+            j2 = *(long*)(M + (uint)l0);
+            *(long*)(M + (uint)l7) = j2;
+            i1 = *(int*)(M + (uint)(l16 << 2) + 9224488UL);
+            l6 = (i1 - l5);
+            i1 = *(int*)(M + (uint)l0 + 12UL);
+            l5 = i1;
+            j1 = *(long*)(M + (uint)l0 + 16UL);
+            l12 = j1;
+            j1 = l12;
+            i2 = F_29.F6442(m, l3);
+            l15 = i2;
+            i2 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            j1 = (long)((ulong)j1 % (ulong)(long)(uint)i2);
+            l14 = j1;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l4 = i1;
+            if (!(((!(l12 == 0L) ? 1 : 0) & ((l14 == 0L) ? 1 : 0)) == 0)) goto L36;
+            j1 = (long)((ulong)l12 % (ulong)(long)(uint)l4);
+            l4 = (int)j1;
+            L36:;
+            if (!(l6 != 0)) goto L38;
+            W.Copy(m.Mem0, (uint)(l4 + l5), m.Mem0, (uint)l1, (uint)l6);
+            L38:;
+            j2 = *(long*)(M + (uint)l7);
+            l14 = j2;
+            *(long*)(M + (uint)l0) = l14;
+            l12 = (l12 + (long)(uint)l6);
+            *(long*)(M + (uint)l0 + 16UL) = l12;
+            *(int*)(M + (uint)l0 + 12UL) = l5;
+            i2 = *(int*)(M + (uint)l7 + 8UL);
+            l9 = i2;
+            *(int*)(M + (uint)l0 + 8UL) = l9;
+            i1 = *(int*)(M + (uint)l0 + 4UL);
+            l8 = i1;
+            j1 = l12;
+            i2 = F_29.F6442(m, l3);
+            l15 = i2;
+            i2 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            j1 = (long)((ulong)j1 % (ulong)(long)(uint)i2);
+            l13 = j1;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l4 = i1;
+            i1 = l8;
+            j2 = l12;
+            if (!(((!(l12 == 0L) ? 1 : 0) & ((l13 == 0L) ? 1 : 0)) != 0)) goto L43;
+            i3 = l4;
+            goto L42;
+            L43:;
+            j3 = (long)((ulong)l12 % (ulong)(long)(uint)l4);
+            l13 = j3;
+            if (l13 == 0L) goto L41;
+            i3 = (int)l13;
+            L42:;
+            j2 = (j2 - (long)(uint)i3);
+            i3 = l5;
+            i4 = F_29.F6442(m, l3);
+            l15 = i4;
+            i4 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            F_29.F6447(m, i1, j2, i3, i4);
+            L41:;
+            l10 = (l1 + l6);
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l11 = i1;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l4 = i1;
+            l1 = (l2 - l6);
+            i1 = (int)((uint)l1 % (uint)l11);
+            if (!((((i1 == 0) ? 1 : 0) & ((l2 != l6) ? 1 : 0)) == 0)) goto L48;
+            i1 = (int)((uint)l1 % (uint)l4);
+            l4 = i1;
+            L48:;
+            l6 = (int)l14;
+            l14 = (long)(uint)l1;
+            i1 = F_29.F6442(m, l3);
+            l15 = i1;
+            i1 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            l2 = i1;
+            i1 = l8;
+            j2 = l12;
+            i3 = l10;
+            i4 = F_29.F6442(m, l3);
+            l15 = i4;
+            i4 = *(int*)(M + (uint)(l15 << 2) + 9224488UL);
+            i5 = (int)((uint)(l1 - l4) / (uint)l2);
+            l2 = (i4 * i5);
+            F_29.F6447(m, i1, j2, i3, l2);
+            l1 = (l1 - l2);
+            if (!(l1 != 0)) goto L52;
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)(l2 + l10), (uint)l1);
+            L52:;
+            *(int*)(M + (uint)l0 + 8UL) = l9;
+            *(int*)(M + (uint)l0 + 4UL) = l8;
+            *(int*)(M + (uint)l0) = l6;
+            j1 = (l12 + l14);
+            L6:;
+            *(long*)(M + (uint)i0 + 16UL) = j1;
+            *(int*)(M + (uint)l0 + 12UL) = l5;
+            L1:;
+            m.G0 = (l7 + 32);
+            return;
+        }
+    }
+
+    internal static void F6447(PythonModule m, int l0, long l1, int l2, int l3)
+    {
+        unchecked
+        {
+            int l4 = 0;
+            int l5 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l4 = (i0 - 176);
+            m.G0 = l4;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            l5 = i0;
+            i0 = (int)*(byte*)(M + (uint)l0);
+            switch (i0)
+            {
+            case 0:
+            {
+                goto L1;
+            }
+            case 1:
+            {
+                goto L13;
+            }
+            case 2:
+            {
+                goto L12;
+            }
+            case 3:
+            {
+                goto L11;
+            }
+            case 4:
+            {
+                goto L10;
+            }
+            case 5:
+            {
+                goto L9;
+            }
+            case 6:
+            {
+                goto L8;
+            }
+            case 7:
+            {
+                goto L7;
+            }
+            case 8:
+            {
+                goto L6;
+            }
+            case 9:
+            {
+                goto L5;
+            }
+            case 10:
+            {
+                goto L4;
+            }
+            case 11: case 13:
+            {
+                goto L0;
+            }
+            case 12:
+            {
+                goto L3;
+            }
+            default:
+            {
+                goto L2;
+            }
+            }
+            L13:;
+            F_28.F6307(m, l5, l2, (l3 >>> 6));
+            goto L0;
+            L12:;
+            F_28.F6328(m, (l3 & (-64)), l2, l5);
+            goto L0;
+            L11:;
+            F_28.F6323(m, (l3 & (-64)), l2, l5);
+            goto L0;
+            L10:;
+            F_28.F6337(m, (l3 & (-128)), l2, l5);
+            goto L0;
+            L9:;
+            F_28.F6332(m, (l3 & (-128)), l2, l5);
+            goto L0;
+            L8:;
+            F_29.F6374(m, 9, l5, l2, (int)((uint)l3 / (uint)144));
+            goto L0;
+            L7:;
+            F_29.F6374(m, 8, l5, l2, (int)((uint)l3 / (uint)136));
+            goto L0;
+            L6:;
+            F_29.F6374(m, 10, l5, l2, (int)((uint)l3 / (uint)104));
+            goto L0;
+            L5:;
+            F_29.F6374(m, 11, l5, l2, (int)((uint)l3 / (uint)72));
+            goto L0;
+            L4:;
+            l0 = (l4 + 48);
+            W.Fill(m.Mem0, (uint)l0, 0, (uint)64);
+            F_29.F6420(m, l0, l5, l1, l2, (l3 >>> 6));
+            goto L0;
+            L3:;
+            l0 = (l4 + 48);
+            W.Fill(m.Mem0, (uint)l0, 0, (uint)128);
+            *(long*)(M + (uint)l4 + 40UL) = 0L;
+            *(long*)(M + (uint)l4 + 32UL) = l1;
+            *(long*)(M + (uint)l4 + 16UL) = l1;
+            *(long*)(M + (uint)l4 + 24UL) = 0L;
+            F_29.F6412(m, l0, l5, (l4 + 16), l2, (l3 >>> 7));
+            goto L0;
+            L2:;
+            *(int*)(M + (uint)l4 + 8UL) = 8677753;
+            *(int*)(M + (uint)l4 + 4UL) = 810;
+            *(int*)(M + (uint)l4) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, l4);
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L1:;
+            F_28.F6288(m, l5, l2, (l3 >>> 6));
+            L0:;
+            m.G0 = (l4 + 176);
+            return;
+        }
+    }
+
+    internal static void F6448(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int i0 = 0, i1 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l2 = (i0 - 208);
+            m.G0 = l2;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            l3 = i0;
+            i0 = (int)*(byte*)(M + (uint)l0);
+            switch (i0)
+            {
+            case 0:
+            {
+                goto L15;
+            }
+            case 1:
+            {
+                goto L14;
+            }
+            case 2:
+            {
+                goto L13;
+            }
+            case 3:
+            {
+                goto L12;
+            }
+            case 4:
+            {
+                goto L11;
+            }
+            case 5:
+            {
+                goto L10;
+            }
+            case 6:
+            {
+                goto L9;
+            }
+            case 7:
+            {
+                goto L8;
+            }
+            case 8:
+            {
+                goto L7;
+            }
+            case 9:
+            {
+                goto L6;
+            }
+            case 10:
+            {
+                goto L5;
+            }
+            case 11: case 13:
+            {
+                goto L3;
+            }
+            case 12:
+            {
+                goto L4;
+            }
+            default:
+            {
+                goto L1;
+            }
+            }
+            L15:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 0)) goto L17;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            l0 = i0;
+            j1 = *(long*)(M + (uint)l3 + 8UL);
+            *(long*)(M + (uint)l0 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0) = j1;
+            goto L3;
+            L17:;
+            *(int*)(M + (uint)l2 + 24UL) = 8677753;
+            *(int*)(M + (uint)l2 + 20UL) = 1173;
+            *(int*)(M + (uint)l2 + 16UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 16));
+            goto L0;
+            L14:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 1)) goto L19;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            l0 = i0;
+            i1 = *(int*)(M + (uint)l3 + 16UL);
+            *(int*)(M + (uint)l0 + 16UL) = i1;
+            j1 = *(long*)(M + (uint)l3 + 8UL);
+            *(long*)(M + (uint)l0 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0) = j1;
+            goto L3;
+            L19:;
+            *(int*)(M + (uint)l2 + 40UL) = 8677753;
+            *(int*)(M + (uint)l2 + 36UL) = 1189;
+            *(int*)(M + (uint)l2 + 32UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 32));
+            goto L0;
+            L13:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 2)) goto L21;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            l0 = i0;
+            j1 = *(long*)(M + (uint)l3 + 24UL);
+            *(long*)(M + (uint)l0 + 24UL) = j1;
+            j1 = *(long*)(M + (uint)l3 + 16UL);
+            *(long*)(M + (uint)l0 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)l3 + 8UL);
+            *(long*)(M + (uint)l0 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0) = j1;
+            goto L3;
+            L21:;
+            *(int*)(M + (uint)l2 + 56UL) = 8677753;
+            *(int*)(M + (uint)l2 + 52UL) = 1205;
+            *(int*)(M + (uint)l2 + 48UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 48));
+            goto L0;
+            L12:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 3)) goto L23;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            l0 = i0;
+            j1 = *(long*)(M + (uint)l3 + 24UL);
+            *(long*)(M + (uint)l0 + 24UL) = j1;
+            j1 = *(long*)(M + (uint)l3 + 16UL);
+            *(long*)(M + (uint)l0 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)l3 + 8UL);
+            *(long*)(M + (uint)l0 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l3);
+            *(long*)(M + (uint)l0) = j1;
+            goto L3;
+            L23:;
+            *(int*)(M + (uint)l2 + 72UL) = 8677753;
+            *(int*)(M + (uint)l2 + 68UL) = 1221;
+            *(int*)(M + (uint)l2 + 64UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 - (-64)));
+            goto L0;
+            L11:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 4)) goto L25;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)64);
+            goto L3;
+            L25:;
+            *(int*)(M + (uint)l2 + 88UL) = 8677753;
+            *(int*)(M + (uint)l2 + 84UL) = 1237;
+            *(int*)(M + (uint)l2 + 80UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 80));
+            goto L0;
+            L10:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 5)) goto L27;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)64);
+            goto L3;
+            L27:;
+            *(int*)(M + (uint)l2 + 104UL) = 8677753;
+            *(int*)(M + (uint)l2 + 100UL) = 1253;
+            *(int*)(M + (uint)l2 + 96UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 96));
+            goto L0;
+            L9:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 6)) goto L29;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)200);
+            goto L3;
+            L29:;
+            *(int*)(M + (uint)l2 + 120UL) = 8677753;
+            *(int*)(M + (uint)l2 + 116UL) = 1269;
+            *(int*)(M + (uint)l2 + 112UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 112));
+            goto L0;
+            L8:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 7)) goto L31;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)200);
+            goto L3;
+            L31:;
+            *(int*)(M + (uint)l2 + 136UL) = 8677753;
+            *(int*)(M + (uint)l2 + 132UL) = 1285;
+            *(int*)(M + (uint)l2 + 128UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 128));
+            goto L0;
+            L7:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 8)) goto L33;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)200);
+            goto L3;
+            L33:;
+            *(int*)(M + (uint)l2 + 152UL) = 8677753;
+            *(int*)(M + (uint)l2 + 148UL) = 1301;
+            *(int*)(M + (uint)l2 + 144UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 144));
+            goto L0;
+            L6:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 9)) goto L35;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)200);
+            goto L3;
+            L35:;
+            *(int*)(M + (uint)l2 + 168UL) = 8677753;
+            *(int*)(M + (uint)l2 + 164UL) = 1317;
+            *(int*)(M + (uint)l2 + 160UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 160));
+            goto L0;
+            L5:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (!(i0 == 10)) goto L37;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)64);
+            goto L3;
+            L37:;
+            *(int*)(M + (uint)l2 + 184UL) = 8677753;
+            *(int*)(M + (uint)l2 + 180UL) = 1333;
+            *(int*)(M + (uint)l2 + 176UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 176));
+            goto L0;
+            L4:;
+            i0 = (int)*(byte*)(M + (uint)l1);
+            if (i0 != 12) goto L2;
+            i0 = *(int*)(M + (uint)l1 + 4UL);
+            W.Copy(m.Mem0, (uint)i0, m.Mem0, (uint)l3, (uint)128);
+            L3:;
+            m.G0 = (l2 + 208);
+            return;
+            L2:;
+            *(int*)(M + (uint)l2 + 200UL) = 8677753;
+            *(int*)(M + (uint)l2 + 196UL) = 1372;
+            *(int*)(M + (uint)l2 + 192UL) = 8577953;
+            F_41.F10026(m, 8694213, (l2 + 192));
+            goto L0;
+            L1:;
+            *(int*)(M + (uint)l2 + 8UL) = 8677753;
+            *(int*)(M + (uint)l2 + 4UL) = 1402;
+            *(int*)(M + (uint)l2) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, l2);
+            L0:;
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            throw W.Unreachable();
+        }
+    }
+
+    internal static void F6449(PythonModule m, int l0, long l1, int l2, int l3)
+    {
+        unchecked
+        {
+            int l4 = 0;
+            int l5 = 0;
+            long l6 = 0L;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l4 = (i0 - 240);
+            m.G0 = l4;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            l5 = i0;
+            i0 = (int)*(byte*)(M + (uint)l0);
+            switch (i0)
+            {
+            case 0:
+            {
+                goto L1;
+            }
+            case 1:
+            {
+                goto L13;
+            }
+            case 2:
+            {
+                goto L12;
+            }
+            case 3:
+            {
+                goto L11;
+            }
+            case 4:
+            {
+                goto L10;
+            }
+            case 5:
+            {
+                goto L9;
+            }
+            case 6:
+            {
+                goto L8;
+            }
+            case 7:
+            {
+                goto L7;
+            }
+            case 8:
+            {
+                goto L6;
+            }
+            case 9:
+            {
+                goto L5;
+            }
+            case 10:
+            {
+                goto L4;
+            }
+            case 11: case 13:
+            {
+                goto L0;
+            }
+            case 12:
+            {
+                goto L3;
+            }
+            default:
+            {
+                goto L2;
+            }
+            }
+            L13:;
+            F_28.F6308(m, l5, l1, l2, l3);
+            goto L0;
+            L12:;
+            F_28.F6329(m, (l1 + (long)(uint)l3), l3, l2, l5);
+            goto L0;
+            L11:;
+            F_28.F6325(m, (l1 + (long)(uint)l3), l3, l2, l5);
+            goto L0;
+            L10:;
+            l6 = (l1 + (long)(uint)l3);
+            *(long*)(M + (uint)l4 + 224UL) = l6;
+            *(long*)(M + (uint)l4 + 16UL) = l6;
+            l1 = ((l1 & (l6 ^ (-1L))) >>> (int)63L);
+            *(long*)(M + (uint)l4 + 232UL) = l1;
+            *(long*)(M + (uint)l4 + 24UL) = l1;
+            F_28.F6338(m, (l4 + 16), l3, l2, l5);
+            goto L0;
+            L9:;
+            l6 = (l1 + (long)(uint)l3);
+            *(long*)(M + (uint)l4 + 208UL) = l6;
+            *(long*)(M + (uint)l4 + 32UL) = l6;
+            l1 = ((l1 & (l6 ^ (-1L))) >>> (int)63L);
+            *(long*)(M + (uint)l4 + 216UL) = l1;
+            *(long*)(M + (uint)l4 + 40UL) = l1;
+            F_28.F6334(m, (l4 + 32), l3, l2, l5);
+            goto L0;
+            L8:;
+            F_29.F6377(m, 9, l5, l2, l3);
+            goto L0;
+            L7:;
+            F_29.F6377(m, 8, l5, l2, l3);
+            goto L0;
+            L6:;
+            F_29.F6377(m, 10, l5, l2, l3);
+            goto L0;
+            L5:;
+            F_29.F6377(m, 11, l5, l2, l3);
+            goto L0;
+            L4:;
+            l0 = (l4 + 80);
+            W.Fill(m.Mem0, (uint)l0, 0, (uint)64);
+            F_29.F6422(m, l3, l0, l5, 0, l1, l3, l2);
+            goto L0;
+            L3:;
+            l0 = (l4 + 80);
+            W.Fill(m.Mem0, (uint)l0, 0, (uint)128);
+            *(long*)(M + (uint)l4 + 72UL) = 0L;
+            *(long*)(M + (uint)l4 + 64UL) = l1;
+            *(long*)(M + (uint)l4 + 48UL) = l1;
+            *(long*)(M + (uint)l4 + 56UL) = 0L;
+            F_29.F6414(m, l3, l0, l5, 0, (l4 + 48), l3, l2);
+            goto L0;
+            L2:;
+            *(int*)(M + (uint)l4 + 8UL) = 8677753;
+            *(int*)(M + (uint)l4 + 4UL) = 934;
+            *(int*)(M + (uint)l4) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, l4);
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L1:;
+            F_28.F6289(m, l5, l1, l2, l3);
+            L0:;
+            m.G0 = (l4 + 240);
+            return;
+        }
+    }
+
+    internal static void F6450(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int i0 = 0, i1 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l2 = (i0 - 528);
+            m.G0 = l2;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            l3 = i0;
+            i0 = (int)*(byte*)(M + (uint)l0);
+            switch (i0)
+            {
+            case 0:
+            {
+                goto L1;
+            }
+            case 1:
+            {
+                goto L13;
+            }
+            case 2:
+            {
+                goto L12;
+            }
+            case 3:
+            {
+                goto L11;
+            }
+            case 4:
+            {
+                goto L10;
+            }
+            case 5:
+            {
+                goto L9;
+            }
+            case 6:
+            {
+                goto L8;
+            }
+            case 7:
+            {
+                goto L7;
+            }
+            case 8:
+            {
+                goto L6;
+            }
+            case 9:
+            {
+                goto L5;
+            }
+            case 10:
+            {
+                goto L4;
+            }
+            case 11: case 13:
+            {
+                goto L0;
+            }
+            case 12:
+            {
+                goto L3;
+            }
+            default:
+            {
+                goto L2;
+            }
+            }
+            L13:;
+            F_28.F6306(m, l3, l1);
+            goto L0;
+            L12:;
+            F_28.F6330(m, l3, l1);
+            goto L0;
+            L11:;
+            F_28.F6326(m, l3, l1);
+            goto L0;
+            L10:;
+            F_28.F6339(m, l3, l1);
+            goto L0;
+            L9:;
+            F_28.F6335(m, l3, l1);
+            goto L0;
+            L8:;
+            l0 = 0;
+            W.Fill(m.Mem0, (uint)(l2 + 272), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l2 + 216), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l2 + 16), m.Mem0, (uint)l3, (uint)200);
+            L14:;
+            if (!(l0 == 256)) goto L16;
+            i1 = *(int*)(M + (uint)l2 + 296UL);
+            *(int*)(M + (uint)l1 + 24UL) = i1;
+            j1 = *(long*)(M + (uint)l2 + 288UL);
+            *(long*)(M + (uint)l1 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)l2 + 280UL);
+            *(long*)(M + (uint)l1 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l2 + 272UL);
+            *(long*)(M + (uint)l1) = j1;
+            goto L0;
+            L16:;
+            j1 = *(long*)(M + (uint)((l2 + 16) + l0));
+            *(long*)(M + (uint)((l2 + 272) + l0)) = j1;
+            l0 = (l0 + 8);
+            goto L14;
+            L7:;
+            l0 = 0;
+            W.Fill(m.Mem0, (uint)(l2 + 272), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l2 + 216), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l2 + 16), m.Mem0, (uint)l3, (uint)200);
+            L17:;
+            if (!(l0 == 256)) goto L19;
+            j1 = *(long*)(M + (uint)l2 + 296UL);
+            *(long*)(M + (uint)l1 + 24UL) = j1;
+            j1 = *(long*)(M + (uint)l2 + 288UL);
+            *(long*)(M + (uint)l1 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)l2 + 280UL);
+            *(long*)(M + (uint)l1 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l2 + 272UL);
+            *(long*)(M + (uint)l1) = j1;
+            goto L0;
+            L19:;
+            j1 = *(long*)(M + (uint)((l2 + 16) + l0));
+            *(long*)(M + (uint)((l2 + 272) + l0)) = j1;
+            l0 = (l0 + 8);
+            goto L17;
+            L6:;
+            l0 = 0;
+            W.Fill(m.Mem0, (uint)(l2 + 272), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l2 + 216), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l2 + 16), m.Mem0, (uint)l3, (uint)200);
+            L20:;
+            if (!(l0 == 256)) goto L22;
+            W.Copy(m.Mem0, (uint)l1, m.Mem0, (uint)(l2 + 272), (uint)48);
+            goto L0;
+            L22:;
+            j1 = *(long*)(M + (uint)((l2 + 16) + l0));
+            *(long*)(M + (uint)((l2 + 272) + l0)) = j1;
+            l0 = (l0 + 8);
+            goto L20;
+            L5:;
+            l0 = 0;
+            W.Fill(m.Mem0, (uint)(l2 + 272), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l2 + 216), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l2 + 16), m.Mem0, (uint)l3, (uint)200);
+            L23:;
+            if (!(l0 == 256)) goto L25;
+            W.Copy(m.Mem0, (uint)l1, m.Mem0, (uint)(l2 + 272), (uint)64);
+            goto L0;
+            L25:;
+            j1 = *(long*)(M + (uint)((l2 + 16) + l0));
+            *(long*)(M + (uint)((l2 + 272) + l0)) = j1;
+            l0 = (l0 + 8);
+            goto L23;
+            L4:;
+            F_29.F6423(m, 32, l1, l3);
+            goto L0;
+            L3:;
+            F_29.F6415(m, 64, l1, l3);
+            goto L0;
+            L2:;
+            *(int*)(M + (uint)l2 + 8UL) = 8677753;
+            *(int*)(M + (uint)l2 + 4UL) = 1070;
+            *(int*)(M + (uint)l2) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, l2);
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L1:;
+            F_28.F6287(m, l3, l1);
+            L0:;
+            m.G0 = (l2 + 528);
+            return;
+        }
+    }
+
+    internal static void F6451(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int l2 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l2 = (i0 - 16);
+            m.G0 = l2;
+            i0 = *(int*)(M + (uint)l0 + 4UL);
+            l1 = i0;
+            i0 = (int)*(byte*)(M + (uint)l0);
+            switch (i0)
+            {
+            case 0:
+            {
+                goto L1;
+            }
+            case 1:
+            {
+                goto L13;
+            }
+            case 2:
+            {
+                goto L12;
+            }
+            case 3:
+            {
+                goto L11;
+            }
+            case 4:
+            {
+                goto L10;
+            }
+            case 5:
+            {
+                goto L9;
+            }
+            case 6:
+            {
+                goto L8;
+            }
+            case 7:
+            {
+                goto L7;
+            }
+            case 8:
+            {
+                goto L6;
+            }
+            case 9:
+            {
+                goto L5;
+            }
+            case 10:
+            {
+                goto L4;
+            }
+            case 11: case 13:
+            {
+                goto L0;
+            }
+            case 12:
+            {
+                goto L3;
+            }
+            default:
+            {
+                goto L2;
+            }
+            }
+            L13:;
+            F_28.F6305(m, l1);
+            goto L0;
+            L12:;
+            F_28.F6327(m, l1);
+            goto L0;
+            L11:;
+            F_28.F6322(m, l1);
+            goto L0;
+            L10:;
+            F_28.F6336(m, l1);
+            goto L0;
+            L9:;
+            F_28.F6331(m, l1);
+            goto L0;
+            L8:;
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            goto L0;
+            L7:;
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            goto L0;
+            L6:;
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            goto L0;
+            L5:;
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            goto L0;
+            L4:;
+            F_29.F6419(m, l1);
+            goto L0;
+            L3:;
+            F_29.F6411(m, l1);
+            goto L0;
+            L2:;
+            *(int*)(M + (uint)l2 + 8UL) = 8677753;
+            *(int*)(M + (uint)l2 + 4UL) = 681;
+            *(int*)(M + (uint)l2) = 8577953;
+            i0 = *(int*)(M + (uint)11206076);
+            F_41.F10015(m, i0, 8694213, l2);
+            F_41.F9924(m, 255);
+            throw W.Unreachable();
+            L1:;
+            F_28.F6286(m, l1);
+            L0:;
+            m.G0 = (l2 + 16);
+            return;
+        }
+    }
+
+    internal static void F6452(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 208);
+            m.G0 = l5;
+            l6 = (l5 + 144);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)64);
+            if (!((uint)l2 <= (uint)64)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_28.F6290(m, (l5 + 144), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 80), 54, (uint)64);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 64)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 16), 92, (uint)64);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 64)) goto L8;
+            j1 = *(long*)(M + (uint)9224600);
+            *(long*)(M + (uint)l5 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)9224592);
+            *(long*)(M + (uint)l5) = j1;
+            if (!(l4 == 0)) goto L11;
+            F_28.F6289(m, l5, 0L, (l5 + 80), 64);
+            goto L9;
+            L11:;
+            F_28.F6288(m, l5, (l5 + 80), 1);
+            l1 = (l4 >>> 6);
+            l2 = (l1 - 1);
+            l9 = l2;
+            l6 = (l4 & 63);
+            i3 = l1;
+            l1 = (((l6 == 0) ? 1 : 0) & ((l1 != 0) ? 1 : 0));
+            i2 = ((l1 != 0) ? l9 : i3);
+            l7 = i2;
+            F_28.F6288(m, l5, l3, l7);
+            l7 = (l7 << 6);
+            i3 = ((l1 != 0) ? (l4 - (l2 << 6)) : l6);
+            F_28.F6289(m, l5, ((long)(uint)l7 - (-64L)), (l3 + l7), i3);
+            L9:;
+            l1 = (l5 + 80);
+            l8 = l1;
+            i1 = *(int*)(M + (uint)l5);
+            *(int*)(M + (uint)l8) = i1;
+            i1 = *(int*)(M + (uint)(l5 + 4));
+            *(int*)(M + (uint)(l8 + 4)) = i1;
+            i1 = *(int*)(M + (uint)(l5 + 8));
+            *(int*)(M + (uint)(l8 + 8)) = i1;
+            i1 = *(int*)(M + (uint)(l5 + 12));
+            *(int*)(M + (uint)(l8 + 12)) = i1;
+            *(long*)(M + (uint)l5) = (-1167088121787636991L);
+            *(long*)(M + (uint)(l5 + 8)) = 1167088121787636990L;
+            F_28.F6288(m, l5, (l5 + 16), 1);
+            F_28.F6288(m, l5, l1, 0);
+            F_28.F6289(m, l5, 64L, l1, 16);
+            i1 = *(int*)(M + (uint)l5);
+            *(int*)(M + (uint)l0) = i1;
+            i1 = *(int*)(M + (uint)(l5 + 4));
+            *(int*)(M + (uint)(l0 + 4)) = i1;
+            i1 = *(int*)(M + (uint)(l5 + 8));
+            *(int*)(M + (uint)(l0 + 8)) = i1;
+            i1 = *(int*)(M + (uint)(l5 + 12));
+            *(int*)(M + (uint)(l0 + 12)) = i1;
+            m.G0 = (l5 + 208);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 16) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 144) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 80) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 144) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6453(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            int l11 = 0;
+            int l12 = 0;
+            int l13 = 0;
+            int l14 = 0;
+            int l15 = 0;
+            int l16 = 0;
+            int l17 = 0;
+            int l18 = 0;
+            int l19 = 0;
+            int l20 = 0;
+            int l21 = 0;
+            int l22 = 0;
+            int l23 = 0;
+            int l24 = 0;
+            int l25 = 0;
+            int l26 = 0;
+            int l27 = 0;
+            int l28 = 0;
+            int l29 = 0;
+            int l30 = 0;
+            int l31 = 0;
+            int l32 = 0;
+            int l33 = 0;
+            int l34 = 0;
+            int l35 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 224);
+            m.G0 = l5;
+            l6 = (l5 + 160);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)64);
+            if (!((uint)l2 <= (uint)64)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_28.F6309(m, (l5 + 160), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 96), 54, (uint)64);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 64)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 32), 92, (uint)64);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 64)) goto L8;
+            i1 = *(int*)(M + (uint)9224624);
+            *(int*)(M + (uint)l5 + 16UL) = i1;
+            j1 = *(long*)(M + (uint)9224616);
+            *(long*)(M + (uint)l5 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)9224608);
+            *(long*)(M + (uint)l5) = j1;
+            if (!(l4 == 0)) goto L11;
+            F_28.F6308(m, l5, 0L, (l5 + 96), 64);
+            goto L9;
+            L11:;
+            l9 = (l5 + 96);
+            l25 = 0;
+            i0 = m.G0;
+            l15 = (i0 - 320);
+            m.G0 = l15;
+            l31 = (l15 + (-64));
+            l21 = (l5 + 16);
+            l22 = (l5 + 12);
+            l23 = (l5 + 8);
+            l24 = (l5 + 4);
+            L12:;
+            if (!(1 != l25)) goto L14;
+            i0 = *(int*)(M + (uint)l21);
+            l26 = i0;
+            i0 = *(int*)(M + (uint)l22);
+            l27 = i0;
+            i0 = *(int*)(M + (uint)l23);
+            l28 = i0;
+            i0 = *(int*)(M + (uint)l24);
+            l29 = i0;
+            i0 = *(int*)(M + (uint)l5);
+            l30 = i0;
+            l12 = 0;
+            W.Fill(m.Mem0, (uint)l15, 0, (uint)320);
+            l13 = l9;
+            l11 = l31;
+            L15:;
+            if (!(l12 == 80)) goto L17;
+            l11 = (-40);
+            l18 = l15;
+            l19 = l26;
+            l12 = l27;
+            l13 = l28;
+            l14 = l29;
+            l16 = l30;
+            L18:;
+            if (!(l11 == 40)) goto L20;
+            l11 = 0;
+            L22:;
+            if (l11 == 320) goto L21;
+            *(int*)(M + (uint)(l11 + l15)) = 0;
+            l11 = (l11 + 4);
+            goto L22;
+            L21:;
+            goto L19;
+            L20:;
+            l17 = (l11 + 40);
+            if (!((uint)l17 >= (uint)20)) goto L27;
+            if ((uint)l11 > (uint)19) goto L25;
+            l20 = (((l13 ^ l14) & l12) ^ (l13 & l14));
+            goto L24;
+            L27:;
+            l20 = (((l12 ^ l13) & l14) ^ l12);
+            i0 = 1518500249;
+            goto L23;
+            L25:;
+            l20 = ((l13 ^ l14) ^ l12);
+            if ((uint)l17 < (uint)40)
+            {
+                i0 = 1859775393;
+                goto L23;
+            }
+            L24:;
+            i0 = (((uint)l17 < (uint)60) ? (-1894007588) : (-899497514));
+            L23:;
+            l17 = i0;
+            i0 = *(int*)(M + (uint)l18);
+            l32 = i0;
+            l18 = (l18 + 4);
+            l11 = (l11 + 1);
+            l33 = ((int)(((uint)l16 << 5) | ((uint)l16 >> (32 - 5))) + l19);
+            l19 = l12;
+            l12 = l13;
+            l13 = (int)(((uint)l14 << 30) | ((uint)l14 >> (32 - 30)));
+            l14 = l16;
+            l16 = (((l32 + l33) + l20) + l17);
+            goto L18;
+            L19:;
+            *(int*)(M + (uint)l21) = (l19 + l26);
+            *(int*)(M + (uint)l22) = (l12 + l27);
+            *(int*)(M + (uint)l23) = (l13 + l28);
+            *(int*)(M + (uint)l24) = (l14 + l29);
+            *(int*)(M + (uint)l5) = (l16 + l30);
+            l9 = (l9 - (-64));
+            l25 = (l25 + 1);
+            goto L12;
+            L17:;
+            l34 = (l11 - (-64));
+            i0 = l34;
+            if (!((uint)l12 <= (uint)15)) goto L30;
+            i1 = *(int*)(M + (uint)l13);
+            l14 = i1;
+            i1 = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l14);
+            goto L28;
+            L30:;
+            i1 = *(int*)(M + (uint)l11);
+            i2 = *(int*)(M + (uint)(l11 + 8));
+            i3 = *(int*)(M + (uint)(l11 + 32));
+            i4 = *(int*)(M + (uint)(l11 + 52));
+            i1 = (i1 ^ (i2 ^ (i3 ^ i4)));
+            i1 = (int)(((uint)i1 << 1) | ((uint)i1 >> (32 - 1)));
+            L28:;
+            *(int*)(M + (uint)i0) = i1;
+            l13 = (l13 + 4);
+            l11 = (l11 + 4);
+            l12 = (l12 + 1);
+            goto L15;
+            L14:;
+            m.G0 = (l15 + 320);
+            l1 = (l4 >>> 6);
+            l2 = (l1 - 1);
+            l35 = l2;
+            l9 = l3;
+            l6 = (l4 & 63);
+            i1 = l1;
+            l1 = (((l6 == 0) ? 1 : 0) & ((l1 != 0) ? 1 : 0));
+            i0 = ((l1 != 0) ? l35 : i1);
+            l7 = i0;
+            l10 = l7;
+            l25 = 0;
+            i0 = m.G0;
+            l15 = (i0 - 320);
+            m.G0 = l15;
+            l31 = (l15 + (-64));
+            l21 = (l5 + 16);
+            l22 = (l5 + 12);
+            l23 = (l5 + 8);
+            l24 = (l5 + 4);
+            L31:;
+            if (!(l10 != l25)) goto L33;
+            i0 = *(int*)(M + (uint)l21);
+            l26 = i0;
+            i0 = *(int*)(M + (uint)l22);
+            l27 = i0;
+            i0 = *(int*)(M + (uint)l23);
+            l28 = i0;
+            i0 = *(int*)(M + (uint)l24);
+            l29 = i0;
+            i0 = *(int*)(M + (uint)l5);
+            l30 = i0;
+            l12 = 0;
+            W.Fill(m.Mem0, (uint)l15, 0, (uint)320);
+            l13 = l9;
+            l11 = l31;
+            L34:;
+            if (!(l12 == 80)) goto L36;
+            l11 = (-40);
+            l18 = l15;
+            l19 = l26;
+            l12 = l27;
+            l13 = l28;
+            l14 = l29;
+            l16 = l30;
+            L37:;
+            if (!(l11 == 40)) goto L39;
+            l11 = 0;
+            L41:;
+            if (l11 == 320) goto L40;
+            *(int*)(M + (uint)(l11 + l15)) = 0;
+            l11 = (l11 + 4);
+            goto L41;
+            L40:;
+            goto L38;
+            L39:;
+            l17 = (l11 + 40);
+            if (!((uint)l17 >= (uint)20)) goto L46;
+            if ((uint)l11 > (uint)19) goto L44;
+            l20 = (((l13 ^ l14) & l12) ^ (l13 & l14));
+            goto L43;
+            L46:;
+            l20 = (((l12 ^ l13) & l14) ^ l12);
+            i0 = 1518500249;
+            goto L42;
+            L44:;
+            l20 = ((l13 ^ l14) ^ l12);
+            if ((uint)l17 < (uint)40)
+            {
+                i0 = 1859775393;
+                goto L42;
+            }
+            L43:;
+            i0 = (((uint)l17 < (uint)60) ? (-1894007588) : (-899497514));
+            L42:;
+            l17 = i0;
+            i0 = *(int*)(M + (uint)l18);
+            l32 = i0;
+            l18 = (l18 + 4);
+            l11 = (l11 + 1);
+            l33 = ((int)(((uint)l16 << 5) | ((uint)l16 >> (32 - 5))) + l19);
+            l19 = l12;
+            l12 = l13;
+            l13 = (int)(((uint)l14 << 30) | ((uint)l14 >> (32 - 30)));
+            l14 = l16;
+            l16 = (((l32 + l33) + l20) + l17);
+            goto L37;
+            L38:;
+            *(int*)(M + (uint)l21) = (l19 + l26);
+            *(int*)(M + (uint)l22) = (l12 + l27);
+            *(int*)(M + (uint)l23) = (l13 + l28);
+            *(int*)(M + (uint)l24) = (l14 + l29);
+            *(int*)(M + (uint)l5) = (l16 + l30);
+            l9 = (l9 - (-64));
+            l25 = (l25 + 1);
+            goto L31;
+            L36:;
+            l34 = (l11 - (-64));
+            i0 = l34;
+            if (!((uint)l12 <= (uint)15)) goto L49;
+            i1 = *(int*)(M + (uint)l13);
+            l14 = i1;
+            i1 = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l14);
+            goto L47;
+            L49:;
+            i1 = *(int*)(M + (uint)l11);
+            i2 = *(int*)(M + (uint)(l11 + 8));
+            i3 = *(int*)(M + (uint)(l11 + 32));
+            i4 = *(int*)(M + (uint)(l11 + 52));
+            i1 = (i1 ^ (i2 ^ (i3 ^ i4)));
+            i1 = (int)(((uint)i1 << 1) | ((uint)i1 >> (32 - 1)));
+            L47:;
+            *(int*)(M + (uint)i0) = i1;
+            l13 = (l13 + 4);
+            l11 = (l11 + 4);
+            l12 = (l12 + 1);
+            goto L34;
+            L33:;
+            m.G0 = (l15 + 320);
+            l7 = (l7 << 6);
+            i3 = ((l1 != 0) ? (l4 - (l2 << 6)) : l6);
+            F_28.F6308(m, l5, ((long)(uint)l7 - (-64L)), (l3 + l7), i3);
+            L9:;
+            l1 = (l5 + 96);
+            l9 = l1;
+            i1 = *(int*)(M + (uint)l5);
+            l10 = i1;
+            *(int*)(M + (uint)l9) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            i1 = *(int*)(M + (uint)(l5 + 4));
+            l10 = i1;
+            *(int*)(M + (uint)(l9 + 4)) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            i1 = *(int*)(M + (uint)(l5 + 8));
+            l10 = i1;
+            *(int*)(M + (uint)(l9 + 8)) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            i1 = *(int*)(M + (uint)(l5 + 12));
+            l10 = i1;
+            *(int*)(M + (uint)(l9 + 12)) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            i1 = *(int*)(M + (uint)(l5 + 16));
+            l8 = i1;
+            *(int*)(M + (uint)(l9 + 16)) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l8);
+            *(long*)(M + (uint)l5) = (-1167088121787636991L);
+            *(int*)(M + (uint)(l5 + 16)) = (-1009589776);
+            *(long*)(M + (uint)(l5 + 8)) = 1167088121787636990L;
+            l9 = (l5 + 32);
+            l25 = 0;
+            i0 = m.G0;
+            l15 = (i0 - 320);
+            m.G0 = l15;
+            l31 = (l15 + (-64));
+            l21 = (l5 + 16);
+            l22 = (l5 + 12);
+            l23 = (l5 + 8);
+            l24 = (l5 + 4);
+            L50:;
+            if (!(1 != l25)) goto L52;
+            i0 = *(int*)(M + (uint)l21);
+            l26 = i0;
+            i0 = *(int*)(M + (uint)l22);
+            l27 = i0;
+            i0 = *(int*)(M + (uint)l23);
+            l28 = i0;
+            i0 = *(int*)(M + (uint)l24);
+            l29 = i0;
+            i0 = *(int*)(M + (uint)l5);
+            l30 = i0;
+            l12 = 0;
+            W.Fill(m.Mem0, (uint)l15, 0, (uint)320);
+            l13 = l9;
+            l11 = l31;
+            L53:;
+            if (!(l12 == 80)) goto L55;
+            l11 = (-40);
+            l18 = l15;
+            l19 = l26;
+            l12 = l27;
+            l13 = l28;
+            l14 = l29;
+            l16 = l30;
+            L56:;
+            if (!(l11 == 40)) goto L58;
+            l11 = 0;
+            L60:;
+            if (l11 == 320) goto L59;
+            *(int*)(M + (uint)(l11 + l15)) = 0;
+            l11 = (l11 + 4);
+            goto L60;
+            L59:;
+            goto L57;
+            L58:;
+            l17 = (l11 + 40);
+            if (!((uint)l17 >= (uint)20)) goto L65;
+            if ((uint)l11 > (uint)19) goto L63;
+            l20 = (((l13 ^ l14) & l12) ^ (l13 & l14));
+            goto L62;
+            L65:;
+            l20 = (((l12 ^ l13) & l14) ^ l12);
+            i0 = 1518500249;
+            goto L61;
+            L63:;
+            l20 = ((l13 ^ l14) ^ l12);
+            if ((uint)l17 < (uint)40)
+            {
+                i0 = 1859775393;
+                goto L61;
+            }
+            L62:;
+            i0 = (((uint)l17 < (uint)60) ? (-1894007588) : (-899497514));
+            L61:;
+            l17 = i0;
+            i0 = *(int*)(M + (uint)l18);
+            l32 = i0;
+            l18 = (l18 + 4);
+            l11 = (l11 + 1);
+            l33 = ((int)(((uint)l16 << 5) | ((uint)l16 >> (32 - 5))) + l19);
+            l19 = l12;
+            l12 = l13;
+            l13 = (int)(((uint)l14 << 30) | ((uint)l14 >> (32 - 30)));
+            l14 = l16;
+            l16 = (((l32 + l33) + l20) + l17);
+            goto L56;
+            L57:;
+            *(int*)(M + (uint)l21) = (l19 + l26);
+            *(int*)(M + (uint)l22) = (l12 + l27);
+            *(int*)(M + (uint)l23) = (l13 + l28);
+            *(int*)(M + (uint)l24) = (l14 + l29);
+            *(int*)(M + (uint)l5) = (l16 + l30);
+            l9 = (l9 - (-64));
+            l25 = (l25 + 1);
+            goto L50;
+            L55:;
+            l34 = (l11 - (-64));
+            i0 = l34;
+            if (!((uint)l12 <= (uint)15)) goto L68;
+            i1 = *(int*)(M + (uint)l13);
+            l14 = i1;
+            i1 = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l14);
+            goto L66;
+            L68:;
+            i1 = *(int*)(M + (uint)l11);
+            i2 = *(int*)(M + (uint)(l11 + 8));
+            i3 = *(int*)(M + (uint)(l11 + 32));
+            i4 = *(int*)(M + (uint)(l11 + 52));
+            i1 = (i1 ^ (i2 ^ (i3 ^ i4)));
+            i1 = (int)(((uint)i1 << 1) | ((uint)i1 >> (32 - 1)));
+            L66:;
+            *(int*)(M + (uint)i0) = i1;
+            l13 = (l13 + 4);
+            l11 = (l11 + 4);
+            l12 = (l12 + 1);
+            goto L53;
+            L52:;
+            m.G0 = (l15 + 320);
+            F_28.F6307(m, l5, l1, 0);
+            F_28.F6308(m, l5, 64L, l1, 20);
+            F_28.F6306(m, l5, l0);
+            m.G0 = (l5 + 224);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 32) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 160) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 96) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 160) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6454(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            int l11 = 0;
+            int l12 = 0;
+            int l13 = 0;
+            int l14 = 0;
+            int l15 = 0;
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 224);
+            m.G0 = l5;
+            l6 = (l5 + 160);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)64);
+            if (!((uint)l2 <= (uint)64)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_28.F6343(m, (l5 + 160), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 96), 54, (uint)64);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 64)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 32), 92, (uint)64);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 64)) goto L8;
+            *(long*)(M + (uint)l5 + 24UL) = (-4685344894838272089L);
+            *(long*)(M + (uint)l5 + 16UL) = 7518782744944446257L;
+            *(long*)(M + (uint)l5 + 8UL) = (-644479594506691305L);
+            *(long*)(M + (uint)l5) = 3926247204440088280L;
+            if (!(l4 == 0)) goto L11;
+            F_28.F6329(m, 64L, 64, (l5 + 96), l5);
+            goto L9;
+            L11:;
+            F_28.F6328(m, 64, (l5 + 96), l5);
+            l1 = (l4 >>> 6);
+            l2 = (l1 - 1);
+            l6 = (l4 & 63);
+            l7 = (((l6 == 0) ? 1 : 0) & ((l1 != 0) ? 1 : 0));
+            i0 = ((l7 != 0) ? l2 : l1);
+            l1 = (i0 << 6);
+            F_28.F6328(m, l1, l3, l5);
+            i1 = ((l7 != 0) ? (l4 - (l2 << 6)) : l6);
+            l2 = i1;
+            F_28.F6329(m, (((long)(uint)l1 + (long)(uint)l2) - (-64L)), l2, (l1 + l3), l5);
+            L9:;
+            l1 = (l5 + 96);
+            l9 = l1;
+            i0 = *(int*)(M + (uint)(l5 + 4));
+            l10 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 8));
+            l11 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 12));
+            l12 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 16));
+            l13 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 20));
+            l14 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 24));
+            l15 = i0;
+            i1 = *(int*)(M + (uint)l5);
+            l8 = i1;
+            *(int*)(M + (uint)l9) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l8);
+            *(int*)(M + (uint)l9 + 24UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l15);
+            *(int*)(M + (uint)l9 + 20UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l14);
+            *(int*)(M + (uint)l9 + 16UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l13);
+            *(int*)(M + (uint)l9 + 12UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l12);
+            *(int*)(M + (uint)l9 + 8UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l11);
+            *(int*)(M + (uint)l9 + 4UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            *(long*)(M + (uint)l5) = 3926247204440088280L;
+            *(long*)(M + (uint)(l5 + 24)) = (-4685344894838272089L);
+            *(long*)(M + (uint)(l5 + 16)) = 7518782744944446257L;
+            *(long*)(M + (uint)(l5 + 8)) = (-644479594506691305L);
+            F_28.F6328(m, 64, (l5 + 32), l5);
+            F_28.F6328(m, 0, l1, l5);
+            F_28.F6329(m, 92L, 28, l1, l5);
+            i0 = *(int*)(M + (uint)(l5 + 4));
+            l10 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 8));
+            l11 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 12));
+            l12 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 16));
+            l13 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 20));
+            l14 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 24));
+            l15 = i0;
+            i1 = *(int*)(M + (uint)l5);
+            l8 = i1;
+            *(int*)(M + (uint)l0) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l8);
+            *(int*)(M + (uint)l0 + 24UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l15);
+            *(int*)(M + (uint)l0 + 20UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l14);
+            *(int*)(M + (uint)l0 + 16UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l13);
+            *(int*)(M + (uint)l0 + 12UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l12);
+            *(int*)(M + (uint)l0 + 8UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l11);
+            *(int*)(M + (uint)l0 + 4UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            m.G0 = (l5 + 224);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 32) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 160) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 96) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 160) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6455(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            int l11 = 0;
+            int l12 = 0;
+            int l13 = 0;
+            int l14 = 0;
+            int l15 = 0;
+            int l16 = 0;
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 224);
+            m.G0 = l5;
+            l6 = (l5 + 160);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)64);
+            if (!((uint)l2 <= (uint)64)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_28.F6342(m, (l5 + 160), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 96), 54, (uint)64);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 64)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 32), 92, (uint)64);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 64)) goto L8;
+            *(long*)(M + (uint)l5 + 24UL) = 6620516960021240235L;
+            *(long*)(M + (uint)l5 + 16UL) = (-7276294671082564993L);
+            *(long*)(M + (uint)l5 + 8UL) = (-6534734903820487822L);
+            *(long*)(M + (uint)l5) = (-4942790177982912921L);
+            if (!(l4 == 0)) goto L11;
+            F_28.F6325(m, 64L, 64, (l5 + 96), l5);
+            goto L9;
+            L11:;
+            F_28.F6323(m, 64, (l5 + 96), l5);
+            l1 = (l4 >>> 6);
+            l2 = (l1 - 1);
+            l6 = (l4 & 63);
+            l7 = (((l6 == 0) ? 1 : 0) & ((l1 != 0) ? 1 : 0));
+            i0 = ((l7 != 0) ? l2 : l1);
+            l1 = (i0 << 6);
+            F_28.F6323(m, l1, l3, l5);
+            i1 = ((l7 != 0) ? (l4 - (l2 << 6)) : l6);
+            l2 = i1;
+            F_28.F6325(m, (((long)(uint)l1 + (long)(uint)l2) - (-64L)), l2, (l1 + l3), l5);
+            L9:;
+            l1 = (l5 + 96);
+            l9 = l1;
+            i0 = *(int*)(M + (uint)(l5 + 4));
+            l10 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 8));
+            l11 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 12));
+            l12 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 16));
+            l13 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 20));
+            l14 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 24));
+            l15 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 28));
+            l16 = i0;
+            i1 = *(int*)(M + (uint)l5);
+            l8 = i1;
+            *(int*)(M + (uint)l9) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l8);
+            *(int*)(M + (uint)l9 + 28UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l16);
+            *(int*)(M + (uint)l9 + 24UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l15);
+            *(int*)(M + (uint)l9 + 20UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l14);
+            *(int*)(M + (uint)l9 + 16UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l13);
+            *(int*)(M + (uint)l9 + 12UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l12);
+            *(int*)(M + (uint)l9 + 8UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l11);
+            *(int*)(M + (uint)l9 + 4UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            *(long*)(M + (uint)l5) = (-4942790177982912921L);
+            *(long*)(M + (uint)(l5 + 24)) = 6620516960021240235L;
+            *(long*)(M + (uint)(l5 + 16)) = (-7276294671082564993L);
+            *(long*)(M + (uint)(l5 + 8)) = (-6534734903820487822L);
+            F_28.F6323(m, 64, (l5 + 32), l5);
+            F_28.F6323(m, 0, l1, l5);
+            F_28.F6325(m, 96L, 32, l1, l5);
+            i0 = *(int*)(M + (uint)(l5 + 4));
+            l10 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 8));
+            l11 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 12));
+            l12 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 16));
+            l13 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 20));
+            l14 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 24));
+            l15 = i0;
+            i0 = *(int*)(M + (uint)(l5 + 28));
+            l16 = i0;
+            i1 = *(int*)(M + (uint)l5);
+            l8 = i1;
+            *(int*)(M + (uint)l0) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l8);
+            *(int*)(M + (uint)l0 + 28UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l16);
+            *(int*)(M + (uint)l0 + 24UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l15);
+            *(int*)(M + (uint)l0 + 20UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l14);
+            *(int*)(M + (uint)l0 + 16UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l13);
+            *(int*)(M + (uint)l0 + 12UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l12);
+            *(int*)(M + (uint)l0 + 8UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l11);
+            *(int*)(M + (uint)l0 + 4UL) = System.Buffers.Binary.BinaryPrimitives.ReverseEndianness(l10);
+            m.G0 = (l5 + 224);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 32) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 160) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 96) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 160) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6456(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            long l9 = 0L;
+            int l10 = 0;
+            int l11 = 0;
+            long l12 = 0L;
+            long l13 = 0L;
+            long l14 = 0L;
+            long l15 = 0L;
+            long l16 = 0L;
+            long l17 = 0L;
+            int i0 = 0, i1 = 0, i2 = 0;
+            long j0 = 0L, j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 544);
+            m.G0 = l5;
+            l6 = (l5 + 416);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)128);
+            if (!((uint)l2 <= (uint)128)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_28.F6347(m, (l5 + 416), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 288), 54, (uint)128);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 128)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 160), 92, (uint)128);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 128)) goto L8;
+            *(long*)(M + (uint)l5 + 152UL) = 5167115440072839076L;
+            *(long*)(M + (uint)l5 + 144UL) = (-2662702644619276377L);
+            *(long*)(M + (uint)l5 + 136UL) = (-8163818279084223215L);
+            *(long*)(M + (uint)l5 + 128UL) = 7436329637833083697L;
+            *(long*)(M + (uint)l5 + 120UL) = 1526699215303891257L;
+            *(long*)(M + (uint)l5 + 112UL) = (-7973340178411365097L);
+            *(long*)(M + (uint)l5 + 104UL) = 7105036623409894663L;
+            *(long*)(M + (uint)l5 + 96UL) = (-3766243637369397544L);
+            if (!(l4 == 0)) goto L11;
+            *(long*)(M + (uint)l5 + 88UL) = 0L;
+            *(long*)(M + (uint)l5 + 80UL) = 128L;
+            *(long*)(M + (uint)l5 + 16UL) = 128L;
+            *(long*)(M + (uint)l5 + 24UL) = 0L;
+            F_28.F6338(m, (l5 + 16), 128, (l5 + 288), (l5 + 96));
+            goto L9;
+            L11:;
+            l1 = (l5 + 96);
+            F_28.F6337(m, 128, (l5 + 288), l1);
+            l2 = (l4 >>> 7);
+            l6 = (l2 - 1);
+            l7 = (l4 & 127);
+            l8 = (((l7 == 0) ? 1 : 0) & ((l2 != 0) ? 1 : 0));
+            i0 = ((l8 != 0) ? l6 : l2);
+            l2 = (i0 << 7);
+            F_28.F6337(m, l2, l3, l1);
+            *(long*)(M + (uint)l5 + 72UL) = 0L;
+            *(long*)(M + (uint)l5 + 40UL) = 0L;
+            i2 = ((l8 != 0) ? (l4 - (l6 << 7)) : l7);
+            l4 = i2;
+            l9 = (((long)(uint)l2 + (long)(uint)l4) + 128L);
+            *(long*)(M + (uint)l5 + 64UL) = l9;
+            *(long*)(M + (uint)l5 + 32UL) = l9;
+            F_28.F6338(m, (l5 + 32), l4, (l2 + l3), l1);
+            L9:;
+            l1 = (l5 + 96);
+            l10 = l1;
+            l2 = (l5 + 288);
+            l11 = l2;
+            j0 = *(long*)(M + (uint)(l10 + 8));
+            l12 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 16));
+            l13 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 24));
+            l14 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 32));
+            l15 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 40));
+            l16 = j0;
+            j1 = *(long*)(M + (uint)l10);
+            l17 = j1;
+            *(long*)(M + (uint)l11) = ((((l17 << (int)56L) | ((l17 & 65280L) << (int)40L)) | (((l17 & 16711680L) << (int)24L) | ((l17 & 4278190080L) << (int)8L))) | ((((l17 >>> (int)8L) & 4278190080L) | ((l17 >>> (int)24L) & 16711680L)) | (((l17 >>> (int)40L) & 65280L) | (l17 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 40UL) = ((((l16 << (int)56L) | ((l16 & 65280L) << (int)40L)) | (((l16 & 16711680L) << (int)24L) | ((l16 & 4278190080L) << (int)8L))) | ((((l16 >>> (int)8L) & 4278190080L) | ((l16 >>> (int)24L) & 16711680L)) | (((l16 >>> (int)40L) & 65280L) | (l16 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 32UL) = ((((l15 << (int)56L) | ((l15 & 65280L) << (int)40L)) | (((l15 & 16711680L) << (int)24L) | ((l15 & 4278190080L) << (int)8L))) | ((((l15 >>> (int)8L) & 4278190080L) | ((l15 >>> (int)24L) & 16711680L)) | (((l15 >>> (int)40L) & 65280L) | (l15 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 24UL) = ((((l14 << (int)56L) | ((l14 & 65280L) << (int)40L)) | (((l14 & 16711680L) << (int)24L) | ((l14 & 4278190080L) << (int)8L))) | ((((l14 >>> (int)8L) & 4278190080L) | ((l14 >>> (int)24L) & 16711680L)) | (((l14 >>> (int)40L) & 65280L) | (l14 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 16UL) = ((((l13 << (int)56L) | ((l13 & 65280L) << (int)40L)) | (((l13 & 16711680L) << (int)24L) | ((l13 & 4278190080L) << (int)8L))) | ((((l13 >>> (int)8L) & 4278190080L) | ((l13 >>> (int)24L) & 16711680L)) | (((l13 >>> (int)40L) & 65280L) | (l13 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 8UL) = ((((l12 << (int)56L) | ((l12 & 65280L) << (int)40L)) | (((l12 & 16711680L) << (int)24L) | ((l12 & 4278190080L) << (int)8L))) | ((((l12 >>> (int)8L) & 4278190080L) | ((l12 >>> (int)24L) & 16711680L)) | (((l12 >>> (int)40L) & 65280L) | (l12 >>> (int)56L))));
+            *(long*)(M + (uint)l1) = (-3766243637369397544L);
+            *(long*)(M + (uint)(l1 + 56)) = 5167115440072839076L;
+            *(long*)(M + (uint)(l1 + 48)) = (-2662702644619276377L);
+            *(long*)(M + (uint)(l1 + 40)) = (-8163818279084223215L);
+            *(long*)(M + (uint)(l1 + 32)) = 7436329637833083697L;
+            *(long*)(M + (uint)(l1 + 24)) = 1526699215303891257L;
+            *(long*)(M + (uint)(l1 + 16)) = (-7973340178411365097L);
+            *(long*)(M + (uint)(l1 + 8)) = 7105036623409894663L;
+            F_28.F6337(m, 128, (l5 + 160), l1);
+            F_28.F6337(m, 0, l2, l1);
+            *(long*)(M + (uint)l5 + 56UL) = 0L;
+            *(long*)(M + (uint)l5 + 48UL) = 176L;
+            *(long*)(M + (uint)l5) = 176L;
+            *(long*)(M + (uint)l5 + 8UL) = 0L;
+            F_28.F6338(m, l5, 48, l2, l1);
+            j0 = *(long*)(M + (uint)(l1 + 8));
+            l12 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 16));
+            l13 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 24));
+            l14 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 32));
+            l15 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 40));
+            l16 = j0;
+            j1 = *(long*)(M + (uint)l1);
+            l17 = j1;
+            *(long*)(M + (uint)l0) = ((((l17 << (int)56L) | ((l17 & 65280L) << (int)40L)) | (((l17 & 16711680L) << (int)24L) | ((l17 & 4278190080L) << (int)8L))) | ((((l17 >>> (int)8L) & 4278190080L) | ((l17 >>> (int)24L) & 16711680L)) | (((l17 >>> (int)40L) & 65280L) | (l17 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 40UL) = ((((l16 << (int)56L) | ((l16 & 65280L) << (int)40L)) | (((l16 & 16711680L) << (int)24L) | ((l16 & 4278190080L) << (int)8L))) | ((((l16 >>> (int)8L) & 4278190080L) | ((l16 >>> (int)24L) & 16711680L)) | (((l16 >>> (int)40L) & 65280L) | (l16 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 32UL) = ((((l15 << (int)56L) | ((l15 & 65280L) << (int)40L)) | (((l15 & 16711680L) << (int)24L) | ((l15 & 4278190080L) << (int)8L))) | ((((l15 >>> (int)8L) & 4278190080L) | ((l15 >>> (int)24L) & 16711680L)) | (((l15 >>> (int)40L) & 65280L) | (l15 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 24UL) = ((((l14 << (int)56L) | ((l14 & 65280L) << (int)40L)) | (((l14 & 16711680L) << (int)24L) | ((l14 & 4278190080L) << (int)8L))) | ((((l14 >>> (int)8L) & 4278190080L) | ((l14 >>> (int)24L) & 16711680L)) | (((l14 >>> (int)40L) & 65280L) | (l14 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 16UL) = ((((l13 << (int)56L) | ((l13 & 65280L) << (int)40L)) | (((l13 & 16711680L) << (int)24L) | ((l13 & 4278190080L) << (int)8L))) | ((((l13 >>> (int)8L) & 4278190080L) | ((l13 >>> (int)24L) & 16711680L)) | (((l13 >>> (int)40L) & 65280L) | (l13 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 8UL) = ((((l12 << (int)56L) | ((l12 & 65280L) << (int)40L)) | (((l12 & 16711680L) << (int)24L) | ((l12 & 4278190080L) << (int)8L))) | ((((l12 >>> (int)8L) & 4278190080L) | ((l12 >>> (int)24L) & 16711680L)) | (((l12 >>> (int)40L) & 65280L) | (l12 >>> (int)56L))));
+            m.G0 = (l5 + 544);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 160) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 416) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 288) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 416) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6457(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            long l9 = 0L;
+            int l10 = 0;
+            int l11 = 0;
+            long l12 = 0L;
+            long l13 = 0L;
+            long l14 = 0L;
+            long l15 = 0L;
+            long l16 = 0L;
+            long l17 = 0L;
+            long l18 = 0L;
+            long l19 = 0L;
+            int i0 = 0, i1 = 0, i2 = 0;
+            long j0 = 0L, j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 544);
+            m.G0 = l5;
+            l6 = (l5 + 416);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)128);
+            if (!((uint)l2 <= (uint)128)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_28.F6346(m, (l5 + 416), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 288), 54, (uint)128);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 128)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 160), 92, (uint)128);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 128)) goto L8;
+            *(long*)(M + (uint)l5 + 152UL) = 6620516959819538809L;
+            *(long*)(M + (uint)l5 + 144UL) = 2270897969802886507L;
+            *(long*)(M + (uint)l5 + 136UL) = (-7276294671716946913L);
+            *(long*)(M + (uint)l5 + 128UL) = 5840696475078001361L;
+            *(long*)(M + (uint)l5 + 120UL) = (-6534734903238641935L);
+            *(long*)(M + (uint)l5 + 112UL) = 4354685564936845355L;
+            *(long*)(M + (uint)l5 + 104UL) = (-4942790177534073029L);
+            *(long*)(M + (uint)l5 + 96UL) = 7640891576956012808L;
+            if (!(l4 == 0)) goto L11;
+            *(long*)(M + (uint)l5 + 88UL) = 0L;
+            *(long*)(M + (uint)l5 + 80UL) = 128L;
+            *(long*)(M + (uint)l5 + 16UL) = 128L;
+            *(long*)(M + (uint)l5 + 24UL) = 0L;
+            F_28.F6334(m, (l5 + 16), 128, (l5 + 288), (l5 + 96));
+            goto L9;
+            L11:;
+            l1 = (l5 + 96);
+            F_28.F6332(m, 128, (l5 + 288), l1);
+            l2 = (l4 >>> 7);
+            l6 = (l2 - 1);
+            l7 = (l4 & 127);
+            l8 = (((l7 == 0) ? 1 : 0) & ((l2 != 0) ? 1 : 0));
+            i0 = ((l8 != 0) ? l6 : l2);
+            l2 = (i0 << 7);
+            F_28.F6332(m, l2, l3, l1);
+            *(long*)(M + (uint)l5 + 72UL) = 0L;
+            *(long*)(M + (uint)l5 + 40UL) = 0L;
+            i2 = ((l8 != 0) ? (l4 - (l6 << 7)) : l7);
+            l4 = i2;
+            l9 = (((long)(uint)l2 + (long)(uint)l4) + 128L);
+            *(long*)(M + (uint)l5 + 64UL) = l9;
+            *(long*)(M + (uint)l5 + 32UL) = l9;
+            F_28.F6334(m, (l5 + 32), l4, (l2 + l3), l1);
+            L9:;
+            l1 = (l5 + 96);
+            l10 = l1;
+            l2 = (l5 + 288);
+            l11 = l2;
+            j0 = *(long*)(M + (uint)(l10 + 8));
+            l12 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 16));
+            l13 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 24));
+            l14 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 32));
+            l15 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 40));
+            l16 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 48));
+            l17 = j0;
+            j0 = *(long*)(M + (uint)(l10 + 56));
+            l18 = j0;
+            j1 = *(long*)(M + (uint)l10);
+            l19 = j1;
+            *(long*)(M + (uint)l11) = ((((l19 << (int)56L) | ((l19 & 65280L) << (int)40L)) | (((l19 & 16711680L) << (int)24L) | ((l19 & 4278190080L) << (int)8L))) | ((((l19 >>> (int)8L) & 4278190080L) | ((l19 >>> (int)24L) & 16711680L)) | (((l19 >>> (int)40L) & 65280L) | (l19 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 56UL) = ((((l18 << (int)56L) | ((l18 & 65280L) << (int)40L)) | (((l18 & 16711680L) << (int)24L) | ((l18 & 4278190080L) << (int)8L))) | ((((l18 >>> (int)8L) & 4278190080L) | ((l18 >>> (int)24L) & 16711680L)) | (((l18 >>> (int)40L) & 65280L) | (l18 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 48UL) = ((((l17 << (int)56L) | ((l17 & 65280L) << (int)40L)) | (((l17 & 16711680L) << (int)24L) | ((l17 & 4278190080L) << (int)8L))) | ((((l17 >>> (int)8L) & 4278190080L) | ((l17 >>> (int)24L) & 16711680L)) | (((l17 >>> (int)40L) & 65280L) | (l17 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 40UL) = ((((l16 << (int)56L) | ((l16 & 65280L) << (int)40L)) | (((l16 & 16711680L) << (int)24L) | ((l16 & 4278190080L) << (int)8L))) | ((((l16 >>> (int)8L) & 4278190080L) | ((l16 >>> (int)24L) & 16711680L)) | (((l16 >>> (int)40L) & 65280L) | (l16 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 32UL) = ((((l15 << (int)56L) | ((l15 & 65280L) << (int)40L)) | (((l15 & 16711680L) << (int)24L) | ((l15 & 4278190080L) << (int)8L))) | ((((l15 >>> (int)8L) & 4278190080L) | ((l15 >>> (int)24L) & 16711680L)) | (((l15 >>> (int)40L) & 65280L) | (l15 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 24UL) = ((((l14 << (int)56L) | ((l14 & 65280L) << (int)40L)) | (((l14 & 16711680L) << (int)24L) | ((l14 & 4278190080L) << (int)8L))) | ((((l14 >>> (int)8L) & 4278190080L) | ((l14 >>> (int)24L) & 16711680L)) | (((l14 >>> (int)40L) & 65280L) | (l14 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 16UL) = ((((l13 << (int)56L) | ((l13 & 65280L) << (int)40L)) | (((l13 & 16711680L) << (int)24L) | ((l13 & 4278190080L) << (int)8L))) | ((((l13 >>> (int)8L) & 4278190080L) | ((l13 >>> (int)24L) & 16711680L)) | (((l13 >>> (int)40L) & 65280L) | (l13 >>> (int)56L))));
+            *(long*)(M + (uint)l11 + 8UL) = ((((l12 << (int)56L) | ((l12 & 65280L) << (int)40L)) | (((l12 & 16711680L) << (int)24L) | ((l12 & 4278190080L) << (int)8L))) | ((((l12 >>> (int)8L) & 4278190080L) | ((l12 >>> (int)24L) & 16711680L)) | (((l12 >>> (int)40L) & 65280L) | (l12 >>> (int)56L))));
+            *(long*)(M + (uint)l1) = 7640891576956012808L;
+            *(long*)(M + (uint)(l1 + 56)) = 6620516959819538809L;
+            *(long*)(M + (uint)(l1 + 48)) = 2270897969802886507L;
+            *(long*)(M + (uint)(l1 + 40)) = (-7276294671716946913L);
+            *(long*)(M + (uint)(l1 + 32)) = 5840696475078001361L;
+            *(long*)(M + (uint)(l1 + 24)) = (-6534734903238641935L);
+            *(long*)(M + (uint)(l1 + 16)) = 4354685564936845355L;
+            *(long*)(M + (uint)(l1 + 8)) = (-4942790177534073029L);
+            F_28.F6332(m, 128, (l5 + 160), l1);
+            F_28.F6332(m, 0, l2, l1);
+            *(long*)(M + (uint)l5 + 56UL) = 0L;
+            *(long*)(M + (uint)l5 + 48UL) = 192L;
+            *(long*)(M + (uint)l5) = 192L;
+            *(long*)(M + (uint)l5 + 8UL) = 0L;
+            F_28.F6334(m, l5, 64, l2, l1);
+            j0 = *(long*)(M + (uint)(l1 + 8));
+            l12 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 16));
+            l13 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 24));
+            l14 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 32));
+            l15 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 40));
+            l16 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 48));
+            l17 = j0;
+            j0 = *(long*)(M + (uint)(l1 + 56));
+            l18 = j0;
+            j1 = *(long*)(M + (uint)l1);
+            l19 = j1;
+            *(long*)(M + (uint)l0) = ((((l19 << (int)56L) | ((l19 & 65280L) << (int)40L)) | (((l19 & 16711680L) << (int)24L) | ((l19 & 4278190080L) << (int)8L))) | ((((l19 >>> (int)8L) & 4278190080L) | ((l19 >>> (int)24L) & 16711680L)) | (((l19 >>> (int)40L) & 65280L) | (l19 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 56UL) = ((((l18 << (int)56L) | ((l18 & 65280L) << (int)40L)) | (((l18 & 16711680L) << (int)24L) | ((l18 & 4278190080L) << (int)8L))) | ((((l18 >>> (int)8L) & 4278190080L) | ((l18 >>> (int)24L) & 16711680L)) | (((l18 >>> (int)40L) & 65280L) | (l18 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 48UL) = ((((l17 << (int)56L) | ((l17 & 65280L) << (int)40L)) | (((l17 & 16711680L) << (int)24L) | ((l17 & 4278190080L) << (int)8L))) | ((((l17 >>> (int)8L) & 4278190080L) | ((l17 >>> (int)24L) & 16711680L)) | (((l17 >>> (int)40L) & 65280L) | (l17 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 40UL) = ((((l16 << (int)56L) | ((l16 & 65280L) << (int)40L)) | (((l16 & 16711680L) << (int)24L) | ((l16 & 4278190080L) << (int)8L))) | ((((l16 >>> (int)8L) & 4278190080L) | ((l16 >>> (int)24L) & 16711680L)) | (((l16 >>> (int)40L) & 65280L) | (l16 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 32UL) = ((((l15 << (int)56L) | ((l15 & 65280L) << (int)40L)) | (((l15 & 16711680L) << (int)24L) | ((l15 & 4278190080L) << (int)8L))) | ((((l15 >>> (int)8L) & 4278190080L) | ((l15 >>> (int)24L) & 16711680L)) | (((l15 >>> (int)40L) & 65280L) | (l15 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 24UL) = ((((l14 << (int)56L) | ((l14 & 65280L) << (int)40L)) | (((l14 & 16711680L) << (int)24L) | ((l14 & 4278190080L) << (int)8L))) | ((((l14 >>> (int)8L) & 4278190080L) | ((l14 >>> (int)24L) & 16711680L)) | (((l14 >>> (int)40L) & 65280L) | (l14 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 16UL) = ((((l13 << (int)56L) | ((l13 & 65280L) << (int)40L)) | (((l13 & 16711680L) << (int)24L) | ((l13 & 4278190080L) << (int)8L))) | ((((l13 >>> (int)8L) & 4278190080L) | ((l13 >>> (int)24L) & 16711680L)) | (((l13 >>> (int)40L) & 65280L) | (l13 >>> (int)56L))));
+            *(long*)(M + (uint)l0 + 8UL) = ((((l12 << (int)56L) | ((l12 & 65280L) << (int)40L)) | (((l12 & 16711680L) << (int)24L) | ((l12 & 4278190080L) << (int)8L))) | ((((l12 >>> (int)8L) & 4278190080L) | ((l12 >>> (int)24L) & 16711680L)) | (((l12 >>> (int)40L) & 65280L) | (l12 >>> (int)56L))));
+            m.G0 = (l5 + 544);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 160) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 416) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 288) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 416) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6458(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 1664);
+            m.G0 = l5;
+            l6 = (l5 + 1520);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)144);
+            if (!((uint)l2 <= (uint)144)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_29.F6384(m, (l5 + 1520), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 1376), 54, (uint)144);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 144)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 1232), 92, (uint)144);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 144)) goto L8;
+            l1 = (l5 + 1024);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            if (!(l4 == 0)) goto L11;
+            F_29.F6377(m, 9, l1, (l5 + 1376), 144);
+            goto L9;
+            L11:;
+            l1 = (l5 + 1024);
+            F_29.F6374(m, 9, l1, (l5 + 1376), 1);
+            l2 = (int)((uint)l4 / (uint)144);
+            l6 = (l2 - 1);
+            l9 = l6;
+            i4 = l2;
+            l2 = (l4 - (l2 * 144));
+            l7 = (((l2 == 0) ? 1 : 0) & (((uint)l4 > (uint)143) ? 1 : 0));
+            i3 = ((l7 != 0) ? l9 : i4);
+            l8 = i3;
+            F_29.F6374(m, 9, l1, l3, l8);
+            i3 = ((l7 != 0) ? ((l6 * (-144)) + l4) : l2);
+            F_29.F6377(m, 9, l1, (l3 + (l8 * 144)), i3);
+            L9:;
+            l2 = 0;
+            W.Fill(m.Mem0, (uint)(l5 + 768), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 712), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l5 + 512), m.Mem0, (uint)(l5 + 1024), (uint)200);
+            L12:;
+            if (!(l2 == 256)) goto L14;
+            i1 = *(int*)(M + (uint)l5 + 792UL);
+            *(int*)(M + (uint)l5 + 1400UL) = i1;
+            j1 = *(long*)(M + (uint)l5 + 784UL);
+            *(long*)(M + (uint)l5 + 1392UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 776UL);
+            *(long*)(M + (uint)l5 + 1384UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 768UL);
+            *(long*)(M + (uint)l5 + 1376UL) = j1;
+            l1 = (l5 + 1024);
+            l9 = l1;
+            W.Fill(m.Mem0, (uint)l9, 0, (uint)200);
+            F_29.F6374(m, 9, l1, (l5 + 1232), 1);
+            l2 = 0;
+            l3 = (l5 + 1376);
+            F_29.F6374(m, 9, l1, l3, 0);
+            F_29.F6377(m, 9, l1, l3, 28);
+            W.Fill(m.Mem0, (uint)(l5 + 256), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 200), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)l1, (uint)200);
+            L16:;
+            if (l2 == 256) goto L15;
+            j1 = *(long*)(M + (uint)(l2 + l5));
+            *(long*)(M + (uint)((l5 + 256) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L16;
+            L15:;
+            goto L13;
+            L14:;
+            j1 = *(long*)(M + (uint)((l5 + 512) + l2));
+            *(long*)(M + (uint)((l5 + 768) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L12;
+            L13:;
+            i1 = *(int*)(M + (uint)l5 + 280UL);
+            *(int*)(M + (uint)l0 + 24UL) = i1;
+            j1 = *(long*)(M + (uint)l5 + 272UL);
+            *(long*)(M + (uint)l0 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 264UL);
+            *(long*)(M + (uint)l0 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 256UL);
+            *(long*)(M + (uint)l0) = j1;
+            m.G0 = (l5 + 1664);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 1232) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1520) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 1376) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1520) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6459(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 1664);
+            m.G0 = l5;
+            l6 = (l5 + 1520);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)136);
+            if (!((uint)l2 <= (uint)136)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_29.F6385(m, (l5 + 1520), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 1376), 54, (uint)136);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 136)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 1232), 92, (uint)136);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 136)) goto L8;
+            l1 = (l5 + 1024);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            if (!(l4 == 0)) goto L11;
+            F_29.F6377(m, 8, l1, (l5 + 1376), 136);
+            goto L9;
+            L11:;
+            l1 = (l5 + 1024);
+            F_29.F6374(m, 8, l1, (l5 + 1376), 1);
+            l2 = (int)((uint)l4 / (uint)136);
+            l6 = (l2 - 1);
+            l9 = l6;
+            i4 = l2;
+            l2 = (l4 - (l2 * 136));
+            l7 = (((l2 == 0) ? 1 : 0) & (((uint)l4 > (uint)135) ? 1 : 0));
+            i3 = ((l7 != 0) ? l9 : i4);
+            l8 = i3;
+            F_29.F6374(m, 8, l1, l3, l8);
+            i3 = ((l7 != 0) ? ((l6 * (-136)) + l4) : l2);
+            F_29.F6377(m, 8, l1, (l3 + (l8 * 136)), i3);
+            L9:;
+            l2 = 0;
+            W.Fill(m.Mem0, (uint)(l5 + 768), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 712), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l5 + 512), m.Mem0, (uint)(l5 + 1024), (uint)200);
+            L12:;
+            if (!(l2 == 256)) goto L14;
+            j1 = *(long*)(M + (uint)l5 + 792UL);
+            *(long*)(M + (uint)l5 + 1400UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 784UL);
+            *(long*)(M + (uint)l5 + 1392UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 776UL);
+            *(long*)(M + (uint)l5 + 1384UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 768UL);
+            *(long*)(M + (uint)l5 + 1376UL) = j1;
+            l1 = (l5 + 1024);
+            l9 = l1;
+            W.Fill(m.Mem0, (uint)l9, 0, (uint)200);
+            F_29.F6374(m, 8, l1, (l5 + 1232), 1);
+            l2 = 0;
+            l3 = (l5 + 1376);
+            F_29.F6374(m, 8, l1, l3, 0);
+            F_29.F6377(m, 8, l1, l3, 32);
+            W.Fill(m.Mem0, (uint)(l5 + 256), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 200), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)l1, (uint)200);
+            L16:;
+            if (l2 == 256) goto L15;
+            j1 = *(long*)(M + (uint)(l2 + l5));
+            *(long*)(M + (uint)((l5 + 256) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L16;
+            L15:;
+            goto L13;
+            L14:;
+            j1 = *(long*)(M + (uint)((l5 + 512) + l2));
+            *(long*)(M + (uint)((l5 + 768) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L12;
+            L13:;
+            j1 = *(long*)(M + (uint)l5 + 280UL);
+            *(long*)(M + (uint)l0 + 24UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 272UL);
+            *(long*)(M + (uint)l0 + 16UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 264UL);
+            *(long*)(M + (uint)l0 + 8UL) = j1;
+            j1 = *(long*)(M + (uint)l5 + 256UL);
+            *(long*)(M + (uint)l0) = j1;
+            m.G0 = (l5 + 1664);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 1232) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1520) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 1376) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1520) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6460(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 1568);
+            m.G0 = l5;
+            l6 = (l5 + 1456);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)104);
+            if (!((uint)l2 <= (uint)104)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_29.F6386(m, (l5 + 1456), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 1344), 54, (uint)104);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 104)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 1232), 92, (uint)104);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 104)) goto L8;
+            l1 = (l5 + 1024);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            if (!(l4 == 0)) goto L11;
+            F_29.F6377(m, 10, l1, (l5 + 1344), 104);
+            goto L9;
+            L11:;
+            l1 = (l5 + 1024);
+            F_29.F6374(m, 10, l1, (l5 + 1344), 1);
+            l2 = (int)((uint)l4 / (uint)104);
+            l6 = (l2 - 1);
+            l9 = l6;
+            i4 = l2;
+            l2 = (l4 - (l2 * 104));
+            l7 = (((l2 == 0) ? 1 : 0) & (((uint)l4 > (uint)103) ? 1 : 0));
+            i3 = ((l7 != 0) ? l9 : i4);
+            l8 = i3;
+            F_29.F6374(m, 10, l1, l3, l8);
+            i3 = ((l7 != 0) ? ((l6 * (-104)) + l4) : l2);
+            F_29.F6377(m, 10, l1, (l3 + (l8 * 104)), i3);
+            L9:;
+            l2 = 0;
+            W.Fill(m.Mem0, (uint)(l5 + 768), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 712), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l5 + 512), m.Mem0, (uint)(l5 + 1024), (uint)200);
+            L12:;
+            if (!(l2 == 256)) goto L14;
+            l3 = (l5 + 1344);
+            W.Copy(m.Mem0, (uint)l3, m.Mem0, (uint)(l5 + 768), (uint)48);
+            l1 = (l5 + 1024);
+            l9 = l1;
+            W.Fill(m.Mem0, (uint)l9, 0, (uint)200);
+            F_29.F6374(m, 10, l1, (l5 + 1232), 1);
+            l2 = 0;
+            F_29.F6374(m, 10, l1, l3, 0);
+            F_29.F6377(m, 10, l1, l3, 48);
+            W.Fill(m.Mem0, (uint)(l5 + 256), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 200), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)l1, (uint)200);
+            L16:;
+            if (l2 == 256) goto L15;
+            j1 = *(long*)(M + (uint)(l2 + l5));
+            *(long*)(M + (uint)((l5 + 256) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L16;
+            L15:;
+            goto L13;
+            L14:;
+            j1 = *(long*)(M + (uint)((l5 + 512) + l2));
+            *(long*)(M + (uint)((l5 + 768) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L12;
+            L13:;
+            W.Copy(m.Mem0, (uint)l0, m.Mem0, (uint)(l5 + 256), (uint)48);
+            m.G0 = (l5 + 1568);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 1232) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1456) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 1344) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1456) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6461(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 1472);
+            m.G0 = l5;
+            l6 = (l5 + 1392);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)72);
+            if (!((uint)l2 <= (uint)72)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_29.F6387(m, (l5 + 1392), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 1312), 54, (uint)72);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 72)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 1232), 92, (uint)72);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 72)) goto L8;
+            l1 = (l5 + 1024);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)200);
+            if (!(l4 == 0)) goto L11;
+            F_29.F6377(m, 11, l1, (l5 + 1312), 72);
+            goto L9;
+            L11:;
+            l1 = (l5 + 1024);
+            F_29.F6374(m, 11, l1, (l5 + 1312), 1);
+            l2 = (int)((uint)l4 / (uint)72);
+            l6 = (l2 - 1);
+            l9 = l6;
+            i4 = l2;
+            l2 = (l4 - (l2 * 72));
+            l7 = (((l2 == 0) ? 1 : 0) & (((uint)l4 > (uint)71) ? 1 : 0));
+            i3 = ((l7 != 0) ? l9 : i4);
+            l8 = i3;
+            F_29.F6374(m, 11, l1, l3, l8);
+            i3 = ((l7 != 0) ? ((l6 * (-72)) + l4) : l2);
+            F_29.F6377(m, 11, l1, (l3 + (l8 * 72)), i3);
+            L9:;
+            l2 = 0;
+            W.Fill(m.Mem0, (uint)(l5 + 768), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 712), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)(l5 + 512), m.Mem0, (uint)(l5 + 1024), (uint)200);
+            L12:;
+            if (!(l2 == 256)) goto L14;
+            l3 = (l5 + 1312);
+            W.Copy(m.Mem0, (uint)l3, m.Mem0, (uint)(l5 + 768), (uint)64);
+            l1 = (l5 + 1024);
+            l9 = l1;
+            W.Fill(m.Mem0, (uint)l9, 0, (uint)200);
+            F_29.F6374(m, 11, l1, (l5 + 1232), 1);
+            l2 = 0;
+            F_29.F6374(m, 11, l1, l3, 0);
+            F_29.F6377(m, 11, l1, l3, 64);
+            W.Fill(m.Mem0, (uint)(l5 + 256), 0, (uint)256);
+            W.Fill(m.Mem0, (uint)(l5 + 200), 0, (uint)56);
+            W.Copy(m.Mem0, (uint)l5, m.Mem0, (uint)l1, (uint)200);
+            L16:;
+            if (l2 == 256) goto L15;
+            j1 = *(long*)(M + (uint)(l2 + l5));
+            *(long*)(M + (uint)((l5 + 256) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L16;
+            L15:;
+            goto L13;
+            L14:;
+            j1 = *(long*)(M + (uint)((l5 + 512) + l2));
+            *(long*)(M + (uint)((l5 + 768) + l2)) = j1;
+            l2 = (l2 + 8);
+            goto L12;
+            L13:;
+            W.Copy(m.Mem0, (uint)l0, m.Mem0, (uint)(l5 + 256), (uint)64);
+            m.G0 = (l5 + 1472);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 1232) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1392) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 1312) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 1392) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6462(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 448);
+            m.G0 = l5;
+            l6 = (l5 + 384);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)64);
+            if (!((uint)l2 <= (uint)64)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_29.F6425(m, (l5 + 384), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 320), 54, (uint)64);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 64)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 256), 92, (uint)64);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 64)) goto L8;
+            l1 = (l5 + 192);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)64);
+            *(int*)(M + (uint)(l1 + 60)) = 1541459225;
+            *(long*)(M + (uint)(l1 + 52)) = 2270897968188319884L;
+            *(long*)(M + (uint)(l1 + 44)) = 5840696474933916986L;
+            *(long*)(M + (uint)(l1 + 36)) = 4354685563809803909L;
+            *(long*)(M + (uint)(l1 + 28)) = 7640891574408236313L;
+            *(long*)(M + (uint)(l1 + 20)) = 2270897968188319884L;
+            *(long*)(M + (uint)(l1 + 12)) = 5840696474933916986L;
+            *(long*)(M + (uint)(l1 + 4)) = 4354685563809803909L;
+            *(int*)(M + (uint)l1) = 1795745351;
+            if (!(l4 == 0)) goto L11;
+            l2 = (l5 + 128);
+            W.Fill(m.Mem0, (uint)l2, 0, (uint)64);
+            F_29.F6422(m, 64, l2, l1, 0, 0L, 64, (l5 + 320));
+            goto L9;
+            L11:;
+            l1 = (l5 + 128);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)64);
+            i0 = l1;
+            l1 = (l5 + 192);
+            F_29.F6420(m, i0, l1, 0L, (l5 + 320), 1);
+            l6 = (l5 - (-64));
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)64);
+            l2 = (l4 >>> 6);
+            l7 = (l2 - 1);
+            l8 = (l4 & 63);
+            l9 = (((l8 == 0) ? 1 : 0) & ((l2 != 0) ? 1 : 0));
+            i0 = ((l9 != 0) ? l7 : l2);
+            l10 = i0;
+            l2 = (l10 << 6);
+            F_29.F6420(m, l6, l1, 64L, l3, l10);
+            W.Fill(m.Mem0, (uint)l5, 0, (uint)64);
+            i0 = ((l9 != 0) ? (l4 - (l7 << 6)) : l8);
+            l4 = i0;
+            F_29.F6422(m, l4, l5, l1, 0, ((long)(uint)l2 - (-64L)), l4, (l2 + l3));
+            L9:;
+            l2 = (l5 + 320);
+            l1 = (l5 + 192);
+            F_29.F6423(m, 32, l2, l1);
+            *(int*)(M + (uint)(l1 + 60)) = 1541459225;
+            *(long*)(M + (uint)(l1 + 52)) = 2270897968188319884L;
+            *(long*)(M + (uint)(l1 + 44)) = 5840696474933916986L;
+            *(long*)(M + (uint)(l1 + 36)) = 4354685563809803909L;
+            *(long*)(M + (uint)(l1 + 28)) = 7640891574408236313L;
+            *(long*)(M + (uint)(l1 + 20)) = 2270897968188319884L;
+            *(long*)(M + (uint)(l1 + 12)) = 5840696474933916986L;
+            *(long*)(M + (uint)(l1 + 4)) = 4354685563809803909L;
+            *(int*)(M + (uint)l1) = 1795745351;
+            l3 = (l5 + 128);
+            W.Fill(m.Mem0, (uint)l3, 0, (uint)64);
+            F_29.F6420(m, l3, l1, 0L, (l5 + 256), 1);
+            l3 = (l5 - (-64));
+            W.Fill(m.Mem0, (uint)l3, 0, (uint)64);
+            F_29.F6420(m, l3, l1, 64L, l2, 0);
+            W.Fill(m.Mem0, (uint)l5, 0, (uint)64);
+            F_29.F6422(m, 32, l5, l1, 0, 64L, 32, l2);
+            F_29.F6423(m, 32, l0, l1);
+            m.G0 = (l5 + 448);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 256) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 384) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 320) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 384) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    internal static void F6463(PythonModule m, int l0, int l1, int l2, int l3, int l4)
+    {
+        unchecked
+        {
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            long l11 = 0L;
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l5 = (i0 - 1120);
+            m.G0 = l5;
+            l6 = (l5 + 992);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)128);
+            if (!((uint)l2 <= (uint)128)) goto L2;
+            if (l2 == 0) goto L0;
+            W.Copy(m.Mem0, (uint)l6, m.Mem0, (uint)l1, (uint)l2);
+            goto L0;
+            L2:;
+            F_29.F6418(m, (l5 + 992), l1, l2);
+            L0:;
+            W.Fill(m.Mem0, (uint)(l5 + 864), 54, (uint)128);
+            l2 = 0;
+            L3:;
+            if (!(l2 == 128)) goto L5;
+            W.Fill(m.Mem0, (uint)(l5 + 736), 92, (uint)128);
+            l2 = 0;
+            L6:;
+            if (!(l2 == 128)) goto L8;
+            l1 = (l5 + 608);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)128);
+            *(long*)(M + (uint)(l1 + 120)) = 6620516959819538809L;
+            *(long*)(M + (uint)(l1 + 112)) = 2270897969802886507L;
+            *(long*)(M + (uint)(l1 + 104)) = (-7276294671716946913L);
+            *(long*)(M + (uint)(l1 + 96)) = 5840696475078001361L;
+            *(long*)(M + (uint)(l1 + 88)) = (-6534734903238641935L);
+            *(long*)(M + (uint)(l1 + 80)) = 4354685564936845355L;
+            *(long*)(M + (uint)(l1 + 72)) = (-4942790177534073029L);
+            *(long*)(M + (uint)(l1 - (-64))) = 7640891576956012808L;
+            *(long*)(M + (uint)(l1 + 56)) = 6620516959819538809L;
+            *(long*)(M + (uint)(l1 + 48)) = 2270897969802886507L;
+            *(long*)(M + (uint)(l1 + 40)) = (-7276294671716946913L);
+            *(long*)(M + (uint)(l1 + 32)) = 5840696475078001361L;
+            *(long*)(M + (uint)(l1 + 24)) = (-6534734903238641935L);
+            *(long*)(M + (uint)(l1 + 16)) = 4354685564936845355L;
+            *(long*)(M + (uint)(l1 + 8)) = (-4942790177534073029L);
+            *(long*)(M + (uint)l1) = 7640891576939301192L;
+            if (!(l4 == 0)) goto L11;
+            l2 = (l5 + 480);
+            W.Fill(m.Mem0, (uint)l2, 0, (uint)128);
+            *(long*)(M + (uint)l5 + 472UL) = 0L;
+            *(long*)(M + (uint)l5 + 464UL) = 0L;
+            *(long*)(M + (uint)l5 + 48UL) = 0L;
+            *(long*)(M + (uint)l5 + 56UL) = 0L;
+            F_29.F6414(m, 128, l2, l1, 0, (l5 + 48), 128, (l5 + 864));
+            goto L9;
+            L11:;
+            l1 = (l5 + 480);
+            W.Fill(m.Mem0, (uint)l1, 0, (uint)128);
+            *(long*)(M + (uint)l5 + 456UL) = 0L;
+            *(long*)(M + (uint)l5 + 448UL) = 0L;
+            *(long*)(M + (uint)l5 + 96UL) = 0L;
+            *(long*)(M + (uint)l5 + 104UL) = 0L;
+            i0 = l1;
+            l1 = (l5 + 608);
+            F_29.F6412(m, i0, l1, (l5 + 96), (l5 + 864), 1);
+            l6 = (l5 + 320);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)128);
+            *(long*)(M + (uint)l5 + 312UL) = 0L;
+            *(long*)(M + (uint)l5 + 304UL) = 128L;
+            *(long*)(M + (uint)l5 + 80UL) = 128L;
+            *(long*)(M + (uint)l5 + 88UL) = 0L;
+            l2 = (l4 >>> 7);
+            l7 = (l2 - 1);
+            l8 = (l4 & 127);
+            l9 = (((l8 == 0) ? 1 : 0) & ((l2 != 0) ? 1 : 0));
+            i0 = ((l9 != 0) ? l7 : l2);
+            l10 = i0;
+            l2 = (l10 << 7);
+            F_29.F6412(m, l6, l1, (l5 + 80), l3, l10);
+            l6 = (l5 + 176);
+            W.Fill(m.Mem0, (uint)l6, 0, (uint)128);
+            *(long*)(M + (uint)l5 + 168UL) = 0L;
+            l11 = ((long)(uint)l2 + 128L);
+            *(long*)(M + (uint)l5 + 160UL) = l11;
+            *(long*)(M + (uint)l5 + 64UL) = l11;
+            *(long*)(M + (uint)l5 + 72UL) = 0L;
+            i0 = ((l9 != 0) ? (l4 - (l7 << 7)) : l8);
+            l4 = i0;
+            F_29.F6414(m, l4, l6, l1, 0, (l5 - (-64)), l4, (l2 + l3));
+            L9:;
+            l2 = (l5 + 864);
+            l1 = (l5 + 608);
+            F_29.F6415(m, 64, l2, l1);
+            *(long*)(M + (uint)(l1 + 120)) = 6620516959819538809L;
+            *(long*)(M + (uint)(l1 + 112)) = 2270897969802886507L;
+            *(long*)(M + (uint)(l1 + 104)) = (-7276294671716946913L);
+            *(long*)(M + (uint)(l1 + 96)) = 5840696475078001361L;
+            *(long*)(M + (uint)(l1 + 88)) = (-6534734903238641935L);
+            *(long*)(M + (uint)(l1 + 80)) = 4354685564936845355L;
+            *(long*)(M + (uint)(l1 + 72)) = (-4942790177534073029L);
+            *(long*)(M + (uint)(l1 - (-64))) = 7640891576956012808L;
+            *(long*)(M + (uint)(l1 + 56)) = 6620516959819538809L;
+            *(long*)(M + (uint)(l1 + 48)) = 2270897969802886507L;
+            *(long*)(M + (uint)(l1 + 40)) = (-7276294671716946913L);
+            *(long*)(M + (uint)(l1 + 32)) = 5840696475078001361L;
+            *(long*)(M + (uint)(l1 + 24)) = (-6534734903238641935L);
+            *(long*)(M + (uint)(l1 + 16)) = 4354685564936845355L;
+            *(long*)(M + (uint)(l1 + 8)) = (-4942790177534073029L);
+            *(long*)(M + (uint)l1) = 7640891576939301192L;
+            l3 = (l5 + 480);
+            W.Fill(m.Mem0, (uint)l3, 0, (uint)128);
+            *(long*)(M + (uint)l5 + 152UL) = 0L;
+            *(long*)(M + (uint)l5 + 144UL) = 0L;
+            *(long*)(M + (uint)l5 + 32UL) = 0L;
+            *(long*)(M + (uint)l5 + 40UL) = 0L;
+            F_29.F6412(m, l3, l1, (l5 + 32), (l5 + 736), 1);
+            l3 = (l5 + 320);
+            W.Fill(m.Mem0, (uint)l3, 0, (uint)128);
+            *(long*)(M + (uint)l5 + 136UL) = 0L;
+            *(long*)(M + (uint)l5 + 128UL) = 128L;
+            *(long*)(M + (uint)l5 + 16UL) = 128L;
+            *(long*)(M + (uint)l5 + 24UL) = 0L;
+            F_29.F6412(m, l3, l1, (l5 + 16), l2, 0);
+            l3 = (l5 + 176);
+            W.Fill(m.Mem0, (uint)l3, 0, (uint)128);
+            *(long*)(M + (uint)l5 + 120UL) = 0L;
+            *(long*)(M + (uint)l5 + 112UL) = 128L;
+            *(long*)(M + (uint)l5) = 128L;
+            *(long*)(M + (uint)l5 + 8UL) = 0L;
+            F_29.F6414(m, 64, l3, l1, 0, l5, 64, l2);
+            F_29.F6415(m, 64, l0, l1);
+            m.G0 = (l5 + 1120);
+            goto L7;
+            L8:;
+            l1 = ((l5 + 736) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 992) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L6;
+            L7:;
+            goto L4;
+            L5:;
+            l1 = ((l5 + 864) + l2);
+            i1 = (int)*(byte*)(M + (uint)((l5 + 992) + l2));
+            i2 = (int)*(byte*)(M + (uint)l1);
+            *(byte*)(M + (uint)l1) = (byte)(i1 ^ i2);
+            l2 = (l2 + 1);
+            goto L3;
+            L4:;
+            return;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6464(PythonModule m)
+    {
+        unchecked
+        {
+            int i0 = 0;
+            i0 = F_5.F1676(m, 11483388);
+            return i0;
+        }
+    }
+
+    internal static int F6465(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
+            i0 = *(int*)(M + (uint)(l0 + 4));
+            l3 = i0;
+            if (!(l3 != 0)) goto L2;
+            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l3, l2); }
+            l3 = i0;
+            if (l3 != 0) goto L0;
+            L2:;
+            i0 = F_5.F1694(m, l0);
+            l0 = i0;
+            i0 = *(int*)(M + (uint)(l0 + 4));
+            l3 = i0;
+            if (!(l3 != 0)) goto L4;
+            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l3, l2); }
+            l3 = i0;
+            if (l3 != 0) goto L0;
+            L4:;
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            l3 = i0;
+            if (!(l3 != 0)) goto L6;
+            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l3, l2); }
+            l3 = i0;
+            if (l3 != 0) goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            l0 = i0;
+            if (!(l0 != 0)) goto L8;
+            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
+            l3 = i0;
+            if (l3 != 0) goto L0;
+            L8:;
+            l3 = 0;
+            L0:;
+            return l3;
+        }
+    }
+
+    internal static int F6466(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int l2 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = F_5.F1694(m, l0);
+            l0 = i0;
+            i0 = *(int*)(M + (uint)l0);
+            l1 = i0;
+            if (!(l1 != 0)) goto L1;
+            F_17.F3947(m, l1);
+            *(int*)(M + (uint)l0) = 0;
+            L1:;
+            l2 = (l0 + 4);
+            i0 = *(int*)(M + (uint)l2);
+            l1 = i0;
+            if (l1 == 0) goto L2;
+            *(int*)(M + (uint)l2) = 0;
+            i0 = *(int*)(M + (uint)l1);
+            l2 = i0;
+            if (l2 > 1073741823) goto L2;
+            l2 = (l2 - 1);
+            *(int*)(M + (uint)l1) = l2;
+            if (l2 != 0) goto L2;
+            F_5.F1799(m, l1);
+            L2:;
+            l2 = (l0 + 8);
+            i0 = *(int*)(M + (uint)l2);
+            l1 = i0;
+            if (l1 == 0) goto L3;
+            *(int*)(M + (uint)l2) = 0;
+            i0 = *(int*)(M + (uint)l1);
+            l2 = i0;
+            if (l2 > 1073741823) goto L3;
+            l2 = (l2 - 1);
+            *(int*)(M + (uint)l1) = l2;
+            if (l2 != 0) goto L3;
+            F_5.F1799(m, l1);
+            L3:;
+            l1 = (l0 + 12);
+            i0 = *(int*)(M + (uint)l1);
+            l0 = i0;
+            if (l0 == 0) goto L4;
+            *(int*)(M + (uint)l1) = 0;
+            i0 = *(int*)(M + (uint)l0);
+            l1 = i0;
+            if (l1 > 1073741823) goto L4;
+            l1 = (l1 - 1);
+            *(int*)(M + (uint)l0) = l1;
+            if (l1 != 0) goto L4;
+            F_5.F1799(m, l0);
+            L4:;
+            return 0;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static void F6467(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int i0 = 0;
+            i0 = F_29.F6466(m, l0);
+            return;
+        }
+    }
+
+    internal static int F6468(PythonModule m, int l0, int l1, int l2, int l3)
+    {
+        unchecked
+        {
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int l7 = 0;
+            int l8 = 0;
+            int l9 = 0;
+            int l10 = 0;
+            int l11 = 0;
+            int l12 = 0;
+            int l13 = 0;
+            int i0 = 0, i1 = 0, i2 = 0;
+            long j1 = 0L;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l6 = (i0 - 112);
+            m.G0 = l6;
+            if (!(l3 != 0)) goto L1;
+            i0 = *(int*)(M + (uint)(l3 + 8));
+            goto L0;
+            L1:;
+            i0 = 0;
+            L0:;
+            l5 = i0;
+            l8 = (l2 - 1);
+            if (!(((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((uint)l8 < (uint)3) ? 1 : 0)) == 0)) goto L4;
+            i0 = F_16.F3859(m, l1, l2, 0, l3, 11483748, 1, 3, 0, 0, (l6 + 12));
+            l1 = i0;
+            if (l1 == 0) goto L2;
+            L4:;
+            l3 = 0;
+            l4 = (l5 + l8);
+            if (!(l4 == 0)) goto L7;
+            l2 = 0;
+            goto L5;
+            L7:;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            l2 = i0;
+            i0 = ((l4 == 1) ? l2 : 0);
+            if (i0 != 0) goto L5;
+            i0 = *(int*)(M + (uint)(l1 + 8));
+            l3 = i0;
+            L5:;
+            i0 = *(int*)(M + (uint)l1);
+            l5 = i0;
+            i0 = F_5.F1694(m, l0);
+            l0 = i0;
+            if (!(l3 == 0)) goto L9;
+            l4 = 0;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8687983);
+            goto L2;
+            L9:;
+            l4 = 0;
+            i0 = F_29.F6469(m, l0, l3);
+            l1 = i0;
+            if (l1 == 0) goto L2;
+            i0 = *(int*)(M + (uint)(l0 + 8));
+            i0 = F_16.F3832(m, i0);
+            l0 = i0;
+            if (l0 == 0) goto L2;
+            *(short*)(M + (uint)(l0 + 8)) = (short)0;
+            i0 = *(int*)(M + (uint)(l1 + 24));
+            l3 = i0;
+            i0 = *(int*)(M + (uint)l3);
+            l4 = i0;
+            if (!(l4 <= 1073741823)) goto L11;
+            *(int*)(M + (uint)l3) = (l4 + 1);
+            L11:;
+            *(int*)(M + (uint)(l0 + 12)) = l3;
+            i1 = *(int*)(M + (uint)(l1 + 4));
+            *(int*)(M + (uint)(l0 + 16)) = i1;
+            i1 = *(int*)(M + (uint)(l1 + 8));
+            *(int*)(M + (uint)(l0 + 20)) = i1;
+            i1 = *(int*)(M + (uint)(l1 + 12));
+            *(int*)(M + (uint)(l0 + 24)) = i1;
+            j1 = *(long*)(M + (uint)(l1 + 16));
+            *(long*)(M + (uint)(l0 + 28)) = j1;
+            i0 = *(int*)(M + (uint)(l5 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L15;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L13;
+            L15:;
+            i0 = F_0.F199(m, l5);
+            if (!(i0 == 0)) goto L17;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L13;
+            L17:;
+            l1 = (l6 + 68);
+            i0 = F_0.F201(m, l5, l1, 0);
+            if (i0 == (-1)) goto L13;
+            i0 = *(int*)(M + (uint)l6 + 88UL);
+            if (!(i0 >= 2)) goto L19;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L13;
+            L19:;
+            i0 = (int)*(byte*)(M + (uint)(l0 + 16));
+            l1 = i0;
+            i0 = *(int*)(M + (uint)l6 + 76UL);
+            l8 = i0;
+            i0 = *(int*)(M + (uint)l6 + 68UL);
+            l4 = i0;
+            *(int*)(M + (uint)l6 + 24UL) = 0;
+            l11 = (l6 + 24);
+            i0 = m.G0;
+            l5 = (i0 - 32);
+            m.G0 = l5;
+            l3 = 1;
+            switch ((l1 - 11))
+            {
+            case 0: case 2:
+            {
+                goto L20;
+            }
+            default:
+            {
+                goto L21;
+            }
+            }
+            L21:;
+            i0 = F_29.F6442(m, l1);
+            i0 = F_29.F6442(m, l1);
+            l12 = i0;
+            i0 = *(int*)(M + (uint)(l12 << 2) + 9224488UL);
+            i0 = F_42.F10079(m, i0, 1);
+            l9 = i0;
+            if (!(l9 != 0)) goto L25;
+            i0 = F_29.F6444(m, l1);
+            l3 = i0;
+            if (l3 == 0) goto L26;
+            i0 = F_29.F6444(m, l1);
+            l7 = i0;
+            if (!(l7 == 0)) goto L28;
+            F_42.F10078(m, l3);
+            goto L26;
+            L28:;
+            *(int*)(M + (uint)l5 + 24UL) = l7;
+            *(int*)(M + (uint)l5 + 20UL) = l3;
+            *(int*)(M + (uint)l5 + 16UL) = l8;
+            i0 = F_29.F6442(m, l1);
+            l1 = i0;
+            i0 = F_42.F10077(m, 24);
+            l8 = i0;
+            if (l8 != 0) goto L22;
+            F_29.F6445(m, l3);
+            F_29.F6445(m, l7);
+            L26:;
+            F_42.F10078(m, l9);
+            L25:;
+            l3 = 4;
+            goto L20;
+            L22:;
+            *(int*)(M + (uint)l8 + 12UL) = l9;
+            i1 = *(int*)(M + (uint)l5 + 24UL);
+            *(int*)(M + (uint)l8 + 8UL) = i1;
+            j1 = *(long*)(M + (uint)l5 + 16UL);
+            *(long*)(M + (uint)l8) = j1;
+            i0 = l8;
+            i1 = *(int*)(M + (uint)(l1 << 2) + 9224488UL);
+            *(long*)(M + (uint)i0 + 16UL) = (long)(uint)i1;
+            j1 = *(long*)(M + (uint)l5 + 16UL);
+            *(long*)(M + (uint)l5) = j1;
+            i1 = *(int*)(M + (uint)l5 + 24UL);
+            *(int*)(M + (uint)l5 + 8UL) = i1;
+            i0 = m.G0;
+            l3 = (i0 - 528);
+            m.G0 = l3;
+            i0 = *(int*)(M + (uint)l5);
+            l1 = i0;
+            i0 = *(int*)(M + (uint)l5 + 8UL);
+            l10 = i0;
+            i0 = *(int*)(M + (uint)l5 + 4UL);
+            l7 = i0;
+            F_29.F6451(m, l7);
+            F_29.F6451(m, l10);
+            i0 = F_29.F6441(m, l7);
+            l7 = i0;
+            i0 = F_29.F6442(m, l7);
+            l13 = i0;
+            W.Fill(m.Mem0, (uint)(l3 + 352), 0, (uint)168);
+            i0 = F_29.F6442(m, l7);
+            l12 = i0;
+            i0 = *(int*)(M + (uint)(l12 << 2) + 9224488UL);
+            if (!((uint)i0 < (uint)l1)) goto L32;
+            i0 = F_29.F6442(m, l7);
+            L32:;
+            i0 = F_29.F6442(m, l7);
+            l12 = i0;
+            i0 = *(int*)(M + (uint)(l12 << 2) + 9224488UL);
+            if (!((uint)i0 >= (uint)l1)) goto L36;
+            if (l1 == 0) goto L33;
+            W.Copy(m.Mem0, (uint)(l3 + 352), m.Mem0, (uint)l4, (uint)l1);
+            goto L33;
+            L36:;
+            switch ((l7 - 1))
+            {
+            case 0:
+            {
+                goto L47;
+            }
+            case 1:
+            {
+                goto L46;
+            }
+            case 2:
+            {
+                goto L45;
+            }
+            case 3:
+            {
+                goto L44;
+            }
+            case 4:
+            {
+                goto L43;
+            }
+            case 5:
+            {
+                goto L42;
+            }
+            case 6:
+            {
+                goto L41;
+            }
+            case 7:
+            {
+                goto L40;
+            }
+            case 8:
+            {
+                goto L39;
+            }
+            case 9:
+            {
+                goto L38;
+            }
+            case 10: case 12:
+            {
+                goto L33;
+            }
+            case 11:
+            {
+                goto L37;
+            }
+            default:
+            {
+                goto L48;
+            }
+            }
+            L48:;
+            F_28.F6290(m, (l3 + 352), l4, l1);
+            goto L33;
+            L47:;
+            F_28.F6309(m, (l3 + 352), l4, l1);
+            goto L33;
+            L46:;
+            F_28.F6343(m, (l3 + 352), l4, l1);
+            goto L33;
+            L45:;
+            F_28.F6342(m, (l3 + 352), l4, l1);
+            goto L33;
+            L44:;
+            F_28.F6347(m, (l3 + 352), l4, l1);
+            goto L33;
+            L43:;
+            F_28.F6346(m, (l3 + 352), l4, l1);
+            goto L33;
+            L42:;
+            F_29.F6384(m, (l3 + 352), l4, l1);
+            goto L33;
+            L41:;
+            F_29.F6385(m, (l3 + 352), l4, l1);
+            goto L33;
+            L40:;
+            F_29.F6386(m, (l3 + 352), l4, l1);
+            goto L33;
+            L39:;
+            F_29.F6387(m, (l3 + 352), l4, l1);
+            goto L33;
+            L38:;
+            F_29.F6425(m, (l3 + 352), l4, l1);
+            goto L33;
+            L37:;
+            F_29.F6418(m, (l3 + 352), l4, l1);
+            L33:;
+            W.Fill(m.Mem0, (uint)(l3 + 176), 54, (uint)168);
+            W.Fill(m.Mem0, (uint)l3, 92, (uint)168);
+            l1 = 0;
+            i0 = *(int*)(M + (uint)(l13 << 2) + 9224488UL);
+            l4 = i0;
+            L50:;
+            if (!(l1 == l4)) goto L52;
+            l1 = 0;
+            L54:;
+            if (l1 == l4) goto L53;
+            l7 = (l1 + l3);
+            i1 = (int)*(byte*)(M + (uint)((l3 + 352) + l1));
+            i2 = (int)*(byte*)(M + (uint)l7);
+            *(byte*)(M + (uint)l7) = (byte)(i1 ^ i2);
+            l1 = (l1 + 1);
+            goto L54;
+            L53:;
+            goto L51;
+            L52:;
+            i1 = (int)*(byte*)(M + (uint)((l3 + 352) + l1));
+            i2 = (int)*(byte*)(M + (uint)((l3 + 176) + l1));
+            *(byte*)(M + (uint)(l1 + l9)) = (byte)(i1 ^ i2);
+            l1 = (l1 + 1);
+            goto L50;
+            L51:;
+            F_29.F6447(m, l10, 0L, l3, l4);
+            m.G0 = (l3 + 528);
+            *(int*)(M + (uint)l11) = l8;
+            l3 = 0;
+            L20:;
+            m.G0 = (l5 + 32);
+            i0 = F_29.F6470(m, l3);
+            l1 = i0;
+            i1 = *(int*)(M + (uint)l6 + 24UL);
+            i1 = ((l1 >= 0) ? i1 : 0);
+            l1 = i1;
+            *(int*)(M + (uint)(l0 + 36)) = l1;
+            F_0.F200(m, (l6 + 68));
+            if (l1 == 0) goto L12;
+            if (!((((l2 == 0) ? 1 : 0) | ((l2 == 11253016) ? 1 : 0)) == 0)) goto L56;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L58;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L12;
+            L58:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L60;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L12;
+            L60:;
+            l1 = (l6 + 24);
+            i0 = F_0.F201(m, l2, l1, 0);
+            if (i0 == (-1)) goto L12;
+            i0 = *(int*)(M + (uint)l6 + 44UL);
+            if (!(i0 >= 2)) goto L62;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L12;
+            L62:;
+            i0 = *(int*)(M + (uint)l6 + 32UL);
+            l1 = i0;
+            if (l1 == 0) goto L63;
+            i0 = *(int*)(M + (uint)l6 + 24UL);
+            l2 = i0;
+            if (!(l1 <= 2047)) goto L65;
+            i0 = *(int*)(M + (uint)(l0 + 36));
+            F_29.F6446(m, i0, l2, l1);
+            goto L63;
+            L65:;
+            i0 = F_17.F3879(m);
+            l13 = i0;
+            i0 = *(int*)(M + (uint)(l0 + 36));
+            F_29.F6446(m, i0, l2, l1);
+            F_17.F3880(m, l13);
+            L63:;
+            F_0.F200(m, (l6 + 24));
+            L56:;
+            F_16.F3828(m, l0);
+            l4 = l0;
+            goto L2;
+            L13:;
+            *(int*)(M + (uint)(l0 + 36)) = 0;
+            L12:;
+            l4 = 0;
+            i0 = *(int*)(M + (uint)l0);
+            l1 = i0;
+            if (l1 > 1073741823) goto L2;
+            l1 = (l1 - 1);
+            *(int*)(M + (uint)l0) = l1;
+            if (l1 != 0) goto L2;
+            F_5.F1799(m, l0);
+            L2:;
+            m.G0 = (l6 + 112);
+            return l4;
+        }
+    }
+
+    internal static int F6469(PythonModule m, int l0, int l1)
+    {
+        unchecked
+        {
+            int l2 = 0;
+            int l3 = 0;
+            int l4 = 0;
+            int l5 = 0;
+            int l6 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l3 = (i0 - 16);
+            m.G0 = l3;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L4;
+            i0 = F_8.F2745(m, l1);
+            l2 = i0;
+            if (l2 == 0) goto L1;
+            i0 = F_29.F6496(m, l0, l2, (l3 + 8));
+            if (i0 != 0) goto L2;
+            i0 = *(int*)(M + (uint)(l0 + 12));
+            l6 = i0;
+            *(int*)(M + (uint)l3 + 12UL) = l1;
+            i0 = F_1.F564(m, l6, (l3 + 12), (-2147483647), 0);
+            l2 = i0;
+            if (l2 == 0) goto L0;
+            i0 = F_8.F2745(m, l2);
+            l4 = i0;
+            if (!(l4 == 0)) goto L6;
+            i0 = *(int*)(M + (uint)l2);
+            l0 = i0;
+            if (l0 > 1073741823) goto L0;
+            l0 = (l0 - 1);
+            *(int*)(M + (uint)l2) = l0;
+            if (l0 != 0) goto L0;
+            F_5.F1799(m, l2);
+            goto L0;
+            L6:;
+            i0 = F_29.F6496(m, l0, l4, (l3 + 8));
+            l6 = i0;
+            i0 = *(int*)(M + (uint)l2);
+            l4 = i0;
+            if (l4 > 1073741823) goto L7;
+            l4 = (l4 - 1);
+            *(int*)(M + (uint)l2) = l4;
+            if (l4 != 0) goto L7;
+            F_5.F1799(m, l2);
+            L7:;
+            if (l6 != 0) goto L2;
+            L4:;
+            i0 = *(int*)(M + (uint)(l0 + 4));
+            l6 = i0;
+            *(int*)(M + (uint)l3) = l1;
+            i0 = F_16.F3702(m, l6, 8598377, l3);
+            goto L1;
+            L2:;
+            i0 = *(int*)(M + (uint)l3 + 8UL);
+            l5 = i0;
+            goto L0;
+            L1:;
+            l5 = 0;
+            L0:;
+            m.G0 = (l3 + 16);
+            return l5;
+        }
+    }
+
+    internal static int F6470(PythonModule m, int l0)
+    {
+        unchecked
+        {
+            int l1 = 0;
+            int l2 = 0;
+            int i0 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l1 = (i0 - 16);
+            m.G0 = l1;
+            if (!(l0 != 0)) goto L1;
+            i0 = F_19.F4365(m);
+            l2 = i0;
+            switch ((l0 - 1))
+            {
+            case 0:
+            {
+                goto L7;
+            }
+            case 1:
+            {
+                goto L6;
+            }
+            case 2:
+            {
+                goto L5;
+            }
+            case 3:
+            {
+                goto L4;
+            }
+            default:
+            {
+                goto L3;
+            }
+            }
+            L7:;
+            i0 = *(int*)(M + (uint)11216040);
+            F_16.F3716(m, i0, 8491556);
+            goto L2;
+            L6:;
+            i0 = *(int*)(M + (uint)11216040);
+            F_16.F3716(m, i0, 8502570);
+            goto L2;
+            L5:;
+            i0 = *(int*)(M + (uint)11216404);
+            F_16.F3716(m, i0, 8569403);
+            goto L2;
+            L4:;
+            i0 = F_16.F3736(m);
+            goto L2;
+            L3:;
+            *(int*)(M + (uint)l1) = l0;
+            i0 = *(int*)(M + (uint)11216120);
+            i0 = F_16.F3702(m, i0, 8397103, l1);
+            L2:;
+            F_19.F4366(m, l2);
+            i0 = (-1);
+            goto L0;
+            L1:;
+            i0 = 0;
+            L0:;
+            l2 = i0;
+            m.G0 = (l1 + 16);
+            return l2;
+        }
+    }
+
+    internal static int F6471(PythonModule m, int l0, int l1, int l2, int l3)
+    {
+        unchecked
+        {
+            int l4 = 0;
+            int l5 = 0;
+            int i0 = 0, i3 = 0;
+            byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
+            i0 = m.G0;
+            l4 = (i0 - 16);
+            m.G0 = l4;
+            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 3) ? 1 : 0)) | l3) != 0)) goto L2;
+            i0 = F_16.F3859(m, l1, l2, 0, l3, 11483828, 3, 3, 0, 0, (l4 + 4));
+            l1 = i0;
+            if (l1 == 0) goto L0;
+            L2:;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            l2 = i0;
+            i0 = *(int*)(M + (uint)(l1 + 8));
+            l3 = i0;
+            i0 = *(int*)(M + (uint)l1);
+            l1 = i0;
+            i0 = F_5.F1694(m, l0);
+            i0 = F_29.F6469(m, i0, l3);
+            l3 = i0;
+            if (l3 == 0) goto L0;
+            i3 = *(int*)(M + (uint)(l3 + 20));
+            { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, l1, l2); }
+            l5 = i0;
+            L0:;
+            m.G0 = (l4 + 16);
+            return l5;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6472(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8616786, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6473(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6473(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 112);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 68);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 88UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 24), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 44UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 24));
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 68UL);
+            i2 = *(int*)(M + (uint)l0 + 76UL);
+            i3 = *(int*)(M + (uint)l0 + 24UL);
+            i4 = *(int*)(M + (uint)l0 + 32UL);
+            F_29.F6452(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 24));
+            F_0.F200(m, (l0 + 68));
+            i0 = F_1.F435(m, l0, 16);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 112);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6474(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8622236, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6475(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6475(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 112);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 68);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 88UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 24), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 44UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 24));
+            F_0.F200(m, (l0 + 68));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 68UL);
+            i2 = *(int*)(M + (uint)l0 + 76UL);
+            i3 = *(int*)(M + (uint)l0 + 24UL);
+            i4 = *(int*)(M + (uint)l0 + 32UL);
+            F_29.F6453(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 24));
+            F_0.F200(m, (l0 + 68));
+            i0 = F_1.F435(m, l0, 20);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 112);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6476(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8617723, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6477(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6477(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 128);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 84);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 104UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 40), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 60UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 84UL);
+            i2 = *(int*)(M + (uint)l0 + 92UL);
+            i3 = *(int*)(M + (uint)l0 + 40UL);
+            i4 = *(int*)(M + (uint)l0 + 48UL);
+            F_29.F6454(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            i0 = F_1.F435(m, l0, 28);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 128);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6478(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8616111, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6479(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6479(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 128);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 84);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 104UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 40), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 60UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 84UL);
+            i2 = *(int*)(M + (uint)l0 + 92UL);
+            i3 = *(int*)(M + (uint)l0 + 40UL);
+            i4 = *(int*)(M + (uint)l0 + 48UL);
+            F_29.F6455(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            i0 = F_1.F435(m, l0, 32);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 128);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6480(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8617281, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6481(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6481(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 144);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 100);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 120UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 100));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 100));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 56), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 100));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 76UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 56));
+            F_0.F200(m, (l0 + 100));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 100UL);
+            i2 = *(int*)(M + (uint)l0 + 108UL);
+            i3 = *(int*)(M + (uint)l0 + 56UL);
+            i4 = *(int*)(M + (uint)l0 + 64UL);
+            F_29.F6456(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 56));
+            F_0.F200(m, (l0 + 100));
+            i0 = F_1.F435(m, l0, 48);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 144);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6482(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8620856, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6483(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6483(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 160);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 116);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 136UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 116));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 116));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 72), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 116));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 92UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 72));
+            F_0.F200(m, (l0 + 116));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 116UL);
+            i2 = *(int*)(M + (uint)l0 + 124UL);
+            i3 = *(int*)(M + (uint)l0 + 72UL);
+            i4 = *(int*)(M + (uint)l0 + 80UL);
+            F_29.F6457(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 72));
+            F_0.F200(m, (l0 + 116));
+            i0 = F_1.F435(m, l0, 64);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 160);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6484(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8617738, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6485(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6485(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 128);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 84);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 104UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 40), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 60UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 84UL);
+            i2 = *(int*)(M + (uint)l0 + 92UL);
+            i3 = *(int*)(M + (uint)l0 + 40UL);
+            i4 = *(int*)(M + (uint)l0 + 48UL);
+            F_29.F6458(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            i0 = F_1.F435(m, l0, 28);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 128);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6486(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8616142, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6487(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
+    internal static int F6487(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int l3 = 0;
+            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+            byte* M = m.Mem0.Base;
+            i0 = m.G0;
+            l0 = (i0 - 128);
+            m.G0 = l0;
+            i0 = *(int*)(M + (uint)(l1 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L2;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            goto L0;
+            L2:;
+            i0 = F_0.F199(m, l1);
+            if (!(i0 == 0)) goto L4;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            goto L0;
+            L4:;
+            i0 = l1;
+            l1 = (l0 + 84);
+            i0 = F_0.F201(m, i0, l1, 0);
+            if (i0 == (-1)) goto L0;
+            i0 = *(int*)(M + (uint)l0 + 104UL);
+            if (!(i0 >= 2)) goto L6;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, l1);
+            goto L0;
+            L6:;
+            i0 = *(int*)(M + (uint)(l2 + 4));
+            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
+            if (!((i0 & 16) != 0)) goto L8;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8510320);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L8:;
+            i0 = F_0.F199(m, l2);
+            if (!(i0 == 0)) goto L10;
+            i0 = *(int*)(M + (uint)11216016);
+            F_16.F3716(m, i0, 8565437);
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L10:;
+            i0 = F_0.F201(m, l2, (l0 + 40), 0);
+            if (!(i0 == (-1))) goto L12;
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L12:;
+            i0 = *(int*)(M + (uint)l0 + 60UL);
+            if (!(i0 >= 2)) goto L14;
+            i0 = *(int*)(M + (uint)11216632);
+            F_16.F3716(m, i0, 8487112);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            goto L0;
+            L14:;
+            i1 = *(int*)(M + (uint)l0 + 84UL);
+            i2 = *(int*)(M + (uint)l0 + 92UL);
+            i3 = *(int*)(M + (uint)l0 + 40UL);
+            i4 = *(int*)(M + (uint)l0 + 48UL);
+            F_29.F6459(m, l0, i1, i2, i3, i4);
+            F_0.F200(m, (l0 + 40));
+            F_0.F200(m, (l0 + 84));
+            i0 = F_1.F435(m, l0, 32);
+            l3 = i0;
+            L0:;
+            m.G0 = (l0 + 128);
+            return l3;
+        }
+    }
+
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
+    internal static int F6488(PythonModule m, int l0, int l1, int l2)
+    {
+        unchecked
+        {
+            int i0 = 0, i1 = 0, i2 = 0;
+            byte* M = m.Mem0.Base;
+            if (l2 == 2) goto L0;
+            i0 = F_17.F3861(m, 8617296, l2, 2, 2);
+            if (i0 != 0) goto L0;
+            return 0;
+            L0:;
+            i1 = *(int*)(M + (uint)l1);
+            i2 = *(int*)(M + (uint)(l1 + 4));
+            i0 = F_29.F6489(m, l1, i1, i2);
+            return i0;
+        }
+    }
+
     internal static int F6489(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -90,6 +8319,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6490(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -185,6 +8415,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6492(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -280,6 +8511,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6494(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -375,6 +8607,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6496(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -406,6 +8639,7 @@ internal static partial class F_29
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_5.F1694(m, l0);
             l3 = i0;
             i0 = F_17.F3942(m, 2999, 3000, 0, 3001, 0);
@@ -561,6 +8795,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6500(PythonModule m, int l0)
     {
         unchecked
@@ -622,6 +8857,7 @@ internal static partial class F_29
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             F_16.F3829(m, l0);
@@ -854,6 +9090,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6505(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -985,6 +9222,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6507(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -1006,6 +9244,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6508(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -1025,6 +9264,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6509(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -1037,6 +9277,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6510(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -1242,12 +9483,14 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6514(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 368));
             i2 = *(int*)(M + (uint)(l0 + 364));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, i0, l1); }
@@ -1263,6 +9506,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6515(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -1273,6 +9517,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6516(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -1294,6 +9539,7 @@ internal static partial class F_29
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l6 = (l0 + 72);
             l7 = (l0 + 372);
             l8 = (l0 + 368);
@@ -1354,6 +9600,7 @@ internal static partial class F_29
             int l15 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 16);
             m.G0 = l7;
@@ -1442,6 +9689,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6519(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -1518,6 +9766,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6521(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -1528,6 +9777,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6522(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -1537,6 +9787,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6523(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -1600,6 +9851,7 @@ internal static partial class F_29
             int l10 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!((uint)l3 >= (uint)l4)) goto L1;
             return (-4);
             L1:;
@@ -1798,6 +10050,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6527(PythonModule m, int l0, int l1, int l2, int l3, int l4, int l5, int l6, int l7, int l8, int l9)
     {
         unchecked
@@ -1808,6 +10061,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6528(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -1827,6 +10081,7 @@ internal static partial class F_29
             int l13 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l11 = (i0 - 16);
             m.G0 = l11;
@@ -2073,6 +10328,7 @@ internal static partial class F_29
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -2094,6 +10350,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6532(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -2104,6 +10361,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6533(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -2114,6 +10372,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6534(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -2124,6 +10383,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6535(PythonModule m, int l0, int l1, int l2, int l3, int l4, int l5, int l6, int l7, int l8, int l9)
     {
         unchecked
@@ -2134,6 +10394,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6536(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -2144,6 +10405,7 @@ internal static partial class F_29
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6537(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -2176,6 +10438,7 @@ internal static partial class F_29
             int l14 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!((uint)l1 >= (uint)l2)) goto L1;
             return (-4);
             L1:;
@@ -2946,6 +11209,7 @@ internal static partial class F_29
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L2:;
             l5 = (l3 - l2);
             if (!(l5 <= 0)) goto L4;
@@ -3040,6 +11304,7 @@ internal static partial class F_29
             int l11 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if ((l2 - l1) <= 0) goto L0;
             i0 = (int)*(byte*)(M + (uint)l1);
             if (i0 != 45) goto L3;
@@ -3153,6 +11418,7 @@ internal static partial class F_29
             int l15 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 16);
             m.G0 = l7;
@@ -3494,6 +11760,7 @@ internal static partial class F_29
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l4 = 1;
             l5 = (l2 - l1);
             if (l5 <= 0) goto L0;
@@ -3692,6 +11959,7 @@ internal static partial class F_29
             int l24 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l12 = (i0 - 16);
             m.G0 = l12;
@@ -4947,6 +13215,7 @@ internal static partial class F_29
             int l16 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = 1;
             l8 = (-1);
             l4 = (l2 - l1);
@@ -5190,6 +13459,7 @@ internal static partial class F_30
             int l10 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!((uint)l1 >= (uint)l2)) goto L1;
             return (-4);
             L1:;
@@ -5357,6 +13627,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L1:;
             l4 = l1;
             l1 = (l2 - l4);
@@ -6379,6 +14650,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6561(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -6389,6 +14661,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6562(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -6399,6 +14672,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6563(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -6409,6 +14683,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6564(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -6419,6 +14694,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6565(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -17421,6 +25697,7 @@ internal static partial class F_30
             int l7 = 0;
             int i0 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l6 = 3127;
             switch ((l1 - 11))
             {
@@ -17498,6 +25775,7 @@ internal static partial class F_30
             int l5 = 0;
             int i0 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             switch ((l1 - 11))
             {
             case 0:
@@ -17599,6 +25877,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6617(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -17673,6 +25952,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = 3;
             switch ((l1 - 15))
             {
@@ -17740,6 +26020,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             switch ((l1 - 11))
             {
             case 0:
@@ -17843,6 +26124,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6621(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -17853,6 +26135,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6622(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -17969,6 +26252,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6625(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -17979,6 +26263,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6626(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18118,6 +26403,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6630(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18128,6 +26414,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6631(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18200,6 +26487,7 @@ internal static partial class F_30
             int l5 = 0;
             int i0 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = 39;
             switch ((l1 - 15))
             {
@@ -18262,6 +26550,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = 17;
             switch ((l1 - 15))
             {
@@ -18306,6 +26595,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6635(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18316,6 +26606,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6636(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18326,6 +26617,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6637(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18382,6 +26674,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6639(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18392,6 +26685,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6640(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18451,6 +26745,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             switch ((l1 - 15))
             {
             case 0:
@@ -18527,6 +26822,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6644(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18544,6 +26840,7 @@ internal static partial class F_30
             int l5 = 0;
             int i0 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = 11;
             switch ((l1 - 15))
             {
@@ -18637,6 +26934,7 @@ internal static partial class F_30
             int l7 = 0;
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = 33;
             switch ((l1 - 15))
             {
@@ -18705,6 +27003,7 @@ internal static partial class F_30
             int l7 = 0;
             int i0 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 == 15)) goto L1;
             return 33;
             L1:;
@@ -18824,6 +27123,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6651(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18834,6 +27134,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6652(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18844,6 +27145,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6653(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18854,6 +27156,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6654(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18872,6 +27175,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = 51;
             l6 = 3171;
             switch ((l1 - 18))
@@ -19214,6 +27518,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6659(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -19283,6 +27588,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6662(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -19342,6 +27648,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6664(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -19366,6 +27673,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0;
             long j1 = 0L, j2 = 0L, j3 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l4 != 0)) goto L4;
             i0 = F_30.F6666(m, l4, 0);
             i0 = F_30.F6667(m, i0, 640L, 1231);
@@ -19612,6 +27920,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6666(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -19742,6 +28051,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0;
             long j0 = 0L, j1 = 0L, j2 = 0L, j3 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if ((uint)l1 > (uint)(-9)) goto L0;
             i0 = F_30.F6666(m, l0, 0);
             l3 = i0;
@@ -19795,6 +28105,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 != 0)) goto L1;
             i0 = F_30.F6666(m, l0, 0);
             l3 = i0;
@@ -19837,6 +28148,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -20162,6 +28474,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L0:;
             i0 = *(int*)(M + (uint)(l0 + 16));
             l1 = i0;
@@ -20198,6 +28511,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6676(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -20218,6 +28532,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6677(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -20976,6 +29291,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6684(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -21039,6 +29355,7 @@ internal static partial class F_30
             int l13 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l1);
             l5 = i0;
             i0 = (int)*(byte*)(M + (uint)l3);
@@ -21229,6 +29546,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L0:;
             if (!(l0 != 0)) goto L2;
             i0 = *(int*)(M + (uint)(l0 + 4));
@@ -21293,6 +29611,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             l1 = i0;
             L0:;
@@ -21393,6 +29712,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i3 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -21468,6 +29788,7 @@ internal static partial class F_30
             int l7 = 0;
             int i0 = 0, i1 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -21565,6 +29886,7 @@ internal static partial class F_30
             int l6 = 0;
             int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i5 = 0, i7 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -21614,6 +29936,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6693(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21634,6 +29957,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6694(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -21647,6 +29971,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6695(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21659,6 +29984,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6696(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21671,6 +29997,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6697(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21683,6 +30010,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6698(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21695,6 +30023,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6699(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21707,6 +30036,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6700(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21719,6 +30049,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6701(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21731,6 +30062,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6702(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21744,6 +30076,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6703(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21757,6 +30090,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6704(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21769,6 +30103,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6705(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21781,6 +30116,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6706(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21793,6 +30129,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6707(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21805,6 +30142,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6708(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -21818,6 +30156,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6709(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21830,6 +30169,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6710(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21842,6 +30182,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6711(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21854,6 +30195,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6712(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21866,6 +30208,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6713(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21878,6 +30221,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6714(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -21891,6 +30235,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6715(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21903,6 +30248,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6716(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21915,6 +30261,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6717(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -21927,6 +30274,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6718(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -22185,6 +30533,7 @@ internal static partial class F_30
             int l8 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 != 0)) goto L2;
             if (l1 < 0) goto L0;
             i0 = *(int*)(M + (uint)(l0 + 504));
@@ -22349,6 +30698,7 @@ internal static partial class F_30
             int l12 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 != 0)) goto L2;
             if (!(l1 < 0)) goto L4;
             *(int*)(M + (uint)(l0 + 292)) = 41;
@@ -22536,6 +30886,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6726(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -22547,6 +30898,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6727(PythonModule m, int l0)
     {
         unchecked
@@ -22571,6 +30923,7 @@ internal static partial class F_30
             int l4 = 0;
             int i0 = 0, i1 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 0)) goto L1;
             return 0;
             L1:;
@@ -22603,6 +30956,7 @@ internal static partial class F_30
             int l4 = 0;
             int i0 = 0, i1 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 0)) goto L1;
             return 0;
             L1:;
@@ -22635,6 +30989,7 @@ internal static partial class F_30
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -22682,6 +31037,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6731(PythonModule m, int l0)
     {
         unchecked
@@ -22699,6 +31055,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6732(PythonModule m, int l0, float l1)
     {
         unchecked
@@ -22709,6 +31066,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6733(PythonModule m, int l0, long l1)
     {
         unchecked
@@ -22726,6 +31084,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6734(PythonModule m, int l0, float l1)
     {
         unchecked
@@ -22736,6 +31095,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6735(PythonModule m, int l0, long l1)
     {
         unchecked
@@ -22753,6 +31113,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6736(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -22780,6 +31141,7 @@ internal static partial class F_30
             int l7 = 0;
             int i0 = 0, i1 = 0, i4 = 0, i5 = 0, i7 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -22810,6 +31172,7 @@ internal static partial class F_30
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 1040);
             m.G0 = l2;
@@ -22913,6 +31276,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
             long j1 = 0L, j2 = 0L, j3 = 0L, j4 = 0L, j5 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l13 = (i0 - 16);
             m.G0 = l13;
@@ -25392,6 +33756,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6742(PythonModule m, int l0)
     {
         unchecked
@@ -25414,6 +33779,7 @@ internal static partial class F_30
             int l10 = 0;
             int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 32);
             m.G0 = l4;
@@ -25799,6 +34165,7 @@ internal static partial class F_30
             int l7 = 0;
             int i0 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -25960,6 +34327,7 @@ internal static partial class F_30
             int l21 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l8 = (i0 - 16);
             m.G0 = l8;
@@ -26232,6 +34600,7 @@ internal static partial class F_30
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6753(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -26259,6 +34628,7 @@ internal static partial class F_30
             int l10 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 16);
             m.G0 = l7;
@@ -26401,6 +34771,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L, j2 = 0L, j3 = 0L, j4 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 == 0)) goto L1;
             i0 = F_30.F6670(m, l0, l2, l3);
             return i0;
@@ -26721,6 +35092,7 @@ internal static partial class F_30
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
             long j1 = 0L, j2 = 0L, j3 = 0L, j4 = 0L, j5 = 0L, j6 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l8 = (i0 - 48);
             m.G0 = l8;
@@ -28318,6 +36690,7 @@ internal static partial class F_31
             int l17 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l9 = (i0 - 16);
             m.G0 = l9;
@@ -28620,6 +36993,7 @@ internal static partial class F_31
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -28816,6 +37190,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6772(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -28833,6 +37208,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6773(PythonModule m, int l0)
     {
         unchecked
@@ -29090,6 +37466,7 @@ internal static partial class F_31
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             long j0 = 0L, j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l13 = (i0 - 80);
             m.G0 = l13;
@@ -29729,6 +38106,7 @@ internal static partial class F_31
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L0:;
             if (!(l1 != 0)) goto L2;
             i0 = *(int*)(M + (uint)(l0 + 116));
@@ -29777,6 +38155,7 @@ internal static partial class F_31
             int l19 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -30046,6 +38425,7 @@ internal static partial class F_31
             int l20 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 16);
             m.G0 = l7;
@@ -30341,6 +38721,7 @@ internal static partial class F_31
             int l6 = 0;
             int i0 = 0, i1 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -30444,6 +38825,7 @@ internal static partial class F_31
             int l8 = 0;
             int i0 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -30482,6 +38864,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6785(PythonModule m)
     {
         unchecked
@@ -30801,6 +39184,7 @@ internal static partial class F_31
             int l6 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = (l0 + 52);
             i0 = *(int*)(M + (uint)l5);
             if (i0 == 0) goto L0;
@@ -30840,6 +39224,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6789(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -30860,6 +39245,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6790(PythonModule m, int l0)
     {
         unchecked
@@ -31155,6 +39541,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6794(PythonModule m, int l0)
     {
         unchecked
@@ -31289,6 +39676,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6796(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -31356,6 +39744,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6798(PythonModule m, int l0)
     {
         unchecked
@@ -31665,6 +40054,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6804(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -31730,6 +40120,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6806(PythonModule m, int l0)
     {
         unchecked
@@ -31739,6 +40130,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6807(PythonModule m, int l0)
     {
         unchecked
@@ -31748,6 +40140,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6808(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -31757,6 +40150,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6809(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -31770,6 +40164,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6810(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -32152,6 +40547,7 @@ internal static partial class F_31
             int l5 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -32234,6 +40630,7 @@ internal static partial class F_31
             int i0 = 0, i1 = 0;
             long j0 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 32);
             m.G0 = l2;
@@ -32414,6 +40811,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6821(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -32743,6 +41141,7 @@ internal static partial class F_31
             int l5 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 == 0)) goto L7;
             i0 = *(int*)(M + (uint)11216120);
             F_16.F3716(m, i0, 8520297);
@@ -32870,6 +41269,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6826(PythonModule m, int l0)
     {
         unchecked
@@ -32980,6 +41380,7 @@ internal static partial class F_31
             int l6 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l4 = 11484432;
             l6 = (l0 + 52);
             L1:;
@@ -33362,6 +41763,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6834(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33493,6 +41895,7 @@ internal static partial class F_31
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             long j1 = 0L, j2 = 0L, j3 = 0L, j4 = 0L, j5 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l15 = (i0 - 16);
             m.G0 = l15;
@@ -34235,6 +42638,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6839(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -34251,6 +42655,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6840(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -34261,6 +42666,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6841(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -34271,6 +42677,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6842(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -34281,6 +42688,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6843(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -34313,6 +42721,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6845(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34390,6 +42799,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6847(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -34411,6 +42821,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6848(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -34427,6 +42838,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6849(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34447,6 +42859,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6850(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34460,6 +42873,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6851(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34560,6 +42974,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6854(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34621,6 +43036,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6856(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34633,6 +43049,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6857(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34676,6 +43093,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6859(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34690,6 +43108,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6860(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -34700,6 +43119,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6861(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -34714,6 +43134,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6862(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -34724,6 +43145,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6863(PythonModule m)
     {
         unchecked
@@ -34741,6 +43163,7 @@ internal static partial class F_31
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_5.F1694(m, l0);
             l3 = i0;
             i0 = *(int*)(M + (uint)l3);
@@ -35067,6 +43490,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6866(PythonModule m, int l0)
     {
         unchecked
@@ -35473,6 +43897,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6873(PythonModule m, int l0)
     {
         unchecked
@@ -35703,6 +44128,7 @@ internal static partial class F_31
             int l6 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = (l0 + 12);
             i0 = *(int*)(M + (uint)l1);
             l2 = i0;
@@ -35760,6 +44186,7 @@ internal static partial class F_31
             int l6 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 12));
             l4 = i0;
             l5 = ((l4 << 3) - 8);
@@ -35824,6 +44251,7 @@ internal static partial class F_31
             int l13 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l4 = (l0 + 12);
             l6 = (l0 + 20);
             l7 = (l0 + 16);
@@ -36059,6 +44487,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6879(PythonModule m, int l0)
     {
         unchecked
@@ -36069,6 +44498,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6880(PythonModule m, int l0)
     {
         unchecked
@@ -36114,6 +44544,7 @@ internal static partial class F_31
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             F_16.F3829(m, l0);
@@ -36359,6 +44790,7 @@ internal static partial class F_31
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -36682,6 +45114,7 @@ internal static partial class F_31
         {
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l2 = 0;
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
@@ -36750,6 +45183,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6887(PythonModule m, int l0)
     {
         unchecked
@@ -36761,6 +45195,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6888(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -37042,6 +45477,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6892(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -37128,6 +45564,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6894(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -37301,6 +45738,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6898(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -37311,6 +45749,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6899(PythonModule m, int l0)
     {
         unchecked
@@ -37584,6 +46023,7 @@ internal static partial class F_31
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             F_16.F3829(m, l0);
@@ -37689,6 +46129,7 @@ internal static partial class F_31
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -37752,6 +46193,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6908(PythonModule m, int l0)
     {
         unchecked
@@ -37766,6 +46208,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6909(PythonModule m, int l0)
     {
         unchecked
@@ -37920,6 +46363,7 @@ internal static partial class F_31
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -37948,6 +46392,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6913(PythonModule m, int l0)
     {
         unchecked
@@ -38733,6 +47178,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6923(PythonModule m, int l0)
     {
         unchecked
@@ -39883,6 +48329,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6936(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -39904,6 +48351,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6937(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -40125,6 +48573,7 @@ internal static partial class F_31
             int l17 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l4 = i0;
             i0 = *(int*)(M + (uint)(l4 + 712));
@@ -40812,6 +49261,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6947(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -40822,6 +49272,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6948(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -40832,6 +49283,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6949(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -40842,6 +49294,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6950(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -40941,6 +49394,7 @@ internal static partial class F_31
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             F_16.F3829(m, l0);
@@ -40967,6 +49421,7 @@ internal static partial class F_31
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l2 = (l0 + 8);
             i0 = *(int*)(M + (uint)l2);
             l1 = i0;
@@ -41157,6 +49612,7 @@ internal static partial class F_31
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -41265,6 +49721,7 @@ internal static partial class F_31
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 16);
             m.G0 = l7;
@@ -41543,6 +50000,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6957(PythonModule m, int l0)
     {
         unchecked
@@ -42033,6 +50491,7 @@ internal static partial class F_31
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 128);
             m.G0 = l4;
@@ -42424,6 +50883,7 @@ internal static partial class F_31
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l1 = i0;
@@ -42460,6 +50920,7 @@ internal static partial class F_31
             int l4 = 0;
             int i0 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 48);
             m.G0 = l2;
@@ -42497,6 +50958,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6969(PythonModule m, int l0)
     {
         unchecked
@@ -42522,6 +50984,7 @@ internal static partial class F_31
             int l5 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l1 + 8));
             i4 = *(int*)(M + (uint)(l0 + 72));
             i4 = *(int*)(M + (uint)(i4 + 36));
@@ -42618,6 +51081,7 @@ internal static partial class F_31
             int l5 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_31.F6969(m, l0);
             if (!(i0 == 0)) goto L1;
             return 0;
@@ -42834,6 +51298,7 @@ internal static partial class F_31
             int l29 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l9 = (i0 - 16);
             m.G0 = l9;
@@ -43279,6 +51744,7 @@ internal static partial class F_31
             int l7 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 32);
             m.G0 = l5;
@@ -43577,6 +52043,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6978(PythonModule m)
     {
         unchecked
@@ -43587,6 +52054,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F6979(PythonModule m, int l0)
     {
         unchecked
@@ -43603,6 +52071,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6980(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44531,6 +53000,7 @@ internal static partial class F_31
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6989(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44807,6 +53277,7 @@ internal static partial class F_31
 
 internal static partial class F_32
 {
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6993(PythonModule m)
     {
         unchecked
@@ -44817,6 +53288,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6994(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45612,6 +54084,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F6999(PythonModule m)
     {
         unchecked
@@ -45622,6 +54095,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7000(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45866,6 +54340,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7002(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45880,6 +54355,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7003(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45910,6 +54386,7 @@ internal static partial class F_32
             int l16 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L2:;
             if (!(l3 <= 0)) goto L4;
             return 0;
@@ -46418,6 +54895,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7006(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -46446,6 +54924,7 @@ internal static partial class F_32
             int l19 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l9 = (i0 - 16);
             m.G0 = l9;
@@ -46779,6 +55258,7 @@ internal static partial class F_32
             int l2 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = *(int*)(M + (uint)(i0 + 4));
             l1 = i0;
@@ -46800,6 +55280,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7009(PythonModule m, int l0)
     {
         unchecked
@@ -46869,6 +55350,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7011(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -46879,6 +55361,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7012(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -46889,6 +55372,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7013(PythonModule m, int l0)
     {
         unchecked
@@ -47014,6 +55498,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7018(PythonModule m, int l0)
     {
         unchecked
@@ -47024,6 +55509,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7019(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -47133,6 +55619,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7023(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47143,6 +55630,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7024(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -47151,6 +55639,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7025(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47286,6 +55775,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7028(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47444,6 +55934,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7030(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47511,6 +56002,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7032(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47696,6 +56188,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7035(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47706,6 +56199,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7036(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47720,6 +56214,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7037(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47730,6 +56225,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7038(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -47743,6 +56239,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7039(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -47756,6 +56253,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7040(PythonModule m)
     {
         unchecked
@@ -47766,6 +56264,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7041(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -50017,6 +58516,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7054(PythonModule m)
     {
         unchecked
@@ -50027,6 +58527,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7055(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -50856,6 +59357,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7063(PythonModule m)
     {
         unchecked
@@ -50866,6 +59368,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7064(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -51390,6 +59893,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7070(PythonModule m)
     {
         unchecked
@@ -51407,6 +59911,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_5.F1694(m, l0);
             l3 = i0;
             i0 = *(int*)(M + (uint)(l3 + 16));
@@ -51541,6 +60046,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7073(PythonModule m, int l0)
     {
         unchecked
@@ -51559,6 +60065,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_1.F570(m, l1, 8575088);
             if (!(i0 == 0)) goto L1;
             i0 = *(int*)(M + (uint)11216040);
@@ -51662,6 +60169,7 @@ internal static partial class F_32
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
@@ -51680,6 +60188,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7077(PythonModule m, int l0)
     {
         unchecked
@@ -51701,6 +60210,7 @@ internal static partial class F_32
             int l7 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -51854,6 +60364,7 @@ internal static partial class F_32
             int l13 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i7 = 0, i8 = 0, i9 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 32);
             m.G0 = l6;
@@ -52001,6 +60512,7 @@ internal static partial class F_32
             int l9 = 0;
             int i0 = 0, i1 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 112);
             m.G0 = l4;
@@ -52327,6 +60839,7 @@ internal static partial class F_32
             int l12 = 0;
             int i0 = 0, i1 = 0, i7 = 0, i8 = 0, i9 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 48);
             m.G0 = l6;
@@ -52652,6 +61165,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l3 = i0;
             F_16.F3829(m, l0);
@@ -52700,6 +61214,7 @@ internal static partial class F_32
         {
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 20));
             l0 = i0;
             if (!((((l0 == 0) ? 1 : 0) | (((l0 != 0) ? 1 : 0) & (((uint)l0 < (uint)4) ? 1 : 0))) == 0)) goto L2;
@@ -52713,6 +61228,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7089(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -52721,6 +61237,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7090(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -52731,6 +61248,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7091(PythonModule m, int l0)
     {
         unchecked
@@ -53075,6 +61593,7 @@ internal static partial class F_32
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l1 = (i0 - 16);
             m.G0 = l1;
@@ -53185,6 +61704,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l2 = i0;
             F_16.F3829(m, l0);
@@ -53214,6 +61734,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7100(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -53370,6 +61891,7 @@ internal static partial class F_32
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L1:;
             i0 = *(int*)(M + (uint)l1);
             l2 = i0;
@@ -53571,6 +62093,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l2 = i0;
             i0 = *(int*)(M + (uint)(l2 + 32));
@@ -53587,6 +62110,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7107(PythonModule m, int l0)
     {
         unchecked
@@ -53596,6 +62120,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7108(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -53606,6 +62131,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7109(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -53616,6 +62142,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7110(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -53870,6 +62397,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7112(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -53929,6 +62457,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7114(PythonModule m, int l0)
     {
         unchecked
@@ -53938,6 +62467,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7115(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -53948,6 +62478,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7116(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -54152,6 +62683,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7121(PythonModule m)
     {
         unchecked
@@ -54171,6 +62703,7 @@ internal static partial class F_32
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -54316,6 +62849,7 @@ internal static partial class F_32
             double d0 = 0d, d1 = 0d;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -61418,6 +69952,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -61486,6 +70021,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -61543,6 +70079,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -61592,6 +70129,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -61648,6 +70186,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -61710,6 +70249,7 @@ internal static partial class F_32
             int l8 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 320);
             m.G0 = l2;
@@ -61925,6 +70465,7 @@ internal static partial class F_32
             int i0 = 0, i1 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 32);
             m.G0 = l5;
@@ -62933,6 +71474,7 @@ internal static partial class F_32
             int l27 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l14 = (i0 - 1104);
             m.G0 = l14;
@@ -63620,6 +72162,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7142(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -63684,6 +72227,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7144(PythonModule m, int l0)
     {
         unchecked
@@ -63955,6 +72499,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7152(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -63986,6 +72531,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7154(PythonModule m)
     {
         unchecked
@@ -64003,6 +72549,7 @@ internal static partial class F_32
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_5.F1694(m, l0);
             l3 = i0;
             i0 = *(int*)(M + (uint)l3);
@@ -64104,6 +72651,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7157(PythonModule m, int l0)
     {
         unchecked
@@ -65081,6 +73629,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7170(PythonModule m)
     {
         unchecked
@@ -65143,6 +73692,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7172(PythonModule m, int l0)
     {
         unchecked
@@ -65390,6 +73940,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7177(PythonModule m)
     {
         unchecked
@@ -65433,6 +73984,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7179(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -66344,6 +74896,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7190(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -66842,6 +75395,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7194(PythonModule m, int l0)
     {
         unchecked
@@ -66853,12 +75407,14 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7195(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_1.F572(m, l0, 8604161);
             i0 = *(int*)(M + (uint)i0);
             l0 = i0;
@@ -66940,6 +75496,7 @@ internal static partial class F_32
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_5.F1807(m, l0);
             if (i0 < 0) goto L0;
             i0 = *(int*)(M + (uint)(l0 + 4));
@@ -67246,6 +75803,7 @@ internal static partial class F_32
             int i0 = 0, i2 = 0;
             long j0 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -67446,6 +76004,7 @@ internal static partial class F_32
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7206(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -67468,6 +76027,7 @@ internal static partial class F_32
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = 11253016;
             l2 = (l0 + 8);
             i0 = *(int*)(M + (uint)l2);
@@ -67615,6 +76175,7 @@ internal static partial class F_33
             int i0 = 0, i1 = 0, i2 = 0;
             long j0 = 0L, j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -67741,6 +76302,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7212(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67765,6 +76327,7 @@ internal static partial class F_33
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 32);
             m.G0 = l2;
@@ -68023,6 +76586,7 @@ internal static partial class F_33
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = (l1 + 12);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l2 = i0;
@@ -68146,6 +76710,7 @@ internal static partial class F_33
             int i0 = 0, i1 = 0;
             long j0 = 0L, j2 = 0L, j3 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l11 = (((l4 != 0) ? 1 : 0) | ((l6 > 0L) ? 1 : 0));
             L3:;
             if (l11 == 0) goto L6;
@@ -68301,6 +76866,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7222(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68341,6 +76907,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7224(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68372,6 +76939,7 @@ internal static partial class F_33
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_3.F1294(m, l1);
             l1 = i0;
             if (l1 != (-1)) goto L0;
@@ -68531,6 +77099,7 @@ internal static partial class F_33
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l5 = (l1 + 12);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l2 = i0;
@@ -68590,6 +77159,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7230(PythonModule m)
     {
         unchecked
@@ -68681,12 +77251,14 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7233(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i3 = *(int*)(M + (uint)11244404);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, l1, l2); }
             if (!(i0 < 0)) goto L1;
@@ -68697,6 +77269,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7234(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68715,6 +77288,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7235(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68725,12 +77299,14 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7236(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i3 = *(int*)(M + (uint)11241860);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, l1, l2); }
             if (!(i0 < 0)) goto L1;
@@ -68741,6 +77317,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7237(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68759,6 +77336,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7238(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68807,6 +77385,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7240(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68819,6 +77398,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7241(PythonModule m)
     {
         unchecked
@@ -69081,12 +77661,14 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7244(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int l3 = 0;
             int i0 = 0;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l1); }
             l3 = i0;
             i0 = F_16.F3717(m);
@@ -69143,6 +77725,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7246(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -70005,6 +78588,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7259(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -70565,6 +79149,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7267(PythonModule m, int l0)
     {
         unchecked
@@ -70872,6 +79457,7 @@ internal static partial class F_33
             int l37 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l13 = (i0 + (-64));
             m.G0 = l13;
@@ -71571,6 +80157,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7274(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -72434,6 +81021,7 @@ internal static partial class F_33
             int l15 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 != 1)) goto L2;
             i0 = ((l8 != 0) ? (l8 + 4) : 0);
             l11 = i0;
@@ -72913,6 +81501,7 @@ internal static partial class F_33
             int l15 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l10 = (i0 - 16);
             m.G0 = l10;
@@ -73365,6 +81954,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7296(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73378,6 +81968,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7297(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73412,6 +82003,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7299(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73425,6 +82017,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7300(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73440,6 +82033,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7301(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73453,6 +82047,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7302(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73468,6 +82063,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7303(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73481,6 +82077,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7304(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73542,6 +82139,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7306(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73557,6 +82155,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7307(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73572,6 +82171,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7308(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73604,6 +82204,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7310(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73614,6 +82215,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7311(PythonModule m, int l0)
     {
         unchecked
@@ -73651,6 +82253,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7313(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -73782,6 +82385,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7318(PythonModule m)
     {
         unchecked
@@ -73792,12 +82396,14 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7319(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_33.F7320(m, l0);
             i0 = *(int*)(M + (uint)i0);
             l0 = i0;
@@ -73828,6 +82434,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7321(PythonModule m, int l0)
     {
         unchecked
@@ -73839,6 +82446,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7322(PythonModule m, int l0)
     {
         unchecked
@@ -74429,6 +83037,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7324(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -74444,6 +83053,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7325(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -74462,6 +83072,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7326(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -74477,6 +83088,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7327(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -74609,6 +83221,7 @@ internal static partial class F_33
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -74745,6 +83358,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7333(PythonModule m, int l0)
     {
         unchecked
@@ -75115,6 +83729,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7342(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -75453,6 +84068,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7349(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -75920,6 +84536,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7354(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -76158,6 +84775,7 @@ internal static partial class F_33
             int l9 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 32);
             m.G0 = l0;
@@ -76346,6 +84964,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7363(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -77077,6 +85696,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7367(PythonModule m, int l0)
     {
         unchecked
@@ -77093,6 +85713,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7368(PythonModule m, int l0)
     {
         unchecked
@@ -77109,6 +85730,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7369(PythonModule m, int l0)
     {
         unchecked
@@ -77448,6 +86070,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7377(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -77459,6 +86082,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7378(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -77479,6 +86103,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7379(PythonModule m, int l0)
     {
         unchecked
@@ -77503,6 +86128,7 @@ internal static partial class F_33
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_1.F535(m, 11263320);
             l0 = i0;
             if (!(l0 == 0)) goto L1;
@@ -77520,6 +86146,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7381(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -77530,6 +86157,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7382(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -77726,6 +86354,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7386(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -78405,6 +87034,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7393(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -78422,6 +87052,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7394(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -78478,6 +87109,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7397(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -78540,6 +87172,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7400(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -78747,6 +87380,7 @@ internal static partial class F_33
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 16);
             m.G0 = l0;
@@ -78906,6 +87540,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7408(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -78940,6 +87575,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7410(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -79122,6 +87758,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7415(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -79136,6 +87773,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7416(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -79148,6 +87786,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7417(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -79164,6 +87803,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7418(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -79195,6 +87835,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7420(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -79306,6 +87947,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7423(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -79322,6 +87964,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7424(PythonModule m, int l0)
     {
         unchecked
@@ -79497,6 +88140,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7429(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -79557,6 +88201,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7431(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -80009,6 +88654,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7440(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -80245,6 +88891,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7445(PythonModule m, int l0)
     {
         unchecked
@@ -81468,6 +90115,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7473(PythonModule m, int l0)
     {
         unchecked
@@ -81475,6 +90123,7 @@ internal static partial class F_33
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = (l0 + 20);
             i0 = *(int*)(M + (uint)l1);
             if (!(i0 != 0)) goto L1;
@@ -81488,6 +90137,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7474(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -81495,6 +90145,7 @@ internal static partial class F_33
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -81509,6 +90160,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7475(PythonModule m, int l0)
     {
         unchecked
@@ -81533,6 +90185,7 @@ internal static partial class F_33
             double d2 = 0d;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_5.F1682(m, 11500816, 1013);
             l0 = i0;
             if (!(l0 == 0)) goto L1;
@@ -82181,6 +90834,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7477(PythonModule m, int l0)
     {
         unchecked
@@ -82203,6 +90857,7 @@ internal static partial class F_33
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 8));
             F_0.F116(m, i0);
@@ -82335,6 +90990,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7481(PythonModule m, int l0)
     {
         unchecked
@@ -82442,6 +91098,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7484(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82452,6 +91109,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7485(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82462,6 +91120,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7486(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82853,6 +91512,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7491(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -83463,6 +92123,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7501(PythonModule m, int l0)
     {
         unchecked
@@ -83476,6 +92137,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7502(PythonModule m, int l0)
     {
         unchecked
@@ -83492,6 +92154,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7503(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -83528,6 +92191,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7505(PythonModule m, int l0)
     {
         unchecked
@@ -83545,6 +92209,7 @@ internal static partial class F_33
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7506(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -83942,6 +92607,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7514(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -84038,6 +92704,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7517(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -84552,6 +93219,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7527(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -84561,6 +93229,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7528(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -84685,6 +93354,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7533(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -84900,6 +93570,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7538(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -85512,6 +94183,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7549(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -85548,6 +94220,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7551(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -85884,6 +94557,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7555(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -85897,6 +94571,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7556(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -85921,6 +94596,7 @@ internal static partial class F_34
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 16);
             m.G0 = l0;
@@ -86049,6 +94725,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7560(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -86084,6 +94761,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7562(PythonModule m, int l0)
     {
         unchecked
@@ -86092,6 +94770,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7563(PythonModule m, int l0)
     {
         unchecked
@@ -86131,6 +94810,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7565(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -86141,6 +94821,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7566(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -86151,6 +94832,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7567(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -86178,6 +94860,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = (l0 + 8);
             i0 = *(int*)(M + (uint)l1);
             l2 = i0;
@@ -86205,6 +94888,7 @@ internal static partial class F_34
             int l3 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -86234,12 +94918,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7570(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i3 = *(int*)(M + (uint)11241868);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, l1, l2); }
             l0 = i0;
@@ -86279,6 +94965,7 @@ internal static partial class F_34
             int i0 = 0, i1 = 0, i2 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -86312,6 +94999,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7573(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -86322,6 +95010,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7574(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -86555,6 +95244,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7581(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -86672,12 +95362,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7585(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -86686,6 +95378,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7586(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -86700,6 +95393,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7587(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -86715,6 +95409,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7588(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -86919,6 +95614,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7591(PythonModule m, int l0)
     {
         unchecked
@@ -87163,6 +95859,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7595(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87173,6 +95870,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7596(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87183,6 +95881,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7597(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87264,6 +95963,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7599(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87411,6 +96111,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7603(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87423,6 +96124,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7604(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -87455,6 +96157,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7606(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -87570,6 +96273,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7611(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -87584,6 +96288,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7612(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87656,6 +96361,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7614(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -87673,6 +96379,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7615(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -87711,12 +96418,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7617(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i3 = *(int*)(M + (uint)(l0 + 4));
             i3 = F_6.F2325(m, i3, 48);
             i3 = F_6.F2325(m, i3, 60);
@@ -87810,12 +96519,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7619(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i3 = *(int*)(M + (uint)11263072);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, l1, l2); }
             return i0;
@@ -87833,6 +96544,7 @@ internal static partial class F_34
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i1 = F_33.F7351(m, l1);
             l3 = i1;
             i2 = *(int*)(M + (uint)(l0 + 152));
@@ -87877,6 +96589,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7621(PythonModule m, int l0)
     {
         unchecked
@@ -87935,6 +96648,7 @@ internal static partial class F_34
             int l6 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_6.F2316(m, l0);
             l4 = i0;
             if (!(l4 == 0)) goto L2;
@@ -88034,6 +96748,7 @@ internal static partial class F_34
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             i0 = F_34.F7624(m, l0);
@@ -88486,6 +97201,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7632(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -89055,12 +97771,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7645(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -89114,6 +97832,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             i0 = *(int*)(M + (uint)(l0 + 8));
@@ -89162,6 +97881,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7649(PythonModule m, int l0)
     {
         unchecked
@@ -89591,6 +98311,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7658(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -89609,6 +98330,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7659(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91153,6 +99875,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7685(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -91170,6 +99893,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7686(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91180,6 +99904,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7687(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91244,6 +99969,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7690(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91306,6 +100032,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7693(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91316,6 +100043,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7694(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91326,6 +100054,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7695(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91336,6 +100065,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7696(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91397,6 +100127,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7699(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91407,6 +100138,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7700(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91417,6 +100149,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7701(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91427,6 +100160,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7702(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91488,6 +100222,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7705(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91498,6 +100233,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7706(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91508,6 +100244,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7707(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -91565,6 +100302,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7709(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91575,6 +100313,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7710(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91585,6 +100324,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7711(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91595,6 +100335,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7712(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -91605,6 +100346,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7713(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91615,6 +100357,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7714(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91625,6 +100368,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7715(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91781,6 +100525,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7720(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91791,6 +100536,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7721(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91801,6 +100547,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7722(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -92380,6 +101127,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7729(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -92444,6 +101192,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7732(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -92493,6 +101242,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7734(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -92503,6 +101253,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7735(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -92513,6 +101264,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7736(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -92523,6 +101275,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7737(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -92540,6 +101293,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 32);
             m.G0 = l0;
@@ -92575,6 +101329,7 @@ internal static partial class F_34
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 32);
             m.G0 = l0;
@@ -92615,6 +101370,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i8 = 0, i9 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 + (-64));
             m.G0 = l0;
@@ -92657,6 +101413,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0, i10 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i8 = 0, i9 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 80);
             m.G0 = l0;
@@ -92702,6 +101459,7 @@ internal static partial class F_34
             int l3 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 + (-64));
             m.G0 = l0;
@@ -92756,6 +101514,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 32);
             m.G0 = l0;
@@ -92790,6 +101549,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i5 = 0, i6 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 48);
             m.G0 = l0;
@@ -92826,6 +101586,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i5 = 0, i6 = 0, i7 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 48);
             m.G0 = l0;
@@ -92894,6 +101655,7 @@ internal static partial class F_34
             int l5 = 0;
             int i0 = 0, i2 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i4 = *(int*)(M + (uint)11611640);
             l0 = i4;
             i4 = *(int*)(M + (uint)(l0 + 12));
@@ -92995,6 +101757,7 @@ internal static partial class F_34
             int l5 = 0;
             int i0 = 0, i2 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i4 = *(int*)(M + (uint)11611640);
             l0 = i4;
             i4 = *(int*)(M + (uint)(l0 + 12));
@@ -93110,6 +101873,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7751(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -93121,6 +101885,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7752(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -93139,6 +101904,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7753(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -93155,6 +101921,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7754(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -93227,12 +101994,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7757(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             i2 = *(int*)(M + (uint)(l0 + 16));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_); ((delegate*<object, int, int, void>)ce.Fn)(ce.Instance, i0, l1); }
@@ -93240,12 +102009,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7758(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_34.F7771(m);
             if (!(i0 != 0)) goto L1;
             i0 = 0;
@@ -93259,12 +102030,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7759(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_34.F7771(m);
             if (!(i0 != 0)) goto L1;
             i0 = 0;
@@ -93278,12 +102051,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7760(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_34.F7771(m);
             if (!(i0 != 0)) goto L1;
             i0 = 0;
@@ -93357,6 +102132,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7762(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -93598,6 +102374,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7764(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -93668,6 +102445,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7766(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -93921,6 +102699,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7770(PythonModule m, int l0)
     {
         unchecked
@@ -93958,12 +102737,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F7772(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             *(int*)(M + (uint)(l0 + 40)) = l1;
             *(int*)(M + (uint)(l0 + 44)) = l0;
             i0 = *(int*)(M + (uint)l0);
@@ -93979,6 +102760,7 @@ internal static partial class F_34
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             *(int*)(M + (uint)(l0 + 36)) = l2;
             *(int*)(M + (uint)(l0 + 32)) = l1;
             *(int*)(M + (uint)(l0 + 44)) = l0;
@@ -93995,6 +102777,7 @@ internal static partial class F_34
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             *(int*)(M + (uint)(l0 + 28)) = l2;
             *(int*)(M + (uint)(l0 + 24)) = l1;
             *(int*)(M + (uint)(l0 + 44)) = l0;
@@ -94005,12 +102788,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7775(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             *(int*)(M + (uint)(l0 + 20)) = l1;
             *(int*)(M + (uint)(l0 + 44)) = l0;
             i0 = *(int*)(M + (uint)l0);
@@ -94104,6 +102889,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7778(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -94215,6 +103001,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7780(PythonModule m, int l0)
     {
         unchecked
@@ -94459,6 +103246,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7787(PythonModule m, int l0)
     {
         unchecked
@@ -94731,6 +103519,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7794(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -94741,6 +103530,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7795(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -94753,6 +103543,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7796(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -94802,6 +103593,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7798(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -94812,6 +103604,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7799(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -95353,6 +104146,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7812(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -95481,6 +104275,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7814(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -95493,6 +104288,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7815(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -95503,6 +104299,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7816(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -95521,6 +104318,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7817(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -95762,6 +104560,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7824(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96821,6 +105620,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7843(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97241,6 +106041,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7853(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97252,6 +106053,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7854(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97263,6 +106065,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7855(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97274,6 +106077,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7856(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -98098,6 +106902,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7875(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -98109,6 +106914,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7876(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -98120,6 +106926,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7877(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -98291,6 +107098,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7881(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -98688,6 +107496,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7889(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -98898,6 +107707,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7894(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99150,6 +107960,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7899(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99160,6 +107971,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7900(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99170,6 +107982,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7901(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99255,6 +108068,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7905(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99300,6 +108114,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7907(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99530,6 +108345,7 @@ internal static partial class F_34
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l1 = i0;
@@ -99555,6 +108371,7 @@ internal static partial class F_34
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_1.F438(m, 8399675);
             l2 = i0;
             if (!(l2 == 0)) goto L1;
@@ -99781,6 +108598,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7929(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99792,6 +108610,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7930(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99803,6 +108622,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7931(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99814,6 +108634,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7932(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99825,6 +108646,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7933(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99836,6 +108658,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7934(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99847,6 +108670,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7935(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99858,6 +108682,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7936(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99869,6 +108694,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7937(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99880,6 +108706,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7938(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99891,6 +108718,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7939(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99902,6 +108730,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7940(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99913,6 +108742,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7941(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99924,6 +108754,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7942(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99935,6 +108766,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7943(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99946,6 +108778,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7944(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99957,6 +108790,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7945(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99968,6 +108802,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7946(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99979,6 +108814,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7947(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -99990,6 +108826,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7948(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100001,6 +108838,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7949(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100012,6 +108850,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7950(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100023,6 +108862,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7951(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100034,6 +108874,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7952(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100045,6 +108886,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7953(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100056,6 +108898,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7954(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100067,6 +108910,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7955(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100078,6 +108922,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7956(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100155,6 +109000,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7959(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100199,6 +109045,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7961(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100412,6 +109259,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7964(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100521,6 +109369,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7967(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100796,6 +109645,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7976(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100806,6 +109656,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7977(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100869,6 +109720,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7980(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100884,6 +109736,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7981(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100898,6 +109751,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7982(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100912,6 +109766,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7983(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -100926,6 +109781,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7984(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101094,6 +109950,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7989(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101249,6 +110106,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7993(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101288,6 +110146,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F7995(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101486,6 +110345,7 @@ internal static partial class F_34
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             F_16.F3829(m, l0);
@@ -101530,12 +110390,14 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8001(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i1 = *(int*)(M + (uint)(l0 + 4));
             i1 = *(int*)(M + (uint)(i1 + 16));
             i0 = *(int*)(M + (uint)(l0 + i1));
@@ -101731,6 +110593,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8007(PythonModule m, int l0)
     {
         unchecked
@@ -101769,6 +110632,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8009(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101828,6 +110692,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8011(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101838,6 +110703,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8012(PythonModule m, long l0)
     {
         unchecked
@@ -101850,6 +110716,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8013(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101860,6 +110727,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8014(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101870,6 +110738,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8015(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102252,6 +111121,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8024(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102267,6 +111137,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8025(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102397,6 +111268,7 @@ internal static partial class F_34
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8029(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102738,6 +111610,7 @@ internal static partial class F_34
 
 internal static partial class F_35
 {
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8038(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102747,6 +111620,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8039(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102767,6 +111641,7 @@ internal static partial class F_35
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             if (!(i0 == 0)) goto L3;
             i0 = F_5.F1854(m, l0);
@@ -102792,6 +111667,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F8041(PythonModule m, int l0)
     {
         unchecked
@@ -102799,6 +111675,7 @@ internal static partial class F_35
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l1 = i0;
             if (!(l1 != 0)) goto L1;
@@ -102906,6 +111783,7 @@ internal static partial class F_35
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -102934,6 +111812,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8044(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103023,6 +111902,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8047(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103033,6 +111913,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8048(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103043,6 +111924,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8049(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103053,6 +111935,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8050(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103222,6 +112105,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8053(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103232,6 +112116,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8054(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103242,6 +112127,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8055(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103252,6 +112138,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8056(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103262,6 +112149,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8057(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103272,6 +112160,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8058(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103282,6 +112171,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8059(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103292,6 +112182,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8060(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103302,6 +112193,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8061(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103655,6 +112547,7 @@ internal static partial class F_35
             int l11 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 16);
             m.G0 = l0;
@@ -103994,6 +112887,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8070(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104011,6 +112905,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8071(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104028,6 +112923,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8072(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104045,6 +112941,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8073(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104221,6 +113118,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8078(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104248,6 +113146,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8080(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104265,6 +113164,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8081(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104282,6 +113182,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8082(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104507,6 +113408,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8088(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104517,6 +113419,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8089(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104598,6 +113501,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8091(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104641,6 +113545,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8093(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104659,6 +113564,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8094(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104696,6 +113602,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8096(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104733,6 +113640,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8098(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104891,6 +113799,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8102(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105012,6 +113921,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8104(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105023,6 +113933,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8105(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105034,6 +113945,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8106(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105045,6 +113957,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8107(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105467,6 +114380,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8116(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105481,6 +114395,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8117(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105493,6 +114408,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8118(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105503,6 +114419,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8119(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105940,6 +114857,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8128(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105950,6 +114868,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8129(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106031,6 +114950,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8131(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106042,6 +114962,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8132(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106053,6 +114974,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8133(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106064,6 +114986,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8134(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106076,6 +114999,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8135(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106086,6 +115010,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8136(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106231,6 +115156,7 @@ internal static partial class F_35
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 16);
             m.G0 = l0;
@@ -106450,6 +115376,7 @@ internal static partial class F_35
             int l6 = 0;
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 32);
             m.G0 = l0;
@@ -106538,6 +115465,7 @@ internal static partial class F_35
             int l5 = 0;
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l0 = (i0 - 32);
             m.G0 = l0;
@@ -106783,6 +115711,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8149(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106794,6 +115723,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8150(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106840,6 +115770,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8152(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106850,6 +115781,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8153(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106897,6 +115829,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8155(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107067,6 +116000,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8160(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107082,6 +116016,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8161(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107155,6 +116090,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8164(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107566,6 +116502,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8173(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107580,6 +116517,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8174(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107590,6 +116528,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8175(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107676,6 +116615,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8179(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107691,6 +116631,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8180(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107703,6 +116644,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8181(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107713,6 +116655,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8182(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107724,6 +116667,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8183(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -107740,6 +116684,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8184(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108237,6 +117182,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8194(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108248,6 +117194,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8195(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108259,6 +117206,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8196(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108572,6 +117520,7 @@ internal static partial class F_35
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = 0;
             i0 = *(int*)(M + (uint)11608240);
             l0 = i0;
@@ -108684,6 +117633,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8204(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108702,6 +117652,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8205(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108720,6 +117671,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8206(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108738,6 +117690,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8207(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108782,6 +117735,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8209(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108821,6 +117775,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8211(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108831,6 +117786,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8212(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108843,6 +117799,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8213(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108903,6 +117860,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8216(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108913,6 +117871,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8217(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108925,6 +117884,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8218(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109009,6 +117969,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F8220(PythonModule m, int l0)
     {
         unchecked
@@ -109206,6 +118167,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8225(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -109228,6 +118190,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8226(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109288,6 +118251,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8228(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109300,6 +118264,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8229(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109362,6 +118327,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F8232(PythonModule m, int l0)
     {
         unchecked
@@ -109407,6 +118373,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8234(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109417,6 +118384,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8235(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109429,6 +118397,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8236(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109442,6 +118411,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8237(PythonModule m, int l0)
     {
         unchecked
@@ -109481,6 +118451,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8239(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109565,6 +118536,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8242(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -110045,6 +119017,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8254(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -110061,6 +119034,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8255(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -110074,6 +119048,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8256(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -110516,6 +119491,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8267(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -110998,6 +119974,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8271(PythonModule m, int l0)
     {
         unchecked
@@ -111643,6 +120620,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8277(PythonModule m, int l0)
     {
         unchecked
@@ -111670,6 +120648,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8279(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111745,6 +120724,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8282(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111785,6 +120765,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8284(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111846,6 +120827,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8286(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111867,6 +120849,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8287(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111888,6 +120871,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8288(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111953,6 +120937,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8290(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111976,6 +120961,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8291(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111999,6 +120985,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8292(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -112020,6 +121007,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8293(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -112088,6 +121076,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8296(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -112462,6 +121451,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8306(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -112491,6 +121481,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8308(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -112816,6 +121807,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8318(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113180,6 +122172,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8325(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113195,6 +122188,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8326(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113207,6 +122201,7 @@ internal static partial class F_35
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8327(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -119195,6 +128190,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8342(PythonModule m, int l0)
     {
         unchecked
@@ -119298,6 +128294,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F8345(PythonModule m, int l0)
     {
         unchecked
@@ -119512,6 +128509,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8352(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -119934,6 +128932,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8363(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120008,6 +129007,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8366(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120154,6 +129154,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8371(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120248,6 +129249,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8374(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120342,6 +129344,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8377(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120381,6 +129384,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8379(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120420,6 +129424,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8381(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120459,6 +129464,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8383(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120498,6 +129504,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8385(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120751,6 +129758,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8393(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -121952,12 +130960,14 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8418(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = F_6.F2325(m, l0, 47);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -121968,6 +130978,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8419(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -121978,6 +130989,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8420(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -121988,12 +131000,14 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8421(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = F_6.F2325(m, l0, 47);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l1 = i0;
@@ -122406,6 +131420,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8430(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -122418,6 +131433,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8431(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -122430,6 +131446,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8432(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -122655,6 +131672,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8438(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -122696,6 +131714,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8440(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -123635,6 +132654,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8445(PythonModule m, int l0)
     {
         unchecked
@@ -125267,6 +134287,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static double F8462(PythonModule m, int l0)
     {
         unchecked
@@ -125795,6 +134816,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8468(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -125805,6 +134827,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8469(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -126001,6 +135024,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8473(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -126011,6 +135035,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8474(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -126109,6 +135134,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8477(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -126173,6 +135199,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8479(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -126411,6 +135438,7 @@ internal static partial class F_36
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F8484(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -126559,13533 +135587,6 @@ internal static partial class F_36
             F_0.F116(m, l5);
             m.G0 = (l4 + 32);
             return l6;
-        }
-    }
-
-    internal static int F8488(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!((((l1 == 0) ? 1 : 0) | ((l2 <= 0) ? 1 : 0)) == 0)) goto L3;
-            l0 = l1;
-            if (l3 == 0) goto L1;
-            L3:;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528224, 1, 1, 0, 1, (l4 + 12));
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            L1:;
-            i0 = *(int*)(M + (uint)l0);
-            l0 = i0;
-            if (!(l2 >= 2)) goto L6;
-            i0 = F_6.F2237(m, (l1 + 4), (l2 - 1));
-            goto L4;
-            L6:;
-            i0 = F_6.F2231(m, 0);
-            L4:;
-            l5 = i0;
-            if (!(l5 == 0)) goto L8;
-            l5 = 0;
-            goto L0;
-            L8:;
-            *(int*)(M + (uint)l4 + 4UL) = l5;
-            *(int*)(M + (uint)l4) = l0;
-            i0 = F_36.F8437(m, 2, l4);
-            l6 = i0;
-            L0:;
-            F_0.F116(m, l5);
-            m.G0 = (l4 + 16);
-            return l6;
-        }
-    }
-
-    internal static int F8489(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 32);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l6 = i0;
-            if (!((((l1 == 0) ? 1 : 0) | ((l2 <= 0) ? 1 : 0)) == 0)) goto L5;
-            l0 = l1;
-            if (l3 == 0) goto L3;
-            L5:;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528300, 1, 1, 0, 1, (l4 + 24));
-            l0 = i0;
-            if (l0 == 0) goto L2;
-            L3:;
-            i0 = *(int*)(M + (uint)l0);
-            l7 = i0;
-            l3 = 0;
-            i1 = ((l2 > 0) ? 1 : l2);
-            if (!((l6 + i1) != 1)) goto L7;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_5.F1822(m, i0);
-            l3 = i0;
-            if (l3 < 0) goto L2;
-            L7:;
-            if (!(l2 >= 2)) goto L10;
-            i0 = F_6.F2237(m, (l1 + 4), (l2 - 1));
-            goto L8;
-            L10:;
-            i0 = F_6.F2231(m, 0);
-            L8:;
-            l5 = i0;
-            if (!(l5 == 0)) goto L12;
-            l5 = 0;
-            goto L2;
-            L12:;
-            *(int*)(M + (uint)l4 + 4UL) = l5;
-            *(int*)(M + (uint)l4) = l7;
-            i1 = ((l3 != 0) ? 11206960 : 11206976);
-            *(int*)(M + (uint)l4 + 8UL) = i1;
-            i0 = F_36.F8437(m, 3, l4);
-            l8 = i0;
-            L2:;
-            F_0.F116(m, l5);
-            m.G0 = (l4 + 32);
-            return l8;
-        }
-    }
-
-    internal static int F8490(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 32);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l7 = i0;
-            if (!((((l1 == 0) ? 1 : 0) | ((l2 <= 0) ? 1 : 0)) == 0)) goto L5;
-            l0 = l1;
-            if (l3 == 0) goto L3;
-            L5:;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528380, 1, 1, 0, 1, (l4 + 20));
-            l0 = i0;
-            if (l0 == 0) goto L2;
-            L3:;
-            i0 = ((l2 > 0) ? 1 : l2);
-            l5 = ((i0 + l7) - 1);
-            if (!(l5 == 0)) goto L10;
-            l3 = 11206976;
-            goto L8;
-            L10:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l3 = i0;
-            if (!(l3 == 0)) goto L12;
-            l3 = 11206976;
-            goto L7;
-            L12:;
-            if (l5 != 1) goto L7;
-            L8:;
-            i0 = 11206976;
-            goto L6;
-            L7:;
-            i0 = *(int*)(M + (uint)(l0 + 8));
-            L6:;
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l0 = i0;
-            if (!(l2 >= 2)) goto L15;
-            i0 = F_6.F2237(m, (l1 + 4), (l2 - 1));
-            goto L13;
-            L15:;
-            i0 = F_6.F2231(m, 0);
-            L13:;
-            l5 = i0;
-            if (!(l5 == 0)) goto L17;
-            l6 = 0;
-            l5 = 0;
-            goto L2;
-            L17:;
-            *(int*)(M + (uint)l4 + 12UL) = l6;
-            *(int*)(M + (uint)l4 + 8UL) = l3;
-            *(int*)(M + (uint)l4 + 4UL) = l5;
-            *(int*)(M + (uint)l4) = l0;
-            i0 = F_36.F8437(m, 4, l4);
-            l6 = i0;
-            L2:;
-            F_0.F116(m, l5);
-            m.G0 = (l4 + 32);
-            return l6;
-        }
-    }
-
-    internal static int F8491(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l6 = ((i0 == 0) ? 1 : 0);
-            if (!((((l1 == 0) ? 1 : 0) | ((l2 < 0) ? 1 : 0)) == 0)) goto L5;
-            l0 = l1;
-            if (l3 == 0) goto L3;
-            L5:;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528452, 0, 0, 0, 1, (l4 + 12));
-            l0 = i0;
-            if (l0 == 0) goto L2;
-            L3:;
-            l3 = 11206976;
-            if (!(l6 == 0)) goto L7;
-            i0 = *(int*)(M + (uint)l0);
-            l3 = i0;
-            L7:;
-            i0 = F_6.F2237(m, l1, l2);
-            l5 = i0;
-            if (!(l5 == 0)) goto L9;
-            l5 = 0;
-            goto L2;
-            L9:;
-            *(int*)(M + (uint)l4 + 4UL) = l3;
-            *(int*)(M + (uint)l4) = l5;
-            i0 = F_36.F8437(m, 2, l4);
-            l7 = i0;
-            L2:;
-            F_0.F116(m, l5);
-            m.G0 = (l4 + 16);
-            return l7;
-        }
-    }
-
-    internal static int F8492(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 32);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            i0 = (i0 - 1);
-            goto L0;
-            L1:;
-            i0 = (-1);
-            L0:;
-            l5 = i0;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528532, 0, 0, 1, 1, (l4 + 20));
-            l3 = i0;
-            if (!(l3 == 0)) goto L4;
-            l3 = 0;
-            goto L2;
-            L4:;
-            if (!(l5 == 0)) goto L9;
-            l6 = 11206976;
-            goto L7;
-            L9:;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            l6 = i0;
-            if (!(l6 == 0)) goto L11;
-            l6 = 11206976;
-            goto L6;
-            L11:;
-            if (l5 != 1) goto L6;
-            L7:;
-            i0 = 11206976;
-            goto L5;
-            L6:;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            L5:;
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l7 = i0;
-            l3 = 0;
-            i0 = F_6.F2237(m, l1, l2);
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            *(int*)(M + (uint)l4 + 12UL) = l5;
-            *(int*)(M + (uint)l4 + 8UL) = l6;
-            *(int*)(M + (uint)l4 + 4UL) = l7;
-            *(int*)(M + (uint)l4) = l1;
-            i0 = F_36.F8437(m, 4, l4);
-            l3 = i0;
-            l0 = l1;
-            L2:;
-            F_0.F116(m, l0);
-            m.G0 = (l4 + 32);
-            return l3;
-        }
-    }
-
-    internal static int F8493(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_6.F2237(m, l1, l2);
-            return i0;
-        }
-    }
-
-    internal static int F8494(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_17.F3861(m, 8393248, l2, 2, 2147483647);
-            if (!(i0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i0 = *(int*)(M + (uint)l1);
-            i1 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_36.F8495(m, i0, i1, (l1 + 8), (l2 - 2));
-            return i0;
-        }
-    }
-
-    internal static int F8495(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i0 = F_6.F2237(m, l2, l3);
-            l3 = i0;
-            if (!(l3 == 0)) goto L2;
-            l2 = 0;
-            goto L0;
-            L2:;
-            *(int*)(M + (uint)l4 + 4UL) = l1;
-            *(int*)(M + (uint)l4) = l0;
-            *(int*)(M + (uint)l4 + 8UL) = l3;
-            i0 = F_36.F8437(m, 3, l4);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l3);
-            L0:;
-            m.G0 = (l4 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8496(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_17.F3861(m, 8393296, l2, 1, 2147483647);
-            if (!(i0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            i0 = l3;
-            if (!(l2 >= 2)) goto L3;
-            i1 = *(int*)(M + (uint)(l1 + 4));
-            goto L2;
-            L3:;
-            i1 = 11206976;
-            L2:;
-            i3 = ((l2 > 2) ? 8 : 0);
-            l0 = (l2 - 2);
-            i2 = (l1 + i3);
-            i3 = ((l0 > 0) ? l0 : 0);
-            i0 = F_36.F8495(m, i0, i1, i2, i3);
-            return i0;
-        }
-    }
-
-    internal static int F8497(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!((((l1 == 0) ? 1 : 0) | ((l2 < 2) ? 1 : 0)) == 0)) goto L3;
-            l0 = l1;
-            if (l3 == 0) goto L1;
-            L3:;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528604, 2, 2, 0, 1, (l4 + 8));
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            L1:;
-            i0 = *(int*)(M + (uint)l0);
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i3 = ((l2 > 2) ? 8 : 0);
-            l0 = (l2 - 2);
-            i2 = (l1 + i3);
-            i3 = ((l0 > 0) ? l0 : 0);
-            i0 = F_36.F8495(m, i0, i1, i2, i3);
-            l5 = i0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l5;
-        }
-    }
-
-    internal static int F8498(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            L1:;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 < 2) ? 1 : 0)) | l3) != 0)) goto L4;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528688, 2, 2, 0, 1, l4);
-            if (i0 == 0) goto L2;
-            L4:;
-            i0 = 11253016;
-            i1 = 0;
-            if (!(l2 >= 3)) goto L7;
-            i2 = F_6.F2237(m, (l1 + 8), (l2 - 2));
-            goto L5;
-            L7:;
-            i2 = F_6.F2231(m, 0);
-            L5:;
-            l0 = i2;
-            i0 = ((l0 != 0) ? i0 : i1);
-            l5 = i0;
-            L2:;
-            F_0.F116(m, l0);
-            m.G0 = (l4 + 16);
-            return l5;
-        }
-    }
-
-    internal static int F8499(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            L1:;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 <= 0) ? 1 : 0)) | l3) != 0)) goto L4;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528764, 1, 1, 0, 1, (l4 + 8));
-            if (i0 == 0) goto L2;
-            L4:;
-            i0 = 11253016;
-            i1 = 0;
-            if (!(l2 >= 2)) goto L7;
-            i2 = F_6.F2237(m, (l1 + 4), (l2 - 1));
-            goto L5;
-            L7:;
-            i2 = F_6.F2231(m, 0);
-            L5:;
-            l0 = i2;
-            i0 = ((l0 != 0) ? i0 : i1);
-            l5 = i0;
-            L2:;
-            F_0.F116(m, l0);
-            m.G0 = (l4 + 16);
-            return l5;
-        }
-    }
-
-    internal static int F8500(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_6.F2237(m, l1, l2);
-            l0 = i0;
-            F_0.F116(m, l0);
-            i0 = ((l0 != 0) ? 11253016 : 0);
-            return i0;
-        }
-    }
-
-    internal static int F8501(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 32);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 28UL) = 0;
-            *(int*)(M + (uint)l0) = 8579264;
-            *(int*)(M + (uint)l0 + 8UL) = 8579264;
-            *(int*)(M + (uint)l0 + 24UL) = 0;
-            *(int*)(M + (uint)l0 + 4UL) = (l0 + 28);
-            *(int*)(M + (uint)l0 + 12UL) = (l0 + 24);
-            i0 = F_16.F3844(m, l1, l2, 8541786, l0);
-            if (!(i0 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)l0 + 28UL);
-            F_5.F2024(m, i0);
-            i0 = *(int*)(M + (uint)l0 + 24UL);
-            F_5.F2024(m, i0);
-            l3 = 11253016;
-            L1:;
-            m.G0 = (l0 + 32);
-            return l3;
-        }
-    }
-
-    internal static int F8502(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 32);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l6 = i0;
-            if (!((((l1 == 0) ? 1 : 0) | ((l2 <= 0) ? 1 : 0)) == 0)) goto L6;
-            l0 = l1;
-            if (l3 == 0) goto L4;
-            L6:;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11528840, 1, 1, 0, 1, (l4 + 24));
-            l0 = i0;
-            if (l0 == 0) goto L3;
-            L4:;
-            i0 = *(int*)(M + (uint)l0);
-            l3 = i0;
-            i1 = ((l2 > 0) ? 1 : l2);
-            if (!((l6 + i1) != 1)) goto L8;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_5.F1822(m, i0);
-            l7 = i0;
-            if (l7 < 0) goto L3;
-            L8:;
-            if (!(l2 >= 2)) goto L11;
-            i0 = F_6.F2237(m, (l1 + 4), (l2 - 1));
-            goto L9;
-            L11:;
-            i0 = F_6.F2231(m, 0);
-            L9:;
-            l5 = i0;
-            if (!(l5 == 0)) goto L13;
-            l5 = 0;
-            goto L3;
-            L13:;
-            if (l3 == 0) goto L2;
-            *(int*)(M + (uint)l4 + 4UL) = l5;
-            *(int*)(M + (uint)l4) = l3;
-            i1 = ((l7 != 0) ? 11206960 : 11206976);
-            *(int*)(M + (uint)l4 + 8UL) = i1;
-            i0 = F_36.F8437(m, 3, l4);
-            l8 = i0;
-            L3:;
-            F_0.F116(m, l5);
-            m.G0 = (l4 + 32);
-            return l8;
-            L2:;
-            F_41.F9921(m, 8602693, 8577772, 1328, 8492943);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8503(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10089(m, l1, l2, l3, 8622221, 11528912);
-            return i0;
-        }
-    }
-
-    internal static int F8504(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10089(m, l1, l2, l3, 8620189, 11528984);
-            return i0;
-        }
-    }
-
-    internal static int F8505(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10090(m, l1, l2, l3, 8622202, 11529056);
-            return i0;
-        }
-    }
-
-    internal static int F8506(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10090(m, l1, l2, l3, 8620170, 11529128);
-            return i0;
-        }
-    }
-
-    internal static int F8507(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10091(m, l1, l2, l3, 12, 1, 11529200, 8654702);
-            return i0;
-        }
-    }
-
-    internal static int F8508(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!((uint)(l2 - 1) <= (uint)1)) goto L2;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8653358, 1);
-            if (i0 != 0) goto L0;
-            L2:;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 2) ? 1 : 0)) | l3) != 0)) goto L4;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11529276, 2, 2, 0, 0, (l4 + 8));
-            if (i0 == 0) goto L0;
-            L4:;
-            l0 = 11253016;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8509(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10092(m, l1, l2, l3, 16, 3, 11529360, 8653200, 2, 1);
-            return i0;
-        }
-    }
-
-    internal static int F8510(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            L1:;
-            if (!(l2 == 2)) goto L4;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8653846, 1);
-            if (i0 != 0) goto L2;
-            L4:;
-            if (!(((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((uint)(l2 - 1) < (uint)2) ? 1 : 0)) == 0)) goto L6;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11529436, 1, 2, 0, 0, (l4 + 8));
-            if (i0 == 0) goto L2;
-            L6:;
-            l0 = 11253016;
-            L2:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8511(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10091(m, l1, l2, l3, 8, 2, 11529512, 8653988);
-            return i0;
-        }
-    }
-
-    internal static int F8512(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!((l2 & (-2)) == 2)) goto L2;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8653036, 1);
-            if (i0 != 0) goto L0;
-            L2:;
-            i2 = F_16.F3859(m, l1, l2, 0, l3, 11529596, 3, 3, 1, 0, l0);
-            i0 = ((i2 != 0) ? 11253016 : 0);
-            l4 = i0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8513(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10091(m, l1, l2, l3, 4, 3, 11529676, 8653708);
-            return i0;
-        }
-    }
-
-    internal static int F8514(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!((uint)(l2 - 3) <= (uint)1)) goto L2;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8652558, 1);
-            if (i0 != 0) goto L0;
-            L2:;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 4) ? 1 : 0)) | l3) != 0)) goto L4;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11529760, 4, 4, 0, 0, l4);
-            if (i0 == 0) goto L0;
-            L4:;
-            l0 = 11253016;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8515(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10092(m, l1, l2, l3, 32, 4, 11529848, 8652393, 1, 3);
-            return i0;
-        }
-    }
-
-    internal static int F8516(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 48);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 36UL) = 11253016;
-            *(int*)(M + (uint)l0 + 32UL) = 8698573;
-            if (!((l2 & (-2)) == 2)) goto L2;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8652714, 1);
-            if (i0 != 0) goto L0;
-            L2:;
-            *(int*)(M + (uint)(l0 + 16)) = (l0 + 28);
-            *(int*)(M + (uint)l0 + 12UL) = (l0 + 32);
-            *(int*)(M + (uint)l0 + 8UL) = (l0 + 36);
-            *(int*)(M + (uint)l0 + 4UL) = (l0 + 40);
-            *(int*)(M + (uint)l0) = (l0 + 44);
-            i2 = F_16.F3854(m, l1, l2, l3, 11529932, l0);
-            i0 = ((i2 != 0) ? 11253016 : 0);
-            l4 = i0;
-            L0:;
-            m.G0 = (l0 + 48);
-            return l4;
-        }
-    }
-
-    internal static int F8517(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10092(m, l1, l2, l3, 32, 7, 11530032, 8652095, 5, 2);
-            return i0;
-        }
-    }
-
-    internal static int F8518(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10093(m, l1, l2, l3, 8651707, 1, 8, 2, 11530104);
-            return i0;
-        }
-    }
-
-    internal static int F8519(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10093(m, l1, l2, l3, 8651280, 2, 4, 3, 11530180);
-            return i0;
-        }
-    }
-
-    internal static int F8520(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            L1:;
-            if (((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((uint)(l2 - 1) < (uint)2) ? 1 : 0)) != 0) goto L3;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11530252, 1, 2, 0, 0, (l4 + 8));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            if (l3 == 0) goto L3;
-            i0 = F_33.F7351(m, l3);
-            if ((((i0 == 0) ? 1 : 0) | ((l2 > 1) ? 1 : 0)) != 0) goto L3;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            if (i0 == 0) goto L3;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8651580, 1);
-            if (i0 != 0) goto L2;
-            L3:;
-            l0 = 11253016;
-            L2:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8521(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            L1:;
-            if (((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((uint)(l2 - 1) < (uint)3) ? 1 : 0)) != 0) goto L3;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11530328, 1, 3, 0, 0, (l4 + 4));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            if (l3 == 0) goto L3;
-            i0 = F_33.F7351(m, l3);
-            if (i0 == 0) goto L3;
-            if (!(l2 <= 1)) goto L7;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            if (i0 == 0) goto L5;
-            goto L4;
-            L7:;
-            if (l2 != 2) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            if (i0 == 0) goto L3;
-            L4:;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8651135, 1);
-            if (i0 != 0) goto L2;
-            L3:;
-            l0 = 11253016;
-            L2:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8522(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            L1:;
-            if (((((l1 == 0) ? 1 : 0) | (((uint)l2 > (uint)3) ? 1 : 0)) | l3) == 0) goto L3;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11530408, 0, 3, 0, 0, (l4 + 4));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            if (l3 == 0) goto L3;
-            i0 = F_33.F7351(m, l3);
-            if (i0 == 0) goto L3;
-            if (!(l2 <= 0)) goto L9;
-            i0 = *(int*)(M + (uint)l1);
-            if (i0 == 0) goto L7;
-            goto L4;
-            L9:;
-            if (l2 != 1) goto L6;
-            L7:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            if (i0 == 0) goto L5;
-            goto L4;
-            L6:;
-            if ((uint)l2 > (uint)2) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            if (i0 == 0) goto L3;
-            L4:;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8651425, 1);
-            if (i0 != 0) goto L2;
-            L3:;
-            l0 = 11253016;
-            L2:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8523(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = F_33.F7351(m, l3);
-            L1:;
-            if (((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((l2 & (-2)) == 2) ? 1 : 0)) != 0) goto L3;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11530484, 2, 3, 0, 0, (l4 + 4));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            if (l3 == 0) goto L3;
-            i0 = F_33.F7351(m, l3);
-            if (i0 == 0) goto L3;
-            if (!(l2 >= 2)) goto L5;
-            if (l2 != 2) goto L3;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            if (i0 == 0) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8650683, 1);
-            if (i0 != 0) goto L2;
-            L3:;
-            l0 = 11253016;
-            L2:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8524(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 48);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 36UL) = 11253016;
-            *(int*)(M + (uint)l0 + 32UL) = 8698573;
-            *(int*)(M + (uint)(l0 + 16)) = (l0 + 28);
-            *(int*)(M + (uint)l0) = (l0 + 44);
-            *(int*)(M + (uint)l0 + 4UL) = (l0 + 40);
-            *(int*)(M + (uint)l0 + 8UL) = (l0 + 36);
-            *(int*)(M + (uint)l0 + 12UL) = (l0 + 32);
-            i0 = F_16.F3854(m, l1, l2, l3, 11530564, l0);
-            if (i0 == 0) goto L0;
-            if (l3 == 0) goto L1;
-            i0 = F_33.F7351(m, l3);
-            if (i0 == 0) goto L1;
-            if (!(l2 >= 2)) goto L3;
-            if (l2 != 2) goto L1;
-            i0 = F_0.F270(m, l3, 11334136);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8650835, 1);
-            if (i0 != 0) goto L0;
-            L1:;
-            l4 = 11253016;
-            L0:;
-            m.G0 = (l0 + 48);
-            return l4;
-        }
-    }
-
-    internal static int F8525(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 32);
-            m.G0 = l4;
-            if (((((l1 == 0) ? 1 : 0) | ((l2 != 8) ? 1 : 0)) | l3) == 0) goto L1;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11530660, 8, 8, 0, 0, l4);
-            if (i0 == 0) goto L0;
-            if (l2 > 6) goto L1;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8649802, 1);
-            if (i0 != 0) goto L0;
-            L1:;
-            l0 = 11253016;
-            L0:;
-            m.G0 = (l4 + 32);
-            return l0;
-        }
-    }
-
-    internal static int F8526(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 32);
-            m.G0 = l4;
-            if (!((uint)(l2 - 5) <= (uint)1)) goto L2;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8653502, 1);
-            if (i0 != 0) goto L0;
-            L2:;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11530752, 6, 6, 1, 0, l4);
-            if (i0 == 0) goto L0;
-            if (!(l2 <= 2)) goto L4;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8650163, 1);
-            if (i0 != 0) goto L0;
-            L4:;
-            l0 = 11253016;
-            L0:;
-            m.G0 = (l4 + 32);
-            return l0;
-        }
-    }
-
-    internal static int F8527(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 16) == 0)) goto L1;
-            F_41.F9921(m, 8664858, 8503814, 234, 8589130);
-            throw W.Unreachable();
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            return ((i0 >>> 5) & 1);
-        }
-    }
-
-    internal static int F8528(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l3 == 0)) goto L2;
-            if (l4 == 0) goto L0;
-            i0 = F_33.F7351(m, l4);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8421257);
-            return 0;
-            L0:;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L4;
-            *(int*)(M + (uint)l1) = (l0 + 1);
-            L4:;
-            return l1;
-        }
-    }
-
-    internal static int F8529(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(((((l2 == 0) ? 1 : 0) | ((l3 != 1) ? 1 : 0)) | l4) != 0)) goto L2;
-            i0 = F_16.F3859(m, l2, l3, 0, l4, 11531244, 1, 1, 0, 0, (l0 + 12));
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            L2:;
-            i1 = *(int*)(M + (uint)l2);
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            *(int*)(M + (uint)l0) = l1;
-            i0 = F_6.F2236(m, 2, l0);
-            l5 = i0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l5;
-        }
-    }
-
-    internal static int F8530(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(((((l2 == 0) ? 1 : 0) | ((l3 < 0) ? 1 : 0)) | l4) != 0)) goto L2;
-            i0 = F_16.F3859(m, l2, l3, 0, l4, 11531288, 0, 0, 0, 1, (l0 + 12));
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = F_6.F2237(m, l2, l3);
-            l5 = i0;
-            if (!(l5 == 0)) goto L4;
-            l5 = 0;
-            goto L0;
-            L4:;
-            *(int*)(M + (uint)l0 + 4UL) = l5;
-            *(int*)(M + (uint)l0) = l1;
-            i0 = F_6.F2236(m, 2, l0);
-            l6 = i0;
-            L0:;
-            F_0.F116(m, l5);
-            m.G0 = (l0 + 16);
-            return l6;
-        }
-    }
-
-    internal static int F8531(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 32);
-            m.G0 = l5;
-            if (!((((l2 == 0) ? 1 : 0) | ((l3 < 2) ? 1 : 0)) == 0)) goto L3;
-            l0 = l2;
-            if (l4 == 0) goto L1;
-            L3:;
-            i0 = F_16.F3859(m, l2, l3, 0, l4, 11531332, 2, 2, 0, 1, (l5 + 24));
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l4 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l0 = i0;
-            i0 = F_6.F2237(m, (l2 + 8), (l3 - 2));
-            l6 = i0;
-            if (!(l6 == 0)) goto L5;
-            l6 = 0;
-            goto L0;
-            L5:;
-            *(int*)(M + (uint)l5 + 12UL) = l6;
-            *(int*)(M + (uint)l5 + 8UL) = l4;
-            *(int*)(M + (uint)l5 + 4UL) = l0;
-            *(int*)(M + (uint)l5) = l1;
-            i0 = F_36.F8437(m, 4, l5);
-            l7 = i0;
-            L0:;
-            F_0.F116(m, l6);
-            m.G0 = (l5 + 32);
-            return l7;
-        }
-    }
-
-    internal static int F8532(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            *(int*)(M + (uint)l1) = (l0 + 1);
-            if (l0 == 1073741823) goto L0;
-            *(int*)(M + (uint)l1) = (l0 + 2);
-            L0:;
-            F_0.F116(m, l1);
-            return l1;
-        }
-    }
-
-    internal static int F8533(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i1 = F_33.F7351(m, l1);
-            i0 = F_17.F3861(m, 8494603, i1, 2, 2147483647);
-            if (!(i0 == 0)) goto L3;
-            l0 = 0;
-            goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 20));
-            l3 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            l4 = i0;
-            l0 = 0;
-            i0 = F_6.F2240(m, l1, 2, 2147483647);
-            l1 = i0;
-            if (l1 == 0) goto L1;
-            *(int*)(M + (uint)l2 + 8UL) = l1;
-            *(int*)(M + (uint)l2 + 4UL) = l3;
-            *(int*)(M + (uint)l2) = l4;
-            i0 = F_36.F8437(m, 3, l2);
-            l5 = i0;
-            l0 = l1;
-            L1:;
-            F_0.F116(m, l0);
-            m.G0 = (l2 + 16);
-            return l5;
-            L0:;
-            F_41.F9921(m, 8662180, 8504271, 4180, 8494581);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8534(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i1 = F_33.F7351(m, l1);
-            i0 = F_17.F3861(m, 8494707, i1, 1, 2147483647);
-            if (!(i0 == 0)) goto L4;
-            l0 = 0;
-            goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L1;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            l4 = i0;
-            l3 = 11206976;
-            i0 = F_33.F7351(m, l1);
-            if (!(i0 >= 2)) goto L6;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 20));
-            l3 = i0;
-            L6:;
-            l0 = 0;
-            i0 = F_6.F2240(m, l1, 2, 2147483647);
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            *(int*)(M + (uint)l2 + 8UL) = l1;
-            *(int*)(M + (uint)l2 + 4UL) = l3;
-            *(int*)(M + (uint)l2) = l4;
-            i0 = F_36.F8437(m, 3, l2);
-            l5 = i0;
-            l0 = l1;
-            L2:;
-            F_0.F116(m, l0);
-            m.G0 = (l2 + 16);
-            return l5;
-            L1:;
-            F_41.F9921(m, 8662180, 8504271, 4220, 8494685);
-            throw W.Unreachable();
-            L0:;
-            F_41.F9921(m, 8662180, 8504271, 4224, 8494685);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8535(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 32);
-            m.G0 = l0;
-            i0 = F_33.F7351(m, l1);
-            l5 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l3 = i0;
-            if (!((l2 | ((l5 < 2) ? 1 : 0)) == 0)) goto L4;
-            if ((l3 & 67108864) == 0) goto L0;
-            l4 = (l1 + 16);
-            if (l4 != 0) goto L2;
-            L4:;
-            if ((l3 & 67108864) == 0) goto L0;
-            l3 = 0;
-            i0 = F_16.F3859(m, (l1 + 16), l5, l2, 0, 11531404, 2, 2, 0, 1, (l0 + 24));
-            l4 = i0;
-            if (l4 == 0) goto L1;
-            L2:;
-            i0 = *(int*)(M + (uint)(l4 + 4));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l4);
-            l4 = i0;
-            i0 = F_6.F2240(m, l1, 2, 2147483647);
-            l3 = i0;
-            if (!(l3 == 0)) goto L6;
-            l3 = 0;
-            goto L1;
-            L6:;
-            *(int*)(M + (uint)l0 + 8UL) = l3;
-            *(int*)(M + (uint)l0 + 4UL) = l2;
-            *(int*)(M + (uint)l0) = l4;
-            i0 = F_36.F8437(m, 3, l0);
-            l6 = i0;
-            L1:;
-            F_0.F116(m, l3);
-            m.G0 = (l0 + 32);
-            return l6;
-            L0:;
-            F_41.F9921(m, 8662180, 8504271, 4291, 8494630);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8536(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 4) == 0)) goto L1;
-            F_41.F9921(m, 8662180, 8504271, 4331, 8494534);
-            throw W.Unreachable();
-            L1:;
-            i1 = F_33.F7351(m, l1);
-            i0 = F_6.F2237(m, (l1 + 16), i1);
-            return i0;
-        }
-    }
-
-    internal static int F8537(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i1 = F_33.F7351(m, l1);
-            i0 = F_17.F3861(m, 8494377, i1, 2, 2147483647);
-            if (!(i0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 4) != 0)) goto L3;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            i1 = *(int*)(M + (uint)(l1 + 20));
-            i3 = F_33.F7351(m, l1);
-            i0 = F_36.F8495(m, i0, i1, (l1 + 24), (i3 - 2));
-            return i0;
-            L3:;
-            F_41.F9921(m, 8662180, 8504271, 4365, 8494355);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8538(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i1 = F_33.F7351(m, l1);
-            i0 = F_17.F3861(m, 8494493, i1, 1, 2147483647);
-            if (!(i0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 4) != 0)) goto L5;
-            l0 = (l1 + 16);
-            i0 = *(int*)(M + (uint)l0);
-            l5 = i0;
-            l2 = 11206976;
-            i0 = F_33.F7351(m, l1);
-            if (!(i0 >= 2)) goto L7;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L3;
-            i0 = *(int*)(M + (uint)(l1 + 20));
-            l2 = i0;
-            L7:;
-            i0 = F_33.F7351(m, l1);
-            l4 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l3 = (i0 & 67108864);
-            if (!(l4 >= 3)) goto L10;
-            if (l3 == 0) goto L2;
-            l0 = (l1 + 24);
-            goto L8;
-            L10:;
-            if (l3 == 0) goto L2;
-            L8:;
-            i3 = F_33.F7351(m, l1);
-            i0 = l5;
-            i1 = l2;
-            i2 = l0;
-            if (!((i3 - 2) >= 0)) goto L12;
-            i3 = F_33.F7351(m, l1);
-            i3 = (i3 - 2);
-            goto L11;
-            L12:;
-            i3 = 0;
-            L11:;
-            i0 = F_36.F8495(m, i0, i1, i2, i3);
-            return i0;
-            L5:;
-            F_41.F9921(m, 8662180, 8504271, 4402, 8494471);
-            throw W.Unreachable();
-            L3:;
-            F_41.F9921(m, 8662180, 8504271, 4406, 8494471);
-            throw W.Unreachable();
-            L2:;
-            F_41.F9921(m, 8662180, 8504271, 4408, 8494471);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8539(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 16);
-            m.G0 = l5;
-            i0 = F_33.F7351(m, l1);
-            l4 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l3 = i0;
-            if (!((l2 | ((l4 < 2) ? 1 : 0)) == 0)) goto L5;
-            if ((l3 & 67108864) == 0) goto L0;
-            l0 = (l1 + 16);
-            if (l0 != 0) goto L3;
-            L5:;
-            if ((l3 & 67108864) == 0) goto L0;
-            l3 = 0;
-            i0 = F_16.F3859(m, (l1 + 16), l4, l2, 0, 11531476, 2, 2, 0, 1, (l5 + 8));
-            l0 = i0;
-            if (l0 == 0) goto L2;
-            L3:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l6 = i0;
-            i0 = F_33.F7351(m, l1);
-            l3 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l0 = (i0 & 67108864);
-            if (!(l3 >= 3)) goto L8;
-            if (l0 != 0)
-            {
-                i0 = 24;
-                goto L6;
-            }
-            goto L1;
-            L8:;
-            if (l0 == 0) goto L1;
-            i0 = 16;
-            L6:;
-            l7 = (i0 + l1);
-            i3 = F_33.F7351(m, l1);
-            i0 = l6;
-            i1 = l2;
-            i2 = l7;
-            if (!((i3 - 2) >= 0)) goto L10;
-            i3 = F_33.F7351(m, l1);
-            i3 = (i3 - 2);
-            goto L9;
-            L10:;
-            i3 = 0;
-            L9:;
-            i0 = F_36.F8495(m, i0, i1, i2, i3);
-            l3 = i0;
-            L2:;
-            m.G0 = (l5 + 16);
-            return l3;
-            L1:;
-            F_41.F9921(m, 8662180, 8504271, 4477, 8494410);
-            throw W.Unreachable();
-            L0:;
-            F_41.F9921(m, 8662180, 8504271, 4470, 8494410);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8540(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 16);
-            m.G0 = l5;
-            i0 = F_33.F7351(m, l1);
-            l4 = i0;
-            if (!(l2 != 0)) goto L1;
-            i0 = F_36.F8541(m, l2);
-            L1:;
-            if (!(l4 == 1)) goto L5;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8654126, 1);
-            if (i0 != 0) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l3 = i0;
-            if (!((l2 | (((uint)l4 > (uint)1) ? 1 : 0)) == 0)) goto L8;
-            if ((l3 & 67108864) == 0) goto L2;
-            if (l1 != (-16)) goto L6;
-            L8:;
-            if ((l3 & 67108864) == 0) goto L2;
-            l3 = 0;
-            i0 = F_16.F3859(m, (l1 + 16), l4, l2, 0, 11531860, 0, 1, 0, 0, (l5 + 12));
-            if (i0 == 0) goto L3;
-            L6:;
-            i2 = *(int*)(M + (uint)(l0 + 152));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
-            l3 = i0;
-            L3:;
-            m.G0 = (l5 + 16);
-            return l3;
-            L2:;
-            F_41.F9921(m, 8662180, 8504229, 85, 8395685);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8541(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 32) == 0)) goto L1;
-            F_41.F9921(m, 8664770, 8503633, 55, 8606051);
-            throw W.Unreachable();
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + 8));
-            return i0;
-        }
-    }
-
-    internal static int F8542(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10094(m, l1, l2, l3, 11531788, 8654407);
-            return i0;
-        }
-    }
-
-    internal static int F8543(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            i0 = F_33.F7351(m, l1);
-            l0 = i0;
-            if (!(l2 != 0)) goto L1;
-            i0 = F_36.F8541(m, l2);
-            L1:;
-            if (!(l0 == 1)) goto L6;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8654266, 1);
-            if (i0 != 0) goto L4;
-            L6:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l4 = i0;
-            if (!((l2 | (((uint)l0 > (uint)1) ? 1 : 0)) == 0)) goto L10;
-            if ((l4 & 67108864) == 0) goto L2;
-            if (l1 != (-16)) goto L8;
-            L10:;
-            if ((l4 & 67108864) == 0) goto L7;
-            i0 = F_16.F3859(m, (l1 + 16), l0, l2, 0, 11532244, 0, 1, 0, 0, (l3 + 12));
-            if (i0 == 0) goto L4;
-            L8:;
-            i0 = 0;
-            goto L3;
-            L7:;
-            goto L2;
-            L4:;
-            i0 = (-1);
-            L3:;
-            l5 = i0;
-            m.G0 = (l3 + 16);
-            return l5;
-            L2:;
-            F_41.F9921(m, 8662180, 8504229, 258, 8407683);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8544(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10094(m, l1, l2, l3, 11532172, 8654554);
-            return i0;
-        }
-    }
-
-    internal static int F8545(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 48);
-            m.G0 = l0;
-            i0 = F_33.F7351(m, l1);
-            l3 = i0;
-            *(int*)(M + (uint)l0 + 36UL) = 11253016;
-            *(int*)(M + (uint)l0 + 32UL) = 8698573;
-            if (!((l3 & (-2)) == 2)) goto L2;
-            l3 = (-1);
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8652868, 1);
-            if (i0 != 0) goto L0;
-            L2:;
-            *(int*)(M + (uint)(l0 + 16)) = (l0 + 28);
-            *(int*)(M + (uint)l0 + 12UL) = (l0 + 32);
-            *(int*)(M + (uint)l0 + 8UL) = (l0 + 36);
-            *(int*)(M + (uint)l0 + 4UL) = (l0 + 40);
-            *(int*)(M + (uint)l0) = (l0 + 44);
-            i2 = F_16.F3852(m, l1, l2, 11532536, l0);
-            i0 = ((i2 != 0) ? 0 : (-1));
-            l3 = i0;
-            L0:;
-            m.G0 = (l0 + 48);
-            return l3;
-        }
-    }
-
-    internal static int F8546(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i0 = F_33.F7351(m, l1);
-            l3 = i0;
-            if (!(l2 != 0)) goto L5;
-            i0 = F_36.F8541(m, l2);
-            goto L3;
-            L5:;
-            if ((uint)l3 > (uint)1) goto L3;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L0;
-            if (l1 != (-16)) goto L2;
-            L3:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L0;
-            i0 = F_16.F3859(m, (l1 + 16), l3, l2, 0, 11532816, 0, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L1;
-            if (l2 == 0) goto L2;
-            i0 = F_36.F8541(m, l2);
-            if ((((i0 == 0) ? 1 : 0) | ((l3 > 0) ? 1 : 0)) != 0) goto L2;
-            i0 = *(int*)(M + (uint)l1);
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8651834, 1);
-            if (i0 != 0) goto L1;
-            L2:;
-            i2 = *(int*)(M + (uint)(l0 + 152));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
-            l5 = i0;
-            L1:;
-            m.G0 = (l4 + 16);
-            return l5;
-            L0:;
-            F_41.F9921(m, 8662180, 8504229, 493, 8395751);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8547(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            i0 = F_33.F7351(m, l1);
-            l0 = i0;
-            if (!(l2 != 0)) goto L5;
-            i0 = F_36.F8541(m, l2);
-            goto L3;
-            L5:;
-            if ((uint)l0 > (uint)1) goto L3;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L0;
-            if (l1 != (-16)) goto L2;
-            L3:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 4) == 0) goto L0;
-            l4 = (-1);
-            i0 = F_16.F3859(m, (l1 + 16), l0, l2, 0, 11533096, 0, 1, 0, 0, (l3 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L1;
-            if (l2 == 0) goto L2;
-            i0 = F_36.F8541(m, l2);
-            if ((((i0 == 0) ? 1 : 0) | ((l0 > 0) ? 1 : 0)) != 0) goto L2;
-            i0 = *(int*)(M + (uint)l1);
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8651964, 1);
-            if (i0 != 0) goto L1;
-            L2:;
-            l4 = 0;
-            L1:;
-            m.G0 = (l3 + 16);
-            return l4;
-            L0:;
-            F_41.F9921(m, 8662180, 8504229, 579, 8407730);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8548(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 48);
-            m.G0 = l0;
-            i0 = F_33.F7351(m, l1);
-            l3 = i0;
-            *(int*)(M + (uint)l0 + 36UL) = 11253016;
-            *(int*)(M + (uint)l0 + 32UL) = 8698573;
-            *(int*)(M + (uint)(l0 + 16)) = (l0 + 28);
-            *(int*)(M + (uint)l0) = (l0 + 44);
-            *(int*)(M + (uint)l0 + 4UL) = (l0 + 40);
-            *(int*)(M + (uint)l0 + 8UL) = (l0 + 36);
-            *(int*)(M + (uint)l0 + 12UL) = (l0 + 32);
-            l4 = (-1);
-            i0 = F_16.F3852(m, l1, l2, 11533384, l0);
-            if (i0 == 0) goto L0;
-            if (l2 == 0) goto L1;
-            i0 = F_36.F8541(m, l2);
-            if (i0 == 0) goto L1;
-            if (!(l3 >= 2)) goto L3;
-            if (l3 != 2) goto L1;
-            i0 = F_4.F1472(m, l2, 11334136);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = *(int*)(M + (uint)11216644);
-            i0 = F_9.F3091(m, i0, 8650978, 1);
-            if (i0 != 0) goto L0;
-            L1:;
-            l4 = 0;
-            L0:;
-            m.G0 = (l0 + 48);
-            return l4;
-        }
-    }
-
-    internal static int F8549(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1682(m, 11533428, 3);
-            return i0;
-        }
-    }
-
-    internal static int F8550(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1861(m, 0);
-            return i0;
-        }
-    }
-
-    internal static int F8551(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_3.F1294(m, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L2;
-            l1 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_3.F1287(m, l0);
-            l1 = i0;
-            L0:;
-            return l1;
-        }
-    }
-
-    internal static int F8552(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(l2 != 2)) goto L2;
-            *(int*)(M + (uint)l0) = l2;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8549815, l0);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L7;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L7:;
-            l1 = (l1 + l2);
-            if (!(l1 == (-1))) goto L9;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L9:;
-            i0 = F_3.F1287(m, l1);
-            l2 = i0;
-            goto L0;
-            L3:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8553(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            float l3 = 0f;
-            float l4 = 0f;
-            double d0 = 0d;
-            float f1 = 0f;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(l2 != 2)) goto L2;
-            *(int*)(M + (uint)l0) = l2;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8549856, l0);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            d0 = F_2.F955(m, i0);
-            l3 = W.Demote(d0);
-            f1 = (-1f);
-            if (!(l3 == f1)) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            d0 = F_2.F955(m, i0);
-            l4 = W.Demote(d0);
-            f1 = (-1f);
-            if (!(l4 == f1)) goto L7;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L7:;
-            l3 = (l3 + l4);
-            f1 = (-1f);
-            if (!(l3 == f1)) goto L9;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L9:;
-            i0 = F_2.F949(m, W.Promote(l3));
-            l2 = i0;
-            goto L0;
-            L3:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8554(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            double l3 = 0d;
-            double l4 = 0d;
-            double d0 = 0d, d1 = 0d;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(l2 != 2)) goto L2;
-            *(int*)(M + (uint)l0) = l2;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8549899, l0);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            d0 = F_2.F955(m, i0);
-            l3 = d0;
-            d1 = (-1.0);
-            if (!(l3 == d1)) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            d0 = F_2.F955(m, i0);
-            l4 = d0;
-            d1 = (-1.0);
-            if (!(l4 == d1)) goto L7;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L7:;
-            l3 = (l3 + l4);
-            d1 = (-1.0);
-            if (!(l3 == d1)) goto L9;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L9:;
-            i0 = F_2.F949(m, l3);
-            l2 = i0;
-            goto L0;
-            L3:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8555(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_2.F937(m, l1);
-            l0 = i0;
-            if (!(l0 >= 0)) goto L1;
-            i0 = F_3.F1287(m, l0);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            return i0;
-        }
-    }
-
-    internal static void F8556(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_3.F1219(m, i0);
-            return;
-        }
-    }
-
-    internal static void F8557(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            F_36.F8558(m, (l0 + 5624));
-            return;
-        }
-    }
-
-    internal static void F8558(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l2 = i0;
-            i2 = *(int*)(M + (uint)(l2 + 8));
-            i0 = F_3.F1207(m, l2, 0, i2);
-            l2 = i0;
-            if (!(l2 != 0)) goto L2;
-            l7 = (l2 + 8);
-            l8 = (l2 + 12);
-            L3:;
-            i0 = *(int*)(M + (uint)l7);
-            if (!(i0 <= l5)) goto L5;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L6;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L6;
-            F_5.F1799(m, l2);
-            L6:;
-            F_36.F8556(m, l0);
-            goto L0;
-            L5:;
-            i0 = *(int*)(M + (uint)l8);
-            i0 = *(int*)(M + (uint)(i0 + l6));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            l3 = i0;
-            i1 = *(int*)(M + (uint)(l1 + 20));
-            i2 = *(int*)(M + (uint)(l1 + 24));
-            l1 = i2;
-            i2 = (0 ^ ((l1 ^ 0) & -(((l1 != 11253016)) ? 1 : 0)));
-            i0 = F_1.F551(m, l3, i1, i2);
-            l1 = i0;
-            if (!(l1 == 0)) goto L9;
-            *(int*)(M + (uint)l4) = l3;
-            F_16.F3749(m, 8596962, l4);
-            goto L7;
-            L9:;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            if (l3 > 1073741823) goto L7;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l1) = l3;
-            if (l3 != 0) goto L7;
-            F_5.F1799(m, l1);
-            L7:;
-            l6 = (l6 + 4);
-            l5 = (l5 + 1);
-            goto L3;
-            L2:;
-            F_16.F3749(m, 8432121, 0);
-            L0:;
-            m.G0 = (l4 + 16);
-            return;
-        }
-    }
-
-    internal static int F8559(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1676(m, 11533600);
-            return i0;
-        }
-    }
-
-    internal static int F8560(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            if (!(i0 == 0)) goto L2;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8667061);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            l5 = i0;
-            i0 = F_5.F1844(m, l5);
-            if (!(i0 == 0)) goto L4;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8538643);
-            goto L0;
-            L4:;
-            l0 = 0;
-            i2 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_6.F2240(m, l1, 1, i2);
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            *(int*)(M + (uint)l4) = l5;
-            i1 = ((l2 != 0) ? l2 : 11253016);
-            *(int*)(M + (uint)l4 + 8UL) = i1;
-            *(int*)(M + (uint)l4 + 4UL) = l3;
-            i0 = F_6.F2236(m, 3, l4);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (l2 > 1073741823) goto L5;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 != 0) goto L5;
-            F_5.F1799(m, l3);
-            L5:;
-            if (l1 == 0) goto L0;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = *(int*)(M + (uint)(i0 + 5628));
-            i0 = F_3.F1201(m, i0, 0, l1);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (!(l6 < 0)) goto L7;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l1);
-            goto L0;
-            L7:;
-            if (l2 > 1073741823) goto L8;
-            l0 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L8;
-            F_5.F1799(m, l1);
-            L8:;
-            i0 = *(int*)(M + (uint)l5);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L10;
-            *(int*)(M + (uint)l5) = (l0 + 1);
-            L10:;
-            l0 = l5;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8561(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            F_36.F8556(m, (i0 + 5624));
-            return 11253016;
-        }
-    }
-
-    internal static int F8562(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = *(int*)(M + (uint)(i0 + 5628));
-            l5 = i0;
-            l6 = (l5 + 8);
-            i0 = *(int*)(M + (uint)l6);
-            l0 = i0;
-            l7 = (l5 + 12);
-            L0:;
-            l3 = (l0 - 1);
-            if (!(l3 < 0)) goto L2;
-            return 11253016;
-            L2:;
-            i0 = *(int*)(M + (uint)l7);
-            i0 = *(int*)(M + (uint)(i0 + (l3 << 2)));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L4;
-            *(int*)(M + (uint)l2) = (l0 + 1);
-            L4:;
-            i1 = *(int*)(M + (uint)(l2 + 16));
-            i0 = F_5.F1818(m, l1, i1, 2);
-            l0 = i0;
-            if (!(l0 < 0)) goto L10;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L5;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L8;
-            goto L5;
-            L10:;
-            if (l0 != 1) goto L7;
-            i0 = *(int*)(M + (uint)l6);
-            l0 = (i0 - 1);
-            i0 = (l3 ^ ((l0 ^ l3) & -(((l0 < l3)) ? 1 : 0)));
-            l0 = i0;
-            l4 = (l0 << 2);
-            L11:;
-            if (l0 < 0) goto L7;
-            i1 = *(int*)(M + (uint)l7);
-            i1 = *(int*)(M + (uint)(i1 + l4));
-            if (!(l2 == i1)) goto L13;
-            i0 = F_3.F1210(m, l5, l0, (l0 + 1), 0);
-            if (i0 >= 0) goto L6;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L5;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L5;
-            goto L12;
-            L13:;
-            l4 = (l4 - 4);
-            l0 = (l0 - 1);
-            goto L11;
-            L12:;
-            L8:;
-            F_5.F1799(m, l2);
-            return 0;
-            L7:;
-            l0 = l3;
-            L6:;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (l3 > 1073741823) goto L14;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l2) = l3;
-            if (l3 != 0) goto L14;
-            F_5.F1799(m, l2);
-            L14:;
-            i1 = *(int*)(M + (uint)l6);
-            l3 = i1;
-            i0 = (l3 ^ ((l0 ^ l3) & -(((l0 < l3)) ? 1 : 0)));
-            l0 = i0;
-            goto L0;
-            L5:;
-            return 0;
-        }
-    }
-
-    internal static int F8563(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            F_36.F8558(m, (i0 + 5624));
-            return 11253016;
-        }
-    }
-
-    internal static int F8564(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = *(int*)(M + (uint)(i0 + 5628));
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = F_3.F1287(m, i0);
-            return i0;
-        }
-    }
-
-    internal static int F8565(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1676(m, 11533784);
-            return i0;
-        }
-    }
-
-    internal static void F8566(PythonModule m)
-    {
-        unchecked
-        {
-            int l0 = 0;
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11293364);
-            if (!(i0 != 0)) goto L1;
-            F_36.F8567(m);
-            i0 = *(int*)(M + (uint)11293364);
-            F_22.F4889(m, i0);
-            i0 = *(int*)(M + (uint)11293364);
-            F_22.F4887(m, i0);
-            *(int*)(M + (uint)11293364) = 0;
-            L1:;
-            i0 = *(int*)(M + (uint)11293368);
-            l0 = i0;
-            if (!(l0 != 0)) goto L3;
-            F_22.F4887(m, l0);
-            *(int*)(M + (uint)11293368) = 0;
-            L3:;
-            i0 = *(int*)(M + (uint)11293376);
-            if (i0 == 0) goto L4;
-            l0 = 0;
-            L5:;
-            i0 = *(int*)(M + (uint)11293376);
-            l1 = i0;
-            if (!(l0 == 65)) goto L7;
-            F_5.F2024(m, l1);
-            *(int*)(M + (uint)11293376) = 0;
-            goto L4;
-            L7:;
-            l3 = (l1 + l2);
-            i0 = *(int*)(M + (uint)l3);
-            if (!(i0 == 0)) goto L10;
-            i0 = 0;
-            goto L8;
-            L10:;
-            *(int*)(M + (uint)l3) = 0;
-            i1 = *(int*)(M + (uint)(l3 + 20));
-            i0 = F_18.F4285(m, l0, i1);
-            l5 = (l3 + 4);
-            i0 = *(int*)(M + (uint)l5);
-            l4 = i0;
-            if (l4 == 0) goto L11;
-            *(int*)(M + (uint)l5) = 0;
-            i0 = *(int*)(M + (uint)l4);
-            l5 = i0;
-            if (l5 > 1073741823) goto L11;
-            l5 = (l5 - 1);
-            *(int*)(M + (uint)l4) = l5;
-            if (l5 != 0) goto L11;
-            F_5.F1799(m, l4);
-            L11:;
-            *(int*)(M + (uint)(l3 + 8)) = (-1);
-            i0 = 1;
-            L8:;
-            l2 = (l2 + 28);
-            l0 = (l0 + 1);
-            goto L5;
-            L4:;
-            F_36.F8569(m);
-            return;
-        }
-    }
-
-    internal static void F8567(PythonModule m)
-    {
-        unchecked
-        {
-            int l0 = 0;
-            int l1 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11293364);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            F_22.F4889(m, l0);
-            i0 = *(int*)(M + (uint)11293368);
-            i0 = F_22.F4890(m, i0, 1);
-            i0 = *(int*)(M + (uint)11293368);
-            F_22.F4889(m, i0);
-            i0 = *(int*)(M + (uint)11293364);
-            i0 = F_22.F4890(m, i0, 1);
-            i0 = *(int*)(M + (uint)11293328);
-            l0 = i0;
-            if (l0 == 0) goto L1;
-            *(int*)(M + (uint)11293328) = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L1;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L1;
-            F_5.F1799(m, l0);
-            L1:;
-            i0 = *(int*)(M + (uint)11293356);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            F_5.F2024(m, l0);
-            *(int*)(M + (uint)11293356) = 0;
-            L0:;
-            return;
-        }
-    }
-
-    internal static int F8568(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)l0);
-            if (!(i0 == 0)) goto L1;
-            return 0;
-            L1:;
-            *(int*)(M + (uint)l0) = 0;
-            i1 = *(int*)(M + (uint)(l0 + 20));
-            i0 = F_18.F4285(m, l1, i1);
-            l2 = (l0 + 4);
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            *(int*)(M + (uint)l2) = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L2;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L2;
-            F_5.F1799(m, l1);
-            L2:;
-            *(int*)(M + (uint)(l0 + 8)) = (-1);
-            return 1;
-        }
-    }
-
-    internal static void F8569(PythonModule m)
-    {
-        unchecked
-        {
-            int l0 = 0;
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11293304);
-            if (i0 == 0) goto L0;
-            *(int*)(M + (uint)11293304) = 0;
-            L1:;
-            if (l0 == 100) goto L0;
-            l2 = (l0 + 11534128);
-            l3 = (l2 + 4);
-            i0 = *(int*)(M + (uint)l3);
-            if (!(i0 != 0)) goto L3;
-            *(int*)(M + (uint)l3) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            i1 = *(int*)(M + (uint)(l2 + 12));
-            i0 = F_18.F4285(m, i0, i1);
-            L3:;
-            l0 = (l0 + 20);
-            goto L1;
-            L0:;
-            i0 = *(int*)(M + (uint)11293308);
-            l0 = i0;
-            if (l0 == 0) goto L4;
-            *(int*)(M + (uint)11293308) = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L4;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L4;
-            F_5.F1799(m, l0);
-            L4:;
-            return;
-        }
-    }
-
-    internal static void F8570(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            l1 = (l0 + 4);
-            i0 = *(int*)(M + (uint)l1);
-            if (!(i0 != 0)) goto L1;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l0);
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            i0 = F_18.F4285(m, i0, i1);
-            L1:;
-            return;
-        }
-    }
-
-    internal static int F8571(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 32);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 28UL) = 0;
-            *(int*)(M + (uint)l0 + 24UL) = 1;
-            *(int*)(M + (uint)l0 + 20UL) = 1;
-            l4 = (l0 + 28);
-            *(int*)(M + (uint)l0) = l4;
-            *(int*)(M + (uint)l0 + 4UL) = (l0 + 24);
-            *(int*)(M + (uint)l0 + 8UL) = (l0 + 20);
-            i0 = F_16.F3849(m, l1, l2, 8538456, 11534112, l0);
-            if (i0 == 0) goto L0;
-            i0 = F_36.F8572(m, l4);
-            l1 = i0;
-            if (l1 < 0) goto L0;
-            i0 = F_36.F8573(m);
-            l2 = i0;
-            if (!(l2 == 0)) goto L2;
-            i0 = *(int*)(M + (uint)l0 + 28UL);
-            F_0.F116(m, i0);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)11293308);
-            l6 = i0;
-            i1 = *(int*)(M + (uint)l0 + 28UL);
-            *(int*)(M + (uint)11293308) = i1;
-            F_0.F116(m, l6);
-            *(int*)(M + (uint)11293312) = l1;
-            i1 = *(int*)(M + (uint)l0 + 24UL);
-            *(int*)(M + (uint)11293316) = i1;
-            i0 = 11293320;
-            i1 = *(int*)(M + (uint)(l2 + 8));
-            *(int*)(M + (uint)i0) = i1;
-            i1 = *(int*)(M + (uint)l0 + 20UL);
-            *(int*)(M + (uint)11293324) = i1;
-            l3 = 11253016;
-            i0 = *(int*)(M + (uint)11293304);
-            if (i0 != 0) goto L0;
-            *(int*)(M + (uint)11293304) = 1;
-            l2 = (-100);
-            L4:;
-            if (l2 == 0) goto L0;
-            i0 = (l2 + 11534240);
-            i1 = *(int*)(M + (uint)(l2 + 11534228));
-            l5 = i1;
-            if (!((uint)l5 >= (uint)65)) goto L7;
-            *(int*)(M + (uint)11611864) = 28;
-            i1 = 1833;
-            goto L5;
-            L7:;
-            switch ((l5 - 9))
-            {
-            case 0: case 10:
-            {
-                goto L9;
-            }
-            default:
-            {
-                goto L8;
-            }
-            }
-            L9:;
-            *(int*)(M + (uint)11611864) = 28;
-            i1 = 1833;
-            goto L5;
-            L8:;
-            l5 = (l5 << 2);
-            i1 = *(int*)(M + (uint)l5 + 11607968UL);
-            l6 = i1;
-            *(int*)(M + (uint)l5 + 11607968UL) = 4900;
-            i1 = l6;
-            L5:;
-            l1 = i1;
-            *(int*)(M + (uint)i0) = l1;
-            if (!(l1 != 1833)) goto L11;
-            *(int*)(M + (uint)(l2 + 11534232)) = 1;
-            l2 = (l2 + 20);
-            goto L4;
-            L11:;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)11216120);
-            i0 = F_16.F3740(m, i0);
-            L0:;
-            m.G0 = (l0 + 32);
-            return l3;
-        }
-    }
-
-    internal static int F8572(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            i0 = ((l2 != 11253016) ? l2 : 0);
-            if (!(i0 == 0)) goto L4;
-            l1 = (-1);
-            i0 = F_22.F4793(m, 11329576);
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            if (l2 != 11253016) goto L2;
-            i0 = *(int*)(M + (uint)11216120);
-            F_16.F3716(m, i0, 8527885);
-            i0 = *(int*)(M + (uint)11253016);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)11253016) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, 11253016);
-            goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            l1 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 87));
-            if (!((i0 & 1) != 0)) goto L6;
-            if (!(l1 == 11207136)) goto L8;
-            i0 = *(int*)(M + (uint)11216656);
-            i0 = F_9.F3091(m, i0, 8456685, 1);
-            if (i0 != 0) goto L1;
-            L8:;
-            l1 = (-1);
-            i0 = F_3.F1294(m, l2);
-            l3 = i0;
-            if (!(l3 == (-1))) goto L12;
-            i0 = F_16.F3717(m);
-            if (i0 == 0) goto L10;
-            goto L0;
-            L12:;
-            if (l3 >= 0) goto L9;
-            L10:;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8456604);
-            goto L1;
-            L9:;
-            *(int*)(M + (uint)l0) = 0;
-            l1 = l3;
-            goto L0;
-            L6:;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L2;
-            *(int*)(M + (uint)l2) = (l1 + 1);
-            L2:;
-            *(int*)(M + (uint)l4 + 12UL) = l2;
-            i0 = F_1.F564(m, 11320860, (l4 + 12), (-2147483647), 0);
-            l1 = i0;
-            if (!(l1 == 0)) goto L15;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L1;
-            l1 = (-1);
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            goto L13;
-            L15:;
-            l3 = (-1);
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 1) != 0)) goto L17;
-            i1 = F_3.F1293(m, l1);
-            l3 = i1;
-            i0 = (((uint)l3 >= (uint)2147483647) ? (-1) : l3);
-            l3 = i0;
-            L17:;
-            i0 = *(int*)(M + (uint)l1);
-            l5 = i0;
-            if (l5 > 1073741823) goto L18;
-            l5 = (l5 - 1);
-            *(int*)(M + (uint)l1) = l5;
-            if (l5 != 0) goto L18;
-            F_5.F1799(m, l1);
-            L18:;
-            l1 = (-1);
-            if (!(l3 == (-1))) goto L20;
-            i0 = *(int*)(M + (uint)11216120);
-            F_16.F3716(m, i0, 8456640);
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L13;
-            goto L0;
-            L20:;
-            i0 = F_2.F941(m, l2);
-            if (!(i0 < 0)) goto L22;
-            F_16.F3726(m);
-            L22:;
-            *(int*)(M + (uint)l0) = l2;
-            l1 = l3;
-            goto L0;
-            L13:;
-            F_5.F1799(m, l2);
-            goto L0;
-            L1:;
-            l1 = (-1);
-            L0:;
-            m.G0 = (l4 + 16);
-            return l1;
-        }
-    }
-
-    internal static int F8573(PythonModule m)
-    {
-        unchecked
-        {
-            int l0 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11608240);
-            l0 = i0;
-            if (!(l0 == 0)) goto L1;
-            i0 = *(int*)(M + (uint)11216120);
-            F_16.F3716(m, i0, 8521920);
-            L1:;
-            return l0;
-        }
-    }
-
-    internal static void F8574(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 48);
-            m.G0 = l3;
-            i0 = *(int*)(M + (uint)11293304);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)11611864);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)11293312);
-            l1 = i0;
-            l4 = 11534108;
-            L1:;
-            l2 = l7;
-            l5 = l8;
-            if (l5 == 5) goto L2;
-            l8 = (l8 + 1);
-            l7 = ((l5 * 20) + 11534128);
-            l4 = (l4 + 20);
-            l2 = l4;
-            i0 = *(int*)(M + (uint)l4);
-            if (i0 != l0) goto L1;
-            L2:;
-            if (l2 == 0) goto L0;
-            F_36.F8570(m, l2);
-            if (!((uint)l5 <= (uint)4)) goto L5;
-            i0 = F_23.F5032(m, l1, 8692337, 20);
-            i1 = *(int*)(M + (uint)(l2 + 8));
-            l2 = i1;
-            i2 = F_42.F10052(m, l2);
-            i0 = F_23.F5032(m, l1, l2, i2);
-            goto L3;
-            L5:;
-            *(long*)(M + (uint)l3 + 31UL) = 0L;
-            *(long*)(M + (uint)l3 + 24UL) = 0L;
-            *(long*)(M + (uint)l3 + 16UL) = 0L;
-            *(int*)(M + (uint)l3) = l0;
-            l2 = (l3 + 16);
-            i0 = F_41.F10030(m, l2, 23, 8573391, l3);
-            i0 = F_23.F5032(m, l1, 8692414, 43);
-            i2 = F_42.F10052(m, l2);
-            i0 = F_23.F5032(m, l1, l2, i2);
-            L3:;
-            i0 = F_23.F5032(m, l1, 8698564, 2);
-            i1 = *(int*)(M + (uint)11293316);
-            F_36.F8593(m, l1, i1);
-            i0 = *(int*)(M + (uint)11611820);
-            if (!(i0 == 0)) goto L7;
-            *(int*)(M + (uint)11611820) = 1;
-            i0 = *(int*)(M + (uint)11293324);
-            if (!(i0 != 0)) goto L9;
-            i0 = F_23.F5032(m, l1, 8698565, 1);
-            F_22.F4913(m, l1);
-            L9:;
-            *(int*)(M + (uint)11611820) = 0;
-            L7:;
-            i1 = *(int*)(M + (uint)11293320);
-            F_19.F4316(m, l1, i1);
-            *(int*)(M + (uint)11611864) = l6;
-            i0 = F_18.F4284(m, l0);
-            L0:;
-            m.G0 = (l3 + 48);
-            return;
-        }
-    }
-
-    internal static int F8575(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11293304);
-            if (!(i0 == 0)) goto L1;
-            return 11206976;
-            L1:;
-            F_36.F8569(m);
-            return 11206960;
-        }
-    }
-
-    internal static int F8576(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11293304);
-            l2 = i0;
-            i0 = ((l2 != 0) ? 11206960 : 11206976);
-            return i0;
-        }
-    }
-
-    internal static int F8577(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 12UL) = 0;
-            *(int*)(M + (uint)l0 + 8UL) = 1;
-            l3 = (l0 + 12);
-            *(int*)(M + (uint)l0) = l3;
-            *(int*)(M + (uint)l0 + 4UL) = (l0 + 8);
-            i0 = F_16.F3849(m, l1, l2, 8499933, 11534228, l0);
-            if (i0 == 0) goto L0;
-            i0 = F_36.F8572(m, l3);
-            l1 = i0;
-            if (l1 < 0) goto L0;
-            i0 = F_36.F8573(m);
-            l2 = i0;
-            if (!(l2 == 0)) goto L2;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            F_0.F116(m, i0);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            if (!(i0 != 0)) goto L5;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = F_22.F4912(m, l1, 0, l2);
-            l1 = i0;
-            if (l1 == 0) goto L3;
-            i0 = *(int*)(M + (uint)11216120);
-            F_16.F3716(m, i0, l1);
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            F_0.F116(m, i0);
-            goto L0;
-            L5:;
-            F_22.F4908(m, l1, l2);
-            L3:;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            F_0.F116(m, i0);
-            i2 = F_37.F8721(m);
-            i0 = ((i2 != 0) ? 0 : 11253016);
-            l4 = i0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8578(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 12UL) = 0;
-            l3 = (l0 + 12);
-            *(int*)(M + (uint)l0) = l3;
-            i0 = F_16.F3849(m, l1, l2, 8499309, 11534240, l0);
-            if (i0 == 0) goto L0;
-            i0 = F_36.F8572(m, l3);
-            l1 = i0;
-            if (l1 < 0) goto L0;
-            F_22.F4913(m, l1);
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            F_0.F116(m, i0);
-            i2 = F_37.F8721(m);
-            i0 = ((i2 != 0) ? 0 : 11253016);
-            l4 = i0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8579(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            long l6 = 0L;
-            long l7 = 0L;
-            int l8 = 0;
-            int i0 = 0, i1 = 0;
-            long j0 = 0L, j1 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 192);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 60UL) = 0;
-            *(int*)(M + (uint)l0 + 56UL) = 0;
-            *(int*)(M + (uint)l0 + 52UL) = 0;
-            *(int*)(M + (uint)l0 + 32UL) = (l0 + 76);
-            *(int*)(M + (uint)l0 + 36UL) = (l0 + 60);
-            *(int*)(M + (uint)l0 + 40UL) = (l0 + 56);
-            *(int*)(M + (uint)l0 + 44UL) = (l0 + 52);
-            i0 = F_16.F3849(m, l1, l2, 8464836, 11534256, (l0 + 32));
-            if (i0 == 0) goto L0;
-            i1 = *(int*)(M + (uint)l0 + 76UL);
-            i0 = F_22.F4696(m, (l0 - (-64)), i1, 3);
-            if (i0 < 0) goto L0;
-            j0 = *(long*)(M + (uint)l0 + 64UL);
-            j0 = F_22.F4699(m, j0, 3);
-            l6 = j0;
-            if (!(l6 <= 0L)) goto L2;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8628084);
-            goto L0;
-            L2:;
-            if (!((ulong)l6 <= (ulong)2147483647999999L)) goto L5;
-            j1 = *(long*)(M + (uint)9112168);
-            if (l6 <= j1) goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)11216404);
-            F_16.F3716(m, i0, 8540095);
-            goto L0;
-            L3:;
-            i0 = F_36.F8573(m);
-            l4 = i0;
-            if (l4 == 0) goto L0;
-            i0 = F_36.F8572(m, (l0 + 56));
-            l5 = i0;
-            if (l5 < 0) goto L0;
-            i0 = *(int*)(M + (uint)11293368);
-            if (i0 != 0) goto L6;
-            i1 = F_22.F4886(m);
-            l1 = i1;
-            *(int*)(M + (uint)11293368) = l1;
-            if (l1 != 0) goto L6;
-            i0 = *(int*)(M + (uint)l0 + 56UL);
-            F_0.F116(m, i0);
-            i0 = F_16.F3736(m);
-            l3 = i0;
-            goto L0;
-            L6:;
-            i0 = *(int*)(M + (uint)11293364);
-            if (!(i0 == 0)) goto L8;
-            i1 = F_22.F4886(m);
-            l1 = i1;
-            *(int*)(M + (uint)11293364) = l1;
-            if (!(l1 != 0)) goto L11;
-            i0 = *(int*)(M + (uint)11293368);
-            if (i0 != 0) goto L9;
-            L11:;
-            i0 = *(int*)(M + (uint)l0 + 56UL);
-            F_0.F116(m, i0);
-            i0 = F_16.F3736(m);
-            l3 = i0;
-            goto L0;
-            L9:;
-            i0 = F_22.F4890(m, l1, 1);
-            L8:;
-            l7 = (long)((ulong)l6 / (ulong)1000000L);
-            l1 = (int)l7;
-            l3 = (int)((uint)l1 / (uint)60);
-            l2 = (l1 - (l3 * 60));
-            l1 = (int)((uint)l1 / (uint)3600);
-            l3 = (int)((uint)l3 % (uint)60);
-            l7 = (l6 - (l7 * 1000000L));
-            if (!(!(l7 == 0L))) goto L14;
-            *(int*)(M + (uint)l0 + 28UL) = (int)l7;
-            *(int*)(M + (uint)l0 + 24UL) = l2;
-            *(int*)(M + (uint)l0 + 20UL) = l3;
-            *(int*)(M + (uint)l0 + 16UL) = l1;
-            i0 = F_18.F4248(m, (l0 + 80), 100, 8698431, (l0 + 16));
-            goto L12;
-            L14:;
-            *(int*)(M + (uint)l0 + 8UL) = l2;
-            *(int*)(M + (uint)l0 + 4UL) = l3;
-            *(int*)(M + (uint)l0) = l1;
-            i0 = F_18.F4248(m, (l0 + 80), 100, 8698403, l0);
-            L12:;
-            i0 = F_5.F2027(m, (l0 + 80));
-            l1 = i0;
-            if (!(l1 == 0)) goto L16;
-            i0 = *(int*)(M + (uint)l0 + 56UL);
-            F_0.F116(m, i0);
-            i0 = F_16.F3736(m);
-            l3 = i0;
-            goto L0;
-            L16:;
-            i0 = F_42.F10052(m, l1);
-            l2 = i0;
-            F_36.F8567(m);
-            i0 = *(int*)(M + (uint)11293328);
-            l8 = i0;
-            i1 = *(int*)(M + (uint)l0 + 56UL);
-            *(int*)(M + (uint)11293328) = i1;
-            F_0.F116(m, l8);
-            *(long*)(M + (uint)11293336) = l6;
-            *(int*)(M + (uint)11293332) = l5;
-            i1 = *(int*)(M + (uint)l0 + 60UL);
-            *(int*)(M + (uint)11293344) = i1;
-            i0 = 11293348;
-            i1 = *(int*)(M + (uint)(l4 + 8));
-            *(int*)(M + (uint)i0) = i1;
-            *(int*)(M + (uint)11293360) = l2;
-            *(int*)(M + (uint)11293356) = l1;
-            i1 = *(int*)(M + (uint)l0 + 52UL);
-            *(int*)(M + (uint)11293352) = i1;
-            i0 = *(int*)(M + (uint)11293368);
-            i0 = F_22.F4890(m, i0, 1);
-            i0 = F_22.F4884(m, 4901, 0);
-            if (!(i0 != (-1))) goto L19;
-            l3 = 11253016;
-            goto L0;
-            L19:;
-            i0 = *(int*)(M + (uint)11293368);
-            F_22.F4889(m, i0);
-            i0 = *(int*)(M + (uint)11293328);
-            l2 = i0;
-            if (l2 == 0) goto L20;
-            *(int*)(M + (uint)11293328) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (l3 > 1073741823) goto L20;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l2) = l3;
-            if (l3 != 0) goto L20;
-            F_5.F1799(m, l2);
-            L20:;
-            F_5.F2024(m, l1);
-            l3 = 0;
-            *(int*)(M + (uint)11293356) = 0;
-            i0 = *(int*)(M + (uint)11216120);
-            F_16.F3716(m, i0, 8570371);
-            L0:;
-            m.G0 = (l0 + 192);
-            return l3;
-        }
-    }
-
-    internal static void F8580(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            long j1 = 0L;
-            byte* M = m.Mem0.Base;
-            L1:;
-            i0 = *(int*)(M + (uint)11293364);
-            j1 = *(long*)(M + (uint)11293336);
-            i0 = F_22.F4888(m, i0, j1);
-            if (!(i0 == 1)) goto L4;
-            i0 = *(int*)(M + (uint)11293364);
-            F_22.F4889(m, i0);
-            goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)11293332);
-            i1 = *(int*)(M + (uint)11293356);
-            i2 = *(int*)(M + (uint)11293360);
-            i0 = F_23.F5032(m, i0, i1, i2);
-            i0 = *(int*)(M + (uint)11293332);
-            i1 = *(int*)(M + (uint)11293348);
-            i0 = F_22.F4912(m, i0, i1, 0);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)11293352);
-            if (i0 != 0) goto L0;
-            if (l1 != 0) goto L2;
-            i0 = *(int*)(M + (uint)11293344);
-            if (i0 != 0) goto L1;
-            L2:;
-            i0 = *(int*)(M + (uint)11293368);
-            F_22.F4889(m, i0);
-            return;
-            L0:;
-            F_41.F9855(m, 1);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8581(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            F_36.F8567(m);
-            return 11253016;
-        }
-    }
-
-    internal static int F8582(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 32);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 24UL) = 0;
-            *(int*)(M + (uint)l0 + 20UL) = 1;
-            *(int*)(M + (uint)l0 + 16UL) = 0;
-            *(int*)(M + (uint)l0) = (l0 + 28);
-            l4 = (l0 + 24);
-            *(int*)(M + (uint)l0 + 4UL) = l4;
-            *(int*)(M + (uint)l0 + 8UL) = (l0 + 20);
-            *(int*)(M + (uint)l0 + 12UL) = (l0 + 16);
-            i0 = F_16.F3849(m, l1, l2, 8462133, 11534288, l0);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)l0 + 28UL);
-            i0 = F_36.F8583(m, i0);
-            if (i0 == 0) goto L0;
-            i0 = F_36.F8573(m);
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            i0 = F_36.F8572(m, l4);
-            l4 = i0;
-            if (l4 < 0) goto L0;
-            i0 = *(int*)(M + (uint)11293376);
-            l3 = i0;
-            if (l3 != 0) goto L1;
-            i1 = F_5.F2022(m, 65, 28);
-            l3 = i1;
-            *(int*)(M + (uint)11293376) = l3;
-            if (l3 != 0) goto L1;
-            i0 = *(int*)(M + (uint)l0 + 24UL);
-            F_0.F116(m, i0);
-            i0 = F_16.F3736(m);
-            l3 = i0;
-            goto L0;
-            L1:;
-            i1 = *(int*)(M + (uint)l0 + 28UL);
-            l5 = i1;
-            l1 = (l3 + (l5 * 28));
-            i0 = *(int*)(M + (uint)l1);
-            if (!(i0 == 0)) goto L3;
-            i0 = F_18.F4285(m, l5, 4902);
-            l3 = i0;
-            if (!(l3 == 1833)) goto L5;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3740(m, i0);
-            i0 = *(int*)(M + (uint)l0 + 24UL);
-            F_0.F116(m, i0);
-            goto L0;
-            L5:;
-            *(int*)(M + (uint)(l1 + 20)) = l3;
-            L3:;
-            l3 = (l1 + 4);
-            i0 = *(int*)(M + (uint)l3);
-            l6 = i0;
-            i1 = *(int*)(M + (uint)l0 + 24UL);
-            *(int*)(M + (uint)l3) = i1;
-            F_0.F116(m, l6);
-            *(int*)(M + (uint)(l1 + 8)) = l4;
-            i1 = *(int*)(M + (uint)l0 + 20UL);
-            *(int*)(M + (uint)(l1 + 12)) = i1;
-            i1 = *(int*)(M + (uint)l0 + 16UL);
-            *(int*)(M + (uint)(l1 + 16)) = i1;
-            i0 = *(int*)(M + (uint)(l2 + 8));
-            l2 = i0;
-            *(int*)(M + (uint)l1) = 1;
-            *(int*)(M + (uint)(l1 + 24)) = l2;
-            l3 = 11253016;
-            L0:;
-            m.G0 = (l0 + 32);
-            return l3;
-        }
-    }
-
-    internal static int F8583(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            l1 = (-120);
-            L2:;
-            l3 = (l1 + 20);
-            if (l3 == 0) goto L1;
-            l4 = (l1 + 11534248);
-            l1 = l3;
-            i0 = *(int*)(M + (uint)l4);
-            if (i0 != l0) goto L2;
-            *(int*)(M + (uint)l2) = l0;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216120);
-            i0 = F_16.F3702(m, i0, 8569725, l2);
-            goto L0;
-            L1:;
-            l1 = 1;
-            if ((uint)(l0 - 65) > (uint)(-65)) goto L0;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8540886);
-            L0:;
-            m.G0 = (l2 + 16);
-            return l1;
-        }
-    }
-
-    internal static void F8584(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11293376);
-            l1 = (i0 + (l0 * 28));
-            i0 = *(int*)(M + (uint)l1);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)11611864);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i1 = *(int*)(M + (uint)(l1 + 12));
-            F_36.F8593(m, i0, i1);
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            if (i0 == 0) goto L0;
-            l1 = (l1 + 20);
-            i0 = *(int*)(M + (uint)l1);
-            if (i0 == 0) goto L0;
-            *(int*)(M + (uint)11611864) = l2;
-            i1 = *(int*)(M + (uint)l1);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i1, Ti_); ((delegate*<object, int, void>)ce.Fn)(ce.Instance, l0); }
-            L0:;
-            return;
-        }
-    }
-
-    internal static int F8585(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0) = (l0 + 12);
-            i0 = F_16.F3843(m, l1, 8462091, l0);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            i0 = F_36.F8583(m, i0);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)11293376);
-            l1 = i0;
-            if (!(l1 == 0)) goto L2;
-            l2 = 11206976;
-            goto L0;
-            L2:;
-            i1 = *(int*)(M + (uint)l0 + 12UL);
-            l2 = i1;
-            i0 = F_36.F8568(m, (l1 + (l2 * 28)), l2);
-            l3 = i0;
-            i0 = ((l3 != 0) ? 11206960 : 11206976);
-            l2 = i0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8586(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            i1 = *(int*)(M + (uint)0);
-            *(int*)(M + (uint)l0 + 12UL) = i1;
-            i0 = i1;
-            i0 = F_3.F1287(m, i0);
-            l2 = i0;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8587(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 12UL) = 0;
-            *(int*)(M + (uint)l0) = (l0 + 12);
-            i0 = F_16.F3843(m, l1, 8396506, l0);
-            if (!(i0 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            if (!(i0 != 0)) goto L4;
-            i0 = F_17.F3879(m);
-            l3 = i0;
-            F_36.F8588(m);
-            F_17.F3880(m, l3);
-            goto L2;
-            L4:;
-            F_36.F8588(m);
-            L2:;
-            l2 = 11253016;
-            L1:;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static void F8588(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_18.F4284(m, 11);
-            return;
-        }
-    }
-
-    internal static int F8589(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_22.F4886(m);
-            l0 = i0;
-            if (!(l0 == 0)) goto L1;
-            i0 = F_16.F3736(m);
-            return i0;
-            L1:;
-            i0 = F_22.F4890(m, l0, 1);
-            i0 = F_22.F4884(m, 4903, l0);
-            if (!(i0 == (-1))) goto L3;
-            F_22.F4887(m, l0);
-            i0 = *(int*)(M + (uint)11216120);
-            F_16.F3716(m, i0, 8570425);
-            return 0;
-            L3:;
-            i0 = F_22.F4890(m, l0, 1);
-            F_22.F4889(m, l0);
-            F_22.F4887(m, l0);
-            return 11253016;
-        }
-    }
-
-    internal static void F8590(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            F_19.F4311(m, 8569911, 8570173);
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8591(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            throw W.Unreachable();
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F8592(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 12UL) = 1;
-            *(int*)(M + (uint)l0 + 8UL) = 0;
-            i1 = W.DivZero32();
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            i0 = F_18.F4284(m, 8);
-            i0 = *(int*)(M + (uint)l0 + 4UL);
-            i0 = F_3.F1287(m, i0);
-            l2 = i0;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static void F8593(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11611816);
-            if (!(i0 == 0)) goto L1;
-            *(int*)(M + (uint)11611816) = 1;
-            i0 = F_19.F4364(m);
-            l2 = i0;
-            switch ((l1 - 1))
-            {
-            case 0:
-            {
-                goto L5;
-            }
-            case 1:
-            {
-                goto L4;
-            }
-            default:
-            {
-                goto L3;
-            }
-            }
-            L5:;
-            i0 = F_22.F4912(m, l0, 0, l2);
-            goto L2;
-            L4:;
-            i0 = F_23.F5032(m, l0, 8695933, 52);
-            L3:;
-            if (l2 == 0) goto L2;
-            F_22.F4908(m, l0, l2);
-            L2:;
-            *(int*)(M + (uint)11611816) = 0;
-            L1:;
-            return;
-        }
-    }
-
-    internal static int F8594(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            if (!(l0 == (-1))) goto L1;
-            i0 = F_3.F1287(m, (-1));
-            return i0;
-            L1:;
-            i0 = F_3.F1289(m, l0);
-            return i0;
-        }
-    }
-
-    internal static int F8595(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 32);
-            m.G0 = l4;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 24) != 0)) goto L2;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            *(int*)(M + (uint)l0) = (l2 + 1);
-            goto L0;
-            L2:;
-            i0 = F_6.F2294(m, l0, 11310176);
-            l1 = i0;
-            i0 = ((l1 != 11253016) ? l1 : 0);
-            if (!(i0 == 0)) goto L4;
-            i0 = *(int*)(M + (uint)11216016);
-            l6 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i1 = F_6.F2283(m, i1);
-            *(int*)(M + (uint)l4) = i1;
-            i0 = F_16.F3702(m, l6, 8444133, l4);
-            l0 = 0;
-            goto L0;
-            L4:;
-            i0 = F_1.F450(m, l1);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            if (l3 > 1073741823) goto L5;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l1) = l3;
-            if (l3 != 0) goto L5;
-            F_5.F1799(m, l1);
-            L5:;
-            if (!(l2 == 0)) goto L7;
-            l0 = 0;
-            goto L0;
-            L7:;
-            l1 = (l2 + 4);
-            i0 = *(int*)(M + (uint)l1);
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 24) != 0)) goto L9;
-            l0 = l2;
-            goto L0;
-            L9:;
-            l6 = (l0 + 4);
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l6);
-            i0 = F_6.F2283(m, i0);
-            l3 = i0;
-            i1 = *(int*)(M + (uint)l1);
-            i1 = F_6.F2283(m, i1);
-            *(int*)(M + (uint)l4 + 20UL) = i1;
-            *(int*)(M + (uint)l4 + 16UL) = l3;
-            i0 = F_16.F3702(m, l5, 8444329, (l4 + 16));
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L0;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L0;
-            F_5.F1799(m, l2);
-            L0:;
-            m.G0 = (l4 + 32);
-            return l0;
-        }
-    }
-
-    internal static int F8596(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1676(m, 11534308);
-            return i0;
-        }
-    }
-
-    internal static int F8597(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            l3 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (!(l0 != 0)) goto L2;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            l0 = i0;
-            if (!(l0 != 0)) goto L4;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            l0 = i0;
-            if (!(l0 != 0)) goto L6;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L6:;
-            i0 = *(int*)(M + (uint)(l3 + 12));
-            l0 = i0;
-            if (!(l0 != 0)) goto L8;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L8:;
-            i0 = *(int*)(M + (uint)(l3 + 20));
-            l0 = i0;
-            if (!(l0 != 0)) goto L10;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L10:;
-            i0 = *(int*)(M + (uint)(l3 + 24));
-            l0 = i0;
-            if (!(l0 != 0)) goto L12;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L12:;
-            i0 = *(int*)(M + (uint)(l3 + 28));
-            l0 = i0;
-            if (!(l0 != 0)) goto L14;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L14:;
-            i0 = *(int*)(M + (uint)(l3 + 32));
-            l0 = i0;
-            if (!(l0 != 0)) goto L16;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L16:;
-            i0 = *(int*)(M + (uint)(l3 + 36));
-            l0 = i0;
-            if (!(l0 != 0)) goto L18;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L18:;
-            i0 = *(int*)(M + (uint)(l3 + 40));
-            l0 = i0;
-            if (!(l0 != 0)) goto L20;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l1, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, l2); }
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            L20:;
-            l0 = 0;
-            L0:;
-            return l0;
-        }
-    }
-
-    internal static int F8598(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            *(int*)(M + (uint)l0) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L0;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L0;
-            F_5.F1799(m, l2);
-            L0:;
-            l1 = (l0 + 4);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L1;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L1;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L1;
-            F_5.F1799(m, l2);
-            L1:;
-            l1 = (l0 + 8);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L2;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L2;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L2;
-            F_5.F1799(m, l2);
-            L2:;
-            l1 = (l0 + 12);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L3;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L3;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L3;
-            F_5.F1799(m, l2);
-            L3:;
-            l1 = (l0 + 20);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L4;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L4;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L4;
-            F_5.F1799(m, l2);
-            L4:;
-            l1 = (l0 + 24);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L5;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L5;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L5;
-            F_5.F1799(m, l2);
-            L5:;
-            l1 = (l0 + 28);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L6;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L6;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L6;
-            F_5.F1799(m, l2);
-            L6:;
-            l1 = (l0 + 32);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L7;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L7;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L7;
-            F_5.F1799(m, l2);
-            L7:;
-            l1 = (l0 + 36);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 == 0) goto L8;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L8;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L8;
-            F_5.F1799(m, l2);
-            L8:;
-            l2 = (l0 + 40);
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 == 0) goto L9;
-            *(int*)(M + (uint)l2) = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L9;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L9;
-            F_5.F1799(m, l0);
-            L9:;
-            return 0;
-        }
-    }
-
-    internal static void F8599(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_36.F8598(m, l0);
-            return;
-        }
-    }
-
-    internal static int F8600(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 80);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l4 + 8), m.Mem0, (uint)10647408, (uint)60);
-            *(int*)(M + (uint)l4 + 4UL) = (-2);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11535620, 1, 1, 0, 0, (l4 + 68));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 8));
-            if (i0 == 0) goto L2;
-            l2 = ((l2 + l5) - 1);
-            if (!(l2 == 0)) goto L7;
-            l3 = 1;
-            goto L5;
-            L7:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l3 = i0;
-            if (!(l3 != 0)) goto L9;
-            i0 = F_36.F8602(m, l3, (l4 + 4));
-            if (i0 == 0) goto L2;
-            l3 = 1;
-            if (l2 == 1) goto L5;
-            L9:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_5.F1822(m, i0);
-            l3 = i0;
-            if (l3 < 0) goto L2;
-            L5:;
-            i2 = *(int*)(M + (uint)l4 + 4UL);
-            i0 = F_36.F8603(m, l0, (l4 + 8), i2, l3);
-            l6 = i0;
-            L2:;
-            F_36.F8604(m, (l4 + 8));
-            m.G0 = (l4 + 80);
-            return l6;
-        }
-    }
-
-    internal static int F8601(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 96);
-            m.G0 = l3;
-            *(int*)(M + (uint)l3 + 92UL) = 0;
-            if (!(l0 == 0)) goto L2;
-            F_36.F8604(m, l1);
-            l0 = 1;
-            goto L0;
-            L2:;
-            *(long*)(M + (uint)(l1 + 52)) = 0L;
-            i0 = *(int*)(M + (uint)l0);
-            l4 = i0;
-            if (!(l4 <= 1073741823)) goto L4;
-            *(int*)(M + (uint)l0) = (l4 + 1);
-            L4:;
-            if (l0 != 11253016) goto L12;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            if (i0 == 0) goto L12;
-            *(int*)(M + (uint)(l1 + 36)) = (-1);
-            *(long*)(M + (uint)(l1 + 28)) = 0L;
-            l4 = 11253016;
-            goto L11;
-            L12:;
-            i0 = *(int*)(M + (uint)(l1 + 24));
-            if (!(i0 != 0)) goto L14;
-            i0 = F_0.F252(m, l0);
-            i0 = ((i0 != 0) ? 1 : 0);
-            goto L13;
-            L14:;
-            i0 = 0;
-            L13:;
-            l6 = i0;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l4 = i0;
-            l5 = ((l4 >>> 28) & 1);
-            l2 = ((l4 >>> 27) & 1);
-            if (!((l6 | (l4 & 402653184)) == 0)) goto L20;
-            i0 = F_6.F2294(m, l0, 11310176);
-            l2 = i0;
-            if ((((l2 == 0) ? 1 : 0) | ((l2 == 11253016) ? 1 : 0)) != 0) goto L17;
-            i0 = F_1.F450(m, l2);
-            l4 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l5 = i0;
-            if (l5 > 1073741823) goto L21;
-            l5 = (l5 - 1);
-            *(int*)(M + (uint)l2) = l5;
-            if (l5 != 0) goto L21;
-            F_5.F1799(m, l2);
-            L21:;
-            if (!(l4 == 0)) goto L23;
-            l5 = 0;
-            goto L7;
-            L23:;
-            i0 = *(int*)(M + (uint)(l4 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l2 = i0;
-            if (!((l2 & 268435456) != 0)) goto L26;
-            l2 = 0;
-            l5 = 1;
-            goto L24;
-            L26:;
-            if (!((l2 & 134217728) != 0)) goto L28;
-            l2 = 1;
-            l5 = 0;
-            goto L24;
-            L28:;
-            l5 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            l8 = i0;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_6.F2283(m, i0);
-            l6 = i0;
-            i1 = *(int*)(M + (uint)(l4 + 4));
-            i1 = F_6.F2283(m, i1);
-            *(int*)(M + (uint)l3 + 84UL) = i1;
-            *(int*)(M + (uint)l3 + 80UL) = l6;
-            i0 = F_16.F3702(m, l8, 8444329, (l3 + 80));
-            i0 = *(int*)(M + (uint)l4);
-            l2 = i0;
-            if (l2 > 1073741823) goto L7;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l4) = l2;
-            if (l2 != 0) goto L7;
-            F_5.F1799(m, l4);
-            goto L7;
-            L24:;
-            i0 = *(int*)(M + (uint)l0);
-            l7 = i0;
-            if (l7 > 1073741823) goto L18;
-            l7 = (l7 - 1);
-            *(int*)(M + (uint)l0) = l7;
-            if (l7 != 0) goto L18;
-            F_5.F1799(m, l0);
-            goto L18;
-            L20:;
-            l4 = l0;
-            L18:;
-            if (!(l5 != 0)) goto L30;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            if (!(i0 != 0)) goto L32;
-            i0 = F_7.F2694(m, l4, (l3 + 92));
-            l5 = i0;
-            if (l5 == 0) goto L8;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            if (i0 != 0) goto L33;
-            i0 = F_42.F10060(m, l5);
-            i1 = *(int*)(M + (uint)l3 + 92UL);
-            if (i0 == i1) goto L33;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l0 = i0;
-            i1 = *(int*)(M + (uint)l1);
-            l2 = i1;
-            i1 = ((l2 != 0) ? l2 : 8698573);
-            *(int*)(M + (uint)l3 + 64UL) = i1;
-            i1 = ((l2 != 0) ? 8692584 : 8698573);
-            *(int*)(M + (uint)l3 + 68UL) = i1;
-            i1 = ((l0 != 0) ? l0 : 8503006);
-            *(int*)(M + (uint)l3 + 72UL) = i1;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8453605, (l3 - (-64)));
-            goto L9;
-            L33:;
-            *(long*)(M + (uint)(l1 + 32)) = (-4294967296L);
-            *(int*)(M + (uint)(l1 + 28)) = l5;
-            goto L11;
-            L32:;
-            i0 = F_7.F2712(m, l4);
-            l2 = i0;
-            if (l2 == 0) goto L8;
-            goto L15;
-            L30:;
-            if (!(l2 != 0)) goto L35;
-            l2 = l4;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L15;
-            *(int*)(M + (uint)l4) = (l0 + 1);
-            goto L15;
-            L35:;
-            if (l6 != 0) goto L16;
-            l0 = l4;
-            L17:;
-            i0 = *(int*)(M + (uint)(l1 + 24));
-            l7 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l6 = i0;
-            l5 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            l8 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l4 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i1 = F_6.F2283(m, i1);
-            *(int*)(M + (uint)(l3 + 16)) = i1;
-            i1 = ((l6 != 0) ? l6 : 8503006);
-            *(int*)(M + (uint)l3 + 8UL) = i1;
-            i1 = ((l4 != 0) ? 8692584 : 8698573);
-            *(int*)(M + (uint)l3 + 4UL) = i1;
-            i1 = ((l4 != 0) ? l4 : 8698573);
-            *(int*)(M + (uint)l3) = i1;
-            i1 = ((l2 != 0) ? 8528242 : 8467765);
-            i2 = ((l2 != 0) ? 8528539 : 8539689);
-            i1 = ((l7 != 0) ? i1 : i2);
-            *(int*)(M + (uint)l3 + 12UL) = i1;
-            i0 = F_16.F3702(m, l8, 8444844, l3);
-            goto L7;
-            L16:;
-            i0 = F_37.F8692(m, l4, (l1 + 36));
-            if (i0 == 0) goto L8;
-            *(byte*)(M + (uint)(l1 + 40)) = (byte)1;
-            *(long*)(M + (uint)(l1 + 28)) = 0L;
-            goto L11;
-            L15:;
-            i1 = *(int*)(M + (uint)(l2 + 8));
-            l5 = i1;
-            *(int*)(M + (uint)l3 + 92UL) = l5;
-            l0 = (l2 + 16);
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            if (i0 != 0) goto L36;
-            i0 = F_42.F10052(m, l0);
-            if (i0 == l5) goto L36;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l0 = i0;
-            i1 = *(int*)(M + (uint)l1);
-            l5 = i1;
-            i1 = ((l5 != 0) ? l5 : 8698573);
-            *(int*)(M + (uint)l3 + 48UL) = i1;
-            i1 = ((l5 != 0) ? 8692584 : 8698573);
-            *(int*)(M + (uint)l3 + 52UL) = i1;
-            i1 = ((l0 != 0) ? l0 : 8503006);
-            *(int*)(M + (uint)l3 + 56UL) = i1;
-            l5 = 0;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8453605, (l3 + 48));
-            goto L9;
-            L36:;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            if (!(i0 != 0)) goto L40;
-            i0 = F_8.F2732(m, l0, l5);
-            l0 = i0;
-            if (l0 == 0) goto L10;
-            i0 = F_7.F2694(m, l0, (l3 + 92));
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l6 = i0;
-            if (l6 > 1073741823) goto L41;
-            l6 = (l6 - 1);
-            *(int*)(M + (uint)l0) = l6;
-            if (l6 != 0) goto L41;
-            F_5.F1799(m, l0);
-            L41:;
-            if (l5 == 0) goto L10;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            if (i0 != 0) goto L42;
-            i0 = F_42.F10060(m, l5);
-            i1 = *(int*)(M + (uint)l3 + 92UL);
-            if (i0 == i1) goto L42;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l0 = i0;
-            i1 = *(int*)(M + (uint)l1);
-            l6 = i1;
-            i1 = ((l6 != 0) ? l6 : 8698573);
-            *(int*)(M + (uint)l3 + 32UL) = i1;
-            i1 = ((l6 != 0) ? 8692584 : 8698573);
-            *(int*)(M + (uint)l3 + 36UL) = i1;
-            i1 = ((l0 != 0) ? l0 : 8503006);
-            *(int*)(M + (uint)l3 + 40UL) = i1;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8453605, (l3 + 32));
-            goto L9;
-            L42:;
-            *(int*)(M + (uint)(l1 + 32)) = 0;
-            *(int*)(M + (uint)(l1 + 28)) = l5;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L37;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L37;
-            goto L38;
-            L40:;
-            *(int*)(M + (uint)(l1 + 32)) = l0;
-            *(int*)(M + (uint)(l1 + 28)) = 0;
-            if (!(l2 == l4)) goto L44;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L37;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L38;
-            goto L37;
-            L44:;
-            *(int*)(M + (uint)(l1 + 56)) = l2;
-            goto L37;
-            L38:;
-            F_5.F1799(m, l2);
-            L37:;
-            *(int*)(M + (uint)(l1 + 36)) = (-1);
-            L11:;
-            *(int*)(M + (uint)(l1 + 44)) = 0;
-            *(int*)(M + (uint)(l1 + 52)) = l4;
-            i1 = *(int*)(M + (uint)l3 + 92UL);
-            *(int*)(M + (uint)(l1 + 48)) = i1;
-            goto L5;
-            L10:;
-            l0 = l4;
-            l5 = 0;
-            goto L6;
-            L9:;
-            l0 = l4;
-            goto L6;
-            L8:;
-            l5 = 0;
-            l0 = l4;
-            L7:;
-            l2 = 0;
-            L6:;
-            F_0.F116(m, l0);
-            F_0.F116(m, l2);
-            F_5.F2024(m, l5);
-            i0 = *(int*)(M + (uint)(l1 + 20));
-            if (!(i0 == 0)) goto L46;
-            l0 = 0;
-            goto L0;
-            L46:;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3720(m, i0);
-            if (i0 == 0) goto L0;
-            F_16.F3726(m);
-            *(int*)(M + (uint)(l1 + 52)) = 0;
-            *(long*)(M + (uint)(l1 + 44)) = 1L;
-            *(int*)(M + (uint)(l1 + 36)) = (-1);
-            *(long*)(M + (uint)(l1 + 28)) = 0L;
-            L5:;
-            l0 = 131072;
-            L0:;
-            m.G0 = (l3 + 96);
-            return l0;
-        }
-    }
-
-    internal static int F8602(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            if (!(l0 == 11253016)) goto L2;
-            *(int*)(M + (uint)l1) = (-2);
-            l1 = 1;
-            goto L0;
-            L2:;
-            i0 = F_0.F252(m, l0);
-            if (!(i0 != 0)) goto L4;
-            i0 = F_37.F8692(m, l0, l1);
-            l1 = i0;
-            goto L0;
-            L4:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            l3 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i1 = F_6.F2283(m, i1);
-            *(int*)(M + (uint)l2) = i1;
-            i0 = F_16.F3702(m, l3, 8445627, l2);
-            L0:;
-            m.G0 = (l2 + 16);
-            return l1;
-        }
-    }
-
-    internal static int F8603(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 144);
-            m.G0 = l5;
-            i0 = F_36.F8632(m, 8416457, l1, l2);
-            if (i0 != 0) goto L0;
-            l4 = (l1 + 36);
-            i2 = *(int*)(M + (uint)l4);
-            i0 = F_36.F8633(m, 8416457, l2, i2);
-            if (i0 != 0) goto L0;
-            i1 = *(int*)(M + (uint)l4);
-            i0 = F_36.F8634(m, 8416457, i1, l3);
-            if (i0 != 0) goto L0;
-            i0 = F_17.F3879(m);
-            l8 = i0;
-            i0 = *(int*)(M + (uint)l4);
-            l4 = i0;
-            if (!(l4 != (-1))) goto L3;
-            i0 = F_41.F9858(m, l4, l5);
-            goto L1;
-            L3:;
-            l7 = ((l2 != (-2)) ? 1 : 0);
-            if (!((l7 | l3) == 0)) goto L5;
-            i0 = *(int*)(M + (uint)(l1 + 32));
-            i0 = F_41.F9906(m, i0, l5);
-            goto L1;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 32));
-            l4 = i0;
-            i0 = ((l3 != 0) ? l7 : 1);
-            if (!(i0 != 0)) goto L7;
-            i0 = F_41.F9891(m, l2, l4, l5, ((l3 == 0) ? 1 : 0));
-            goto L1;
-            L7:;
-            i0 = F_41.F9905(m, l4, l5);
-            L1:;
-            l2 = i0;
-            F_17.F3880(m, l8);
-            if (!(l2 != 0)) goto L9;
-            i0 = F_37.F8685(m, l1);
-            l6 = i0;
-            goto L0;
-            L9:;
-            i0 = F_37.F8653(m, l0, l5);
-            l6 = i0;
-            L0:;
-            m.G0 = (l5 + 144);
-            return l6;
-        }
-    }
-
-    internal static void F8604(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            l1 = (l0 + 28);
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            *(int*)(M + (uint)l1) = 0;
-            F_5.F2024(m, l3);
-            l2 = (l0 + 52);
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            *(int*)(M + (uint)l2) = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            l1 = (l0 + 56);
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 == 0) goto L1;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L1;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L1;
-            F_5.F1799(m, l0);
-            L1:;
-            return;
-        }
-    }
-
-    internal static int F8605(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 96);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 4), m.Mem0, (uint)10647496, (uint)60);
-            *(int*)(M + (uint)l0) = (-2);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 2) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11535708, 2, 2, 0, 0, (l0 - (-64)));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 4));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_3.F1294(m, i0);
-            l6 = i0;
-            if (!(l6 == (-1))) goto L6;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L2;
-            L6:;
-            l3 = 1;
-            l2 = (l2 + l5);
-            l5 = (l2 - 2);
-            if (l5 == 0) goto L8;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l4 = i0;
-            if (!(l4 != 0)) goto L10;
-            i0 = F_36.F8602(m, l4, l0);
-            if (!(i0 == 0)) goto L12;
-            l4 = 0;
-            goto L2;
-            L12:;
-            l5 = (l2 - 3);
-            if (l5 == 0) goto L8;
-            L10:;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            l7 = i0;
-            if (!(l7 != 0)) goto L14;
-            l4 = 0;
-            i0 = F_5.F1822(m, l7);
-            l2 = i0;
-            if (l2 < 0) goto L2;
-            if ((uint)l5 < (uint)2) goto L7;
-            L14:;
-            l4 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            i0 = F_5.F1822(m, i0);
-            l3 = i0;
-            if (l3 < 0) goto L2;
-            goto L7;
-            L8:;
-            l2 = 0;
-            L7:;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            i0 = F_17.F3879(m);
-            l8 = i0;
-            if (!(((((((l3 == 0) ? 1 : 0) | l2) == 0) ? 1 : 0) & ((l1 == (-2)) ? 1 : 0)) == 0)) goto L17;
-            i0 = *(int*)(M + (uint)l0 + 36UL);
-            l2 = i0;
-            l3 = ((l3 == 0) ? 1 : 0);
-            if (!(l1 != (-2))) goto L21;
-            i0 = (int)*(byte*)(M + (uint)l2);
-            if (i0 != 47) goto L19;
-            L21:;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            i0 = F_41.F9893(m, l2, (l1 + 12), 11611896, 11611900, 1);
-            l2 = i0;
-            l4 = (-1);
-            if (!(l2 == (-1))) goto L24;
-            *(int*)(M + (uint)11611864) = 44;
-            goto L22;
-            L24:;
-            i1 = *(int*)(M + (uint)11611896);
-            i0 = F_41.F9885(m, l2, i1, l6, l3);
-            l4 = i0;
-            L22:;
-            m.G0 = (l1 + 16);
-            i0 = l4;
-            goto L18;
-            L19:;
-            i0 = F_41.F9885(m, l1, l2, l6, l3);
-            L18:;
-            goto L15;
-            L17:;
-            i0 = *(int*)(M + (uint)l0 + 36UL);
-            i0 = F_41.F9903(m, i0, l6);
-            L15:;
-            l1 = i0;
-            F_17.F3880(m, l8);
-            l8 = ((l1 == 0) ? 1 : 0);
-            i0 = ((l8 != 0) ? 11206960 : 11206976);
-            l4 = i0;
-            L2:;
-            F_36.F8604(m, (l0 + 4));
-            m.G0 = (l0 + 96);
-            return l4;
-        }
-    }
-
-    internal static int F8606(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int l12 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 80);
-            m.G0 = l0;
-            W.Copy(m.Mem0, (uint)(l0 + 16), m.Mem0, (uint)10647564, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11535780, 1, 1, 0, 0, (l0 + 76));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 16));
-            if (i0 == 0) goto L0;
-            i1 = *(int*)(M + (uint)l0 + 68UL);
-            l9 = i1;
-            *(int*)(M + (uint)l0) = l9;
-            i0 = F_22.F4807(m, 8461465, 8675713, l0);
-            if (i0 < 0) goto L0;
-            i0 = F_17.F3879(m);
-            l12 = i0;
-            i0 = *(int*)(M + (uint)l0 + 48UL);
-            l2 = i0;
-            l3 = 0;
-            i0 = m.G0;
-            l1 = (i0 - 160);
-            m.G0 = l1;
-            l5 = (-1);
-            i0 = F_41.F9893(m, l2, (l1 + 156), 11611868, 11611872, 1);
-            l2 = i0;
-            if (l2 == (-1)) goto L3;
-            i1 = *(int*)(M + (uint)11611868);
-            i0 = F_41.F9891(m, l2, i1, (l1 + 8), 0);
-            if (i0 == (-1)) goto L3;
-            i0 = *(int*)(M + (uint)l1 + 32UL);
-            if (!((i0 & 61440) != 16384)) goto L5;
-            *(int*)(M + (uint)11611864) = 54;
-            goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)l1 + 156UL);
-            l7 = i0;
-            i0 = F_42.F10052(m, l7);
-            l4 = i0;
-            i0 = *(int*)(M + (uint)11611868);
-            l6 = i0;
-            i0 = (int)*(byte*)(M + (uint)l6);
-            if (i0 != 46) goto L7;
-            i0 = (int)*(byte*)(M + (uint)l6 + 1UL);
-            if (i0 != 0) goto L7;
-            l10 = 1;
-            l2 = (l4 + 1);
-            l8 = l2;
-            i0 = 0;
-            goto L6;
-            L7:;
-            l8 = (l4 + 1);
-            i1 = (int)*(byte*)(M + (uint)l7);
-            l3 = ((i1 != 0) ? 1 : 0);
-            l2 = (l8 + l3);
-            i0 = F_42.F10052(m, l6);
-            L6:;
-            l11 = i0;
-            i0 = F_42.F10077(m, ((l2 + l11) + 1));
-            l2 = i0;
-            if (!(l2 == 0)) goto L9;
-            *(int*)(M + (uint)11611864) = 48;
-            goto L3;
-            L9:;
-            *(byte*)(M + (uint)l2) = (byte)47;
-            i0 = F_42.F10049(m, (l2 + 1), l7);
-            l5 = i0;
-            if (!(l3 != 0)) goto L11;
-            *(byte*)(M + (uint)(l2 + l8)) = (byte)47;
-            L11:;
-            if (!(l10 == 0)) goto L13;
-            i0 = F_42.F10049(m, ((l4 + l5) + l3), l6);
-            L13:;
-            l5 = 0;
-            i0 = *(int*)(M + (uint)11569536);
-            l3 = i0;
-            *(int*)(M + (uint)11569536) = l2;
-            i0 = (int)*(byte*)(M + (uint)11611876);
-            if (!(i0 != 0)) goto L15;
-            F_42.F10078(m, l3);
-            L15:;
-            *(byte*)(M + (uint)11611876) = (byte)1;
-            L3:;
-            m.G0 = (l1 + 160);
-            F_17.F3880(m, l12);
-            if (!(l5 == 0)) goto L17;
-            l4 = 11253016;
-            goto L0;
-            L17:;
-            i0 = F_36.F8607(m, l9);
-            l4 = i0;
-            L0:;
-            F_36.F8604(m, (l0 + 16));
-            m.G0 = (l0 + 80);
-            return l4;
-        }
-    }
-
-    internal static int F8607(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3737(m, i0, l0);
-            i0 = 0;
-            return i0;
-        }
-    }
-
-    internal static int F8608(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 96);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l4 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 20), m.Mem0, (uint)10647652, (uint)60);
-            *(int*)(M + (uint)l0 + 16UL) = (-2);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 2) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11535864, 2, 2, 0, 0, (l0 + 80));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 20));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_3.F1294(m, i0);
-            l3 = i0;
-            if (!(l3 == (-1))) goto L6;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L2;
-            L6:;
-            l2 = ((l2 + l4) - 2);
-            if (l2 == 0) goto L7;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l4 = i0;
-            if (!(l4 != 0)) goto L9;
-            i0 = F_36.F8609(m, l4, (l0 + 16));
-            if (i0 == 0) goto L2;
-            if (l2 == 1) goto L7;
-            L9:;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            i0 = F_5.F1822(m, i0);
-            l1 = i0;
-            if (l1 < 0) goto L2;
-            if (l1 != 0) goto L7;
-            F_36.F8610(m, 8556662, 8431813);
-            goto L2;
-            L7:;
-            i1 = *(int*)(M + (uint)l0 + 72UL);
-            *(int*)(M + (uint)l0) = i1;
-            *(int*)(M + (uint)l0 + 4UL) = l3;
-            i2 = *(int*)(M + (uint)l0 + 16UL);
-            l1 = i2;
-            i1 = ((l1 == (-2)) ? (-1) : l1);
-            *(int*)(M + (uint)l0 + 8UL) = i1;
-            i0 = F_22.F4807(m, 8556659, 8501257, l0);
-            if (i0 < 0) goto L2;
-            i0 = F_17.F3879(m);
-            F_17.F3880(m, i0);
-            l5 = 11253016;
-            L2:;
-            F_36.F8604(m, (l0 + 20));
-            m.G0 = (l0 + 96);
-            return l5;
-        }
-    }
-
-    internal static int F8609(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i0 = F_36.F8602(m, l0, (l2 + 12));
-            if (!(i0 == 0)) goto L2;
-            l0 = 0;
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l2 + 12UL);
-            if (!(i0 != (-2))) goto L4;
-            l0 = 0;
-            F_36.F8610(m, 0, 8560712);
-            goto L0;
-            L4:;
-            *(int*)(M + (uint)l1) = (-2);
-            l0 = 1;
-            L0:;
-            m.G0 = (l2 + 16);
-            return l0;
-        }
-    }
-
-    internal static void F8610(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            *(int*)(M + (uint)l2 + 8UL) = l1;
-            i1 = ((l0 != 0) ? l0 : 8698573);
-            *(int*)(M + (uint)l2) = i1;
-            i1 = ((l0 != 0) ? 8692584 : 8698573);
-            *(int*)(M + (uint)l2 + 4UL) = i1;
-            i0 = *(int*)(M + (uint)11216132);
-            i0 = F_16.F3702(m, i0, 8490991, l2);
-            m.G0 = (l2 + 16);
-            return;
-        }
-    }
-
-    internal static int F8611(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_36.F8612(m, 0);
-            return i0;
-        }
-    }
-
-    internal static int F8612(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_17.F3879(m);
-            l5 = i0;
-            l2 = 1024;
-            L0:;
-            if (!(l2 != int.MinValue)) goto L4;
-            if (!(l2 >= 0)) goto L7;
-            i0 = *(int*)(M + (uint)11288684);
-            i3 = *(int*)(M + (uint)11288696);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, i0, l3, l2); }
-            goto L6;
-            L7:;
-            i0 = 0;
-            L6:;
-            l1 = i0;
-            if (l1 != 0) goto L2;
-            L4:;
-            F_5.F2020(m, l3);
-            l1 = 0;
-            l4 = 1;
-            goto L1;
-            L2:;
-            i0 = F_41.F9896(m, l1, l2);
-            l3 = i0;
-            l4 = ((l3 == 0) ? 1 : 0);
-            if (l3 != 0) goto L1;
-            l2 = (l2 + 1024);
-            l3 = l1;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 == 68) goto L0;
-            L1:;
-            F_17.F3880(m, l5);
-            if (!(l1 == 0)) goto L9;
-            i0 = F_16.F3736(m);
-            return i0;
-            L9:;
-            if (!(l4 != 0)) goto L11;
-            i0 = F_32.F7177(m);
-            F_5.F2020(m, l1);
-            return 0;
-            L11:;
-            if (!(l0 != 0)) goto L14;
-            i1 = F_42.F10052(m, l1);
-            i0 = F_1.F435(m, l1, i1);
-            goto L12;
-            L14:;
-            i0 = F_8.F2731(m, l1);
-            L12:;
-            l5 = i0;
-            F_5.F2020(m, l1);
-            return l5;
-        }
-    }
-
-    internal static int F8613(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_36.F8612(m, 1);
-            return i0;
-        }
-    }
-
-    internal static int F8614(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0, i4 = 0, i7 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 176);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 84), m.Mem0, (uint)10647736, (uint)60);
-            W.Copy(m.Mem0, (uint)(l0 + 24), m.Mem0, (uint)10647796, (uint)60);
-            *(int*)(M + (uint)l0 + 20UL) = (-2);
-            *(int*)(M + (uint)l0 + 16UL) = (-2);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 2) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11535952, 2, 2, 0, 0, (l0 + 144));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 84));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_36.F8601(m, i0, (l0 + 24));
-            if (i0 == 0) goto L2;
-            l2 = (l2 + l5);
-            l3 = (l2 - 2);
-            if (l3 == 0) goto L7;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l4 = i0;
-            if (!(l4 != 0)) goto L9;
-            i0 = F_36.F8602(m, l4, (l0 + 20));
-            if (i0 == 0) goto L5;
-            l3 = (l2 - 3);
-            if (l3 == 0) goto L7;
-            L9:;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            l2 = i0;
-            if (!(l2 != 0)) goto L11;
-            i0 = F_36.F8602(m, l2, (l0 + 16));
-            if (i0 == 0) goto L5;
-            if ((uint)l3 < (uint)2) goto L7;
-            L11:;
-            l4 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            i0 = F_5.F1822(m, i0);
-            if (i0 < 0) goto L2;
-            i0 = 1;
-            goto L6;
-            L7:;
-            i0 = 0;
-            L6:;
-            l7 = i0;
-            i0 = *(int*)(M + (uint)l0 + 20UL);
-            if (!(i0 == (-2))) goto L14;
-            i0 = *(int*)(M + (uint)l0 + 16UL);
-            if (i0 == (-2)) goto L12;
-            L14:;
-            F_36.F8610(m, 8498309, 8560682);
-            goto L5;
-            L12:;
-            if (!(l7 != 0)) goto L16;
-            F_36.F8610(m, 8498309, 8431813);
-            goto L5;
-            L16:;
-            i1 = *(int*)(M + (uint)l0 + 136UL);
-            *(int*)(M + (uint)l0) = i1;
-            i1 = *(int*)(M + (uint)l0 + 76UL);
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            *(long*)(M + (uint)l0 + 8UL) = (-1L);
-            l4 = 0;
-            i0 = F_22.F4807(m, 8498306, 8501256, l0);
-            if (i0 < 0) goto L2;
-            i0 = F_17.F3879(m);
-            l7 = i0;
-            i0 = *(int*)(M + (uint)l0 + 116UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l0 + 56UL);
-            l3 = i0;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            i0 = F_41.F9893(m, l2, (l1 + 8), 11611904, 11611908, 1);
-            l5 = i0;
-            if (l5 == (-1)) goto L18;
-            i0 = *(int*)(M + (uint)11611904);
-            l2 = i0;
-            i0 = F_41.F9893(m, l3, (l1 + 12), 11611896, 11611900, 1);
-            l6 = i0;
-            if (l6 == (-1)) goto L18;
-            i0 = *(int*)(M + (uint)11611896);
-            l3 = i0;
-            i4 = F_42.F10052(m, l2);
-            i7 = F_42.F10052(m, l3);
-            i1 = F38(m, l5, 0, l2, i4, l6, l3, i7);
-            l2 = (i1 & 65535);
-            if (l2 == 0)
-            {
-                i0 = 0;
-                goto L19;
-            }
-            *(int*)(M + (uint)11611864) = l2;
-            i0 = (-1);
-            L19:;
-            goto L17;
-            L18:;
-            *(int*)(M + (uint)11611864) = 44;
-            i0 = (-1);
-            L17:;
-            l2 = i0;
-            m.G0 = (l1 + 16);
-            F_17.F3880(m, l7);
-            if (!(l2 == 0)) goto L21;
-            l4 = 11253016;
-            goto L2;
-            L21:;
-            i0 = F_36.F8615(m, (l0 + 84), (l0 + 24));
-            l4 = i0;
-            goto L2;
-            L5:;
-            l4 = 0;
-            L2:;
-            F_36.F8604(m, (l0 + 84));
-            F_36.F8604(m, (l0 + 24));
-            m.G0 = (l0 + 176);
-            return l4;
-        }
-    }
-
-    internal static int F8615(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11216056);
-            i1 = *(int*)(M + (uint)(l0 + 52));
-            i2 = *(int*)(M + (uint)(l1 + 52));
-            i0 = F_16.F3738(m, i0, i1, i2);
-            i0 = 0;
-            return i0;
-        }
-    }
-
-    internal static int F8616(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int l12 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 80);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l6 = i0;
-            W.Copy(m.Mem0, (uint)(l4 + 16), m.Mem0, (uint)10647864, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | (((uint)l2 > (uint)1) ? 1 : 0)) | l3) != 0)) goto L4;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536024, 0, 1, 0, 0, (l4 + 76));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            l0 = 0;
-            if (!((0 - l6) != l2)) goto L7;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 16));
-            if (i0 == 0) goto L5;
-            i0 = *(int*)(M + (uint)l4 + 68UL);
-            l5 = i0;
-            L7:;
-            i1 = ((l5 != 0) ? l5 : 11253016);
-            *(int*)(M + (uint)l4) = i1;
-            i0 = F_22.F4807(m, 8461419, 8600022, l4);
-            if (i0 < 0) goto L2;
-            l6 = 0;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)l4 + 48UL);
-            l3 = i0;
-            if (!(l3 == 0)) goto L10;
-            l3 = 8657811;
-            goto L8;
-            L10:;
-            i0 = *(int*)(M + (uint)(l5 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            l6 = ((i0 & 8) >>> 3);
-            L8:;
-            i0 = F_17.F3879(m);
-            l12 = i0;
-            i0 = F_41.F9910(m, l3);
-            l3 = i0;
-            F_17.F3880(m, l12);
-            if (!(l3 != 0)) goto L13;
-            l0 = 0;
-            i0 = F_3.F1195(m, 0);
-            l1 = i0;
-            if (l1 == 0) goto L11;
-            L14:;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = F_17.F3879(m);
-            l12 = i0;
-            i0 = F_41.F9851(m, l3);
-            l2 = i0;
-            F_17.F3880(m, l12);
-            if (!(l2 == 0)) goto L18;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11611864);
-            if (!(i0 == 0)) goto L20;
-            l0 = l1;
-            goto L11;
-            L20:;
-            i0 = F_36.F8607(m, l5);
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L11;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L11;
-            goto L16;
-            L18:;
-            l0 = (l2 + 9);
-            i0 = (int)*(byte*)(M + (uint)l0);
-            if (i0 != 46) goto L21;
-            l8 = l0;
-            if ((l8 & 3) == 0) goto L24;
-            if (!(i0 == 0)) goto L26;
-            i0 = 0;
-            goto L22;
-            L26:;
-            l8 = (l0 + 1);
-            if ((l8 & 3) == 0) goto L24;
-            i0 = (int)*(byte*)(M + (uint)l8);
-            if (i0 == 0) goto L23;
-            l8 = (l0 + 2);
-            if ((l8 & 3) == 0) goto L24;
-            i0 = (int)*(byte*)(M + (uint)l8);
-            if (i0 == 0) goto L23;
-            l8 = (l0 + 3);
-            if ((l8 & 3) == 0) goto L24;
-            i0 = (int)*(byte*)(M + (uint)l8);
-            if (i0 == 0) goto L23;
-            l8 = (l0 + 4);
-            if ((l8 & 3) != 0) goto L23;
-            L24:;
-            l9 = (l8 - 4);
-            l8 = (l8 - 5);
-            L27:;
-            l8 = (l8 + 4);
-            l9 = (l9 + 4);
-            i1 = *(int*)(M + (uint)l9);
-            l10 = i1;
-            if ((((16843008 - l10) | l10) & (-2139062144)) == (-2139062144)) goto L27;
-            L28:;
-            l8 = (l8 + 1);
-            i0 = (int)*(byte*)(M + (uint)l9);
-            l11 = i0;
-            l9 = (l9 + 1);
-            if (l11 != 0) goto L28;
-            L23:;
-            i0 = (l8 - l0);
-            L22:;
-            l7 = i0;
-            if (l7 == 1) goto L14;
-            if (l7 != 2) goto L21;
-            i0 = (int)*(byte*)(M + (uint)(l2 + 10));
-            if (i0 == 46) goto L14;
-            L21:;
-            l8 = l0;
-            if ((l8 & 3) == 0) goto L31;
-            i0 = (int)*(byte*)(M + (uint)l0);
-            if (!(i0 == 0)) goto L33;
-            i0 = 0;
-            goto L29;
-            L33:;
-            l8 = (l0 + 1);
-            if ((l8 & 3) == 0) goto L31;
-            i0 = (int)*(byte*)(M + (uint)l8);
-            if (i0 == 0) goto L30;
-            l8 = (l0 + 2);
-            if ((l8 & 3) == 0) goto L31;
-            i0 = (int)*(byte*)(M + (uint)l8);
-            if (i0 == 0) goto L30;
-            l8 = (l0 + 3);
-            if ((l8 & 3) == 0) goto L31;
-            i0 = (int)*(byte*)(M + (uint)l8);
-            if (i0 == 0) goto L30;
-            l8 = (l0 + 4);
-            if ((l8 & 3) != 0) goto L30;
-            L31:;
-            l9 = (l8 - 4);
-            l8 = (l8 - 5);
-            L34:;
-            l8 = (l8 + 4);
-            l9 = (l9 + 4);
-            i1 = *(int*)(M + (uint)l9);
-            l10 = i1;
-            if ((((16843008 - l10) | l10) & (-2139062144)) == (-2139062144)) goto L34;
-            L35:;
-            l8 = (l8 + 1);
-            i0 = (int)*(byte*)(M + (uint)l9);
-            l11 = i0;
-            l9 = (l9 + 1);
-            if (l11 != 0) goto L35;
-            L30:;
-            i0 = (l8 - l0);
-            L29:;
-            l2 = i0;
-            if (!(l6 == 0)) goto L38;
-            i0 = F_8.F2732(m, l0, l2);
-            goto L36;
-            L38:;
-            if (!(l2 < 0)) goto L41;
-            i0 = *(int*)(M + (uint)11216412);
-            F_16.F3716(m, i0, 8515207);
-            i0 = 0;
-            goto L39;
-            L41:;
-            if (!((((l0 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) == 0)) goto L43;
-            i0 = (int)*(byte*)(M + (uint)l0);
-            i0 = ((i0 * 24) + 11301204);
-            goto L39;
-            L43:;
-            if (!(l2 == 0)) goto L45;
-            i0 = 11301184;
-            goto L39;
-            L45:;
-            i0 = F_1.F436(m, l2, 0);
-            l9 = i0;
-            if (!(l9 != 0)) goto L47;
-            if (!((((l0 == 0) ? 1 : 0) | ((l2 == 0) ? 1 : 0)) == 0)) goto L49;
-            W.Copy(m.Mem0, (uint)(l9 + 16), m.Mem0, (uint)l0, (uint)l2);
-            L49:;
-            i0 = l9;
-            goto L46;
-            L47:;
-            i0 = 0;
-            L46:;
-            L39:;
-            L36:;
-            l0 = i0;
-            if (!(l0 == 0)) goto L51;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L11;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 == 0) goto L16;
-            goto L11;
-            L51:;
-            i0 = F_3.F1205(m, l1, l0);
-            l12 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l12 == 0) goto L15;
-            if (l2 > 1073741823) goto L52;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L52;
-            F_5.F1799(m, l0);
-            L52:;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L11;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L11;
-            L16:;
-            F_5.F1799(m, l1);
-            goto L11;
-            L15:;
-            if (l2 > 1073741823) goto L14;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L14;
-            F_5.F1799(m, l0);
-            goto L14;
-            L13:;
-            i0 = F_36.F8607(m, l5);
-            goto L5;
-            L11:;
-            i0 = F_17.F3879(m);
-            l12 = i0;
-            F_41.F9850(m, l3);
-            F_17.F3880(m, l12);
-            goto L2;
-            L5:;
-            l0 = 0;
-            L2:;
-            F_36.F8604(m, (l4 + 16));
-            m.G0 = (l4 + 80);
-            return l0;
-        }
-    }
-
-    internal static int F8617(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 80);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l4 + 12), m.Mem0, (uint)10647936, (uint)60);
-            *(int*)(M + (uint)l4 + 8UL) = (-2);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536100, 1, 1, 0, 0, (l4 + 72));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = (l4 + 12);
-            i0 = F_36.F8601(m, i0, l3);
-            if (i0 == 0) goto L2;
-            i0 = l0;
-            i1 = l3;
-            if (!((l2 + l5) != 1)) goto L6;
-            i2 = *(int*)(M + (uint)(l1 + 4));
-            i2 = F_36.F8602(m, i2, (l4 + 8));
-            if (i2 == 0) goto L2;
-            i2 = *(int*)(M + (uint)l4 + 8UL);
-            goto L5;
-            L6:;
-            i2 = (-2);
-            L5:;
-            i0 = F_36.F8603(m, i0, i1, i2, 0);
-            l6 = i0;
-            L2:;
-            F_36.F8604(m, (l4 + 12));
-            m.G0 = (l4 + 80);
-            return l6;
-        }
-    }
-
-    internal static int F8618(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 96);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l4 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 24), m.Mem0, (uint)10648016, (uint)60);
-            *(int*)(M + (uint)l0 + 20UL) = (-2);
-            if (!(((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((uint)(l2 - 1) < (uint)2) ? 1 : 0)) == 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536180, 1, 2, 0, 0, (l0 + 84));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 24));
-            if (i0 == 0) goto L2;
-            l3 = 511;
-            l2 = (l2 + l4);
-            if (l2 == 1)
-            {
-                i0 = (-2);
-                goto L5;
-            }
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l4 = i0;
-            if (!(l4 != 0)) goto L7;
-            i0 = F_3.F1294(m, l4);
-            l3 = i0;
-            if (!(l3 == (-1))) goto L9;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L2;
-            L9:;
-            if (l2 == 2)
-            {
-                i0 = (-2);
-                goto L5;
-            }
-            L7:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_36.F8602(m, i0, (l0 + 20));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)l0 + 20UL);
-            L5:;
-            l1 = i0;
-            i1 = *(int*)(M + (uint)l0 + 76UL);
-            l4 = i1;
-            *(int*)(M + (uint)l0) = l4;
-            *(int*)(M + (uint)l0 + 4UL) = l3;
-            i1 = ((l1 == (-2)) ? (-1) : l1);
-            *(int*)(M + (uint)l0 + 8UL) = i1;
-            i0 = F_22.F4807(m, 8461456, 8501257, l0);
-            if (i0 < 0) goto L2;
-            i0 = F_17.F3879(m);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l0 + 56UL);
-            l2 = i0;
-            if (!(l1 != (-2))) goto L12;
-            i0 = (int)*(byte*)(M + (uint)l2);
-            if (i0 != 47) goto L14;
-            i0 = F_41.F9909(m, l2);
-            goto L13;
-            L14:;
-            i0 = F_41.F9884(m, l1, l2);
-            L13:;
-            goto L10;
-            L12:;
-            i0 = F_41.F9909(m, l2);
-            L10:;
-            l1 = i0;
-            F_17.F3880(m, l6);
-            l5 = 11253016;
-            if (l1 >= 0) goto L2;
-            i0 = F_36.F8607(m, l4);
-            l5 = i0;
-            L2:;
-            F_36.F8604(m, (l0 + 24));
-            m.G0 = (l0 + 96);
-            return l5;
-        }
-    }
-
-    internal static int F8619(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 112);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l4 + 4), m.Mem0, (uint)10648124, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 3) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536276, 3, 3, 0, 0, (l4 - (-64)));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 4));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l9 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l10 = i0;
-            l2 = (l2 + l5);
-            l3 = (l2 - 3);
-            if (!(l3 == 0)) goto L11;
-            l5 = 0;
-            goto L9;
-            L11:;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            l5 = i0;
-            if (l5 == 0) goto L12;
-            l3 = (l2 - 4);
-            if (l3 != 0) goto L12;
-            goto L9;
-            L12:;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            l11 = i0;
-            if (l11 == 0) goto L13;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L13;
-            goto L9;
-            L13:;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 20));
-            l6 = i0;
-            if (!(l6 == 0)) goto L15;
-            l6 = 0;
-            goto L8;
-            L15:;
-            i0 = F_5.F1822(m, l6);
-            l6 = i0;
-            if (l6 < 0) goto L2;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L8;
-            L9:;
-            l2 = 0;
-            goto L7;
-            L8:;
-            i0 = *(int*)(M + (uint)(l1 + 24));
-            l7 = i0;
-            if (l7 == 0) goto L16;
-            i0 = F_5.F1822(m, l7);
-            l2 = i0;
-            if (l2 < 0) goto L2;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L16;
-            l7 = 0;
-            goto L7;
-            L16:;
-            i0 = *(int*)(M + (uint)(l1 + 28));
-            l7 = i0;
-            if (l7 == 0) goto L17;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L17;
-            i0 = 0;
-            goto L5;
-            L17:;
-            i0 = *(int*)(M + (uint)(l1 + 32));
-            l8 = i0;
-            if ((((l8 == 0) ? 1 : 0) | (((uint)l3 >= (uint)2) ? 1 : 0)) != 0) goto L6;
-            L7:;
-            i0 = 0;
-            goto L5;
-            L6:;
-            i0 = *(int*)(M + (uint)(l1 + 36));
-            L5:;
-            l1 = i0;
-            i0 = F_36.F8620(m, 0, l0, (l4 + 4), l10, l9, l5, l11, l6, l2, l7, l8, l1);
-            l8 = i0;
-            L2:;
-            F_36.F8604(m, (l4 + 4));
-            m.G0 = (l4 + 112);
-            return l8;
-        }
-    }
-
-    internal static int F8620(PythonModule m, int l0, int l1, int l2, int l3, int l4, int l5, int l6, int l7, int l8, int l9, int l10, int l11)
-    {
-        unchecked
-        {
-            int l12 = 0;
-            int l13 = 0;
-            int l14 = 0;
-            int l15 = 0;
-            int l16 = 0;
-            int l17 = 0;
-            int l18 = 0;
-            int l19 = 0;
-            int l20 = 0;
-            int l21 = 0;
-            int l22 = 0;
-            int l23 = 0;
-            int l24 = 0;
-            int l25 = 0;
-            int l26 = 0;
-            int l27 = 0;
-            int l28 = 0;
-            int l29 = 0;
-            int l30 = 0;
-            int l31 = 0;
-            int l32 = 0;
-            int l33 = 0;
-            int l34 = 0;
-            int l35 = 0;
-            int l36 = 0;
-            int l37 = 0;
-            int l38 = 0;
-            int l39 = 0;
-            int l40 = 0;
-            int l41 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l12 = (i0 - 272);
-            m.G0 = l12;
-            i0 = ((l0 != 0) ? 8473032 : 8476264);
-            l14 = i0;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 6) == 0)) goto L5;
-            *(int*)(M + (uint)l12) = l14;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8398865, l12);
-            goto L3;
-            L5:;
-            i0 = F_0.F258(m, l3);
-            l29 = i0;
-            if (!(l29 <= 0)) goto L7;
-            *(int*)(M + (uint)l12 + 16UL) = l14;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8389867, (l12 + 16));
-            goto L3;
-            L7:;
-            i0 = F_0.F272(m, l4);
-            if (!((i0 | ((l4 == 11253016) ? 1 : 0)) == 0)) goto L9;
-            *(int*)(M + (uint)l12 + 32UL) = l14;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8527986, (l12 + 32));
-            goto L3;
-            L9:;
-            if ((((l11 == 0) ? 1 : 0) | ((l11 == 11253016) ? 1 : 0)) != 0) goto L10;
-            i0 = *(int*)(M + (uint)(l11 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            if ((i0 & 67108864) != 0) goto L10;
-            *(int*)(M + (uint)l12 + 192UL) = l14;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8528423, (l12 + 192));
-            goto L3;
-            L10:;
-            if ((uint)l29 > (uint)536870910) goto L13;
-            i0 = F_5.F2021(m, ((l29 << 2) + 4));
-            l25 = i0;
-            if (l25 == 0) goto L13;
-            l13 = (l3 + 4);
-            l26 = l25;
-            L14:;
-            if (l21 == l29) goto L11;
-            i2 = *(int*)(M + (uint)l13);
-            i2 = *(int*)(M + (uint)(i2 + 52));
-            i2 = *(int*)(M + (uint)(i2 + 12));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l3, l21); }
-            l19 = i0;
-            if (l19 == 0) goto L12;
-            i0 = F_37.F8694(m, l19, l26);
-            l41 = i0;
-            i0 = *(int*)(M + (uint)l19);
-            l20 = i0;
-            if (l20 > 1073741823) goto L15;
-            l20 = (l20 - 1);
-            *(int*)(M + (uint)l19) = l20;
-            if (l20 != 0) goto L15;
-            F_5.F1799(m, l19);
-            L15:;
-            if (l41 == 0) goto L12;
-            l26 = (l26 + 4);
-            l21 = (l21 + 1);
-            goto L14;
-            L13:;
-            i0 = F_16.F3736(m);
-            l25 = 0;
-            goto L3;
-            L12:;
-            F_37.F8695(m, l25, l21);
-            l25 = 0;
-            l29 = l21;
-            goto L3;
-            L11:;
-            l21 = 0;
-            *(int*)(M + (uint)(l25 + (l29 << 2))) = 0;
-            i0 = *(int*)(M + (uint)l25);
-            i0 = (int)*(byte*)(M + (uint)i0);
-            if (!(i0 == 0)) goto L17;
-            *(int*)(M + (uint)l12 + 48UL) = l14;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8389828, (l12 + 48));
-            goto L2;
-            L17:;
-            if (!(l4 == 11253016)) goto L26;
-            i0 = *(int*)(M + (uint)11611892);
-            l19 = i0;
-            goto L24;
-            L26:;
-            *(int*)(M + (uint)l12 + 216UL) = 0;
-            *(int*)(M + (uint)l12 + 196UL) = 0;
-            i0 = F_0.F186(m, l4);
-            l26 = i0;
-            if (l26 < 0) goto L2;
-            if (!((uint)l26 <= (uint)536870910)) goto L29;
-            i0 = F_5.F2021(m, ((l26 << 2) + 4));
-            l19 = i0;
-            if (l19 != 0) goto L27;
-            L29:;
-            i0 = F_16.F3736(m);
-            goto L2;
-            L27:;
-            i0 = F_0.F276(m, l4);
-            l30 = i0;
-            if (l30 == 0) goto L20;
-            i0 = F_0.F279(m, l4);
-            l27 = i0;
-            if (l27 == 0) goto L20;
-            i0 = *(int*)(M + (uint)(l30 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 2) == 0) goto L23;
-            i0 = *(int*)(M + (uint)(l27 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 2) == 0) goto L23;
-            l31 = l19;
-            L30:;
-            if (!(l22 != l26)) goto L32;
-            i0 = F_3.F1198(m, l30, l22);
-            l23 = i0;
-            if (!(l23 == 0)) goto L34;
-            l24 = 0;
-            l23 = 0;
-            goto L18;
-            L34:;
-            i0 = F_3.F1198(m, l27, l22);
-            l24 = i0;
-            if (!(l24 == 0)) goto L36;
-            l24 = 0;
-            goto L18;
-            L36:;
-            l37 = (l12 + 216);
-            l40 = 0;
-            if (!(l23 == 0)) goto L39;
-            i0 = *(int*)(M + (uint)l37);
-            l36 = i0;
-            i0 = *(int*)(M + (uint)l36);
-            l38 = i0;
-            if (l38 > 1073741823) goto L40;
-            l38 = (l38 - 1);
-            *(int*)(M + (uint)l36) = l38;
-            if (l38 != 0) goto L40;
-            F_5.F1799(m, l36);
-            L40:;
-            *(int*)(M + (uint)l37) = 0;
-            i0 = 1;
-            goto L37;
-            L39:;
-            i0 = F_36.F8595(m, l23);
-            l38 = i0;
-            if (l38 == 0) goto L41;
-            i0 = *(int*)(M + (uint)(l38 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 8) != 0)) goto L44;
-            l36 = l38;
-            goto L42;
-            L44:;
-            i0 = F_7.F2712(m, l38);
-            l36 = i0;
-            i0 = *(int*)(M + (uint)l38);
-            l39 = i0;
-            if (l39 > 1073741823) goto L45;
-            l39 = (l39 - 1);
-            *(int*)(M + (uint)l38) = l39;
-            if (l39 != 0) goto L45;
-            F_5.F1799(m, l38);
-            L45:;
-            if (l36 == 0) goto L41;
-            L42:;
-            i0 = *(int*)(M + (uint)(l36 + 8));
-            i1 = F_42.F10052(m, (l36 + 16));
-            if (!(i0 != i1)) goto L47;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8519960);
-            i0 = *(int*)(M + (uint)l36);
-            l37 = i0;
-            if (l37 > 1073741823) goto L41;
-            l37 = (l37 - 1);
-            *(int*)(M + (uint)l36) = l37;
-            if (l37 != 0) goto L41;
-            F_5.F1799(m, l36);
-            i0 = 0;
-            goto L37;
-            L47:;
-            *(int*)(M + (uint)l37) = l36;
-            l40 = 131072;
-            L41:;
-            i0 = l40;
-            L37:;
-            if (i0 == 0) goto L18;
-            l37 = (l12 + 196);
-            l40 = 0;
-            if (!(l24 == 0)) goto L50;
-            i0 = *(int*)(M + (uint)l37);
-            l36 = i0;
-            i0 = *(int*)(M + (uint)l36);
-            l38 = i0;
-            if (l38 > 1073741823) goto L51;
-            l38 = (l38 - 1);
-            *(int*)(M + (uint)l36) = l38;
-            if (l38 != 0) goto L51;
-            F_5.F1799(m, l36);
-            L51:;
-            *(int*)(M + (uint)l37) = 0;
-            i0 = 1;
-            goto L48;
-            L50:;
-            i0 = F_36.F8595(m, l24);
-            l38 = i0;
-            if (l38 == 0) goto L52;
-            i0 = *(int*)(M + (uint)(l38 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 8) != 0)) goto L55;
-            l36 = l38;
-            goto L53;
-            L55:;
-            i0 = F_7.F2712(m, l38);
-            l36 = i0;
-            i0 = *(int*)(M + (uint)l38);
-            l39 = i0;
-            if (l39 > 1073741823) goto L56;
-            l39 = (l39 - 1);
-            *(int*)(M + (uint)l38) = l39;
-            if (l39 != 0) goto L56;
-            F_5.F1799(m, l38);
-            L56:;
-            if (l36 == 0) goto L52;
-            L53:;
-            i0 = *(int*)(M + (uint)(l36 + 8));
-            i1 = F_42.F10052(m, (l36 + 16));
-            if (!(i0 != i1)) goto L58;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8519960);
-            i0 = *(int*)(M + (uint)l36);
-            l37 = i0;
-            if (l37 > 1073741823) goto L52;
-            l37 = (l37 - 1);
-            *(int*)(M + (uint)l36) = l37;
-            if (l37 != 0) goto L52;
-            F_5.F1799(m, l36);
-            i0 = 0;
-            goto L48;
-            L58:;
-            *(int*)(M + (uint)l37) = l36;
-            l40 = 131072;
-            L52:;
-            i0 = l40;
-            L48:;
-            if (i0 == 0) goto L18;
-            i0 = *(int*)(M + (uint)l12 + 216UL);
-            l14 = i0;
-            i0 = *(int*)(M + (uint)(l14 + 8));
-            if (!(i0 != 0)) goto L61;
-            i0 = F_42.F10046(m, (l14 + 17), 61);
-            if (i0 == 0) goto L59;
-            L61:;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8531920);
-            goto L18;
-            L59:;
-            *(int*)(M + (uint)l12 + 176UL) = (l14 + 16);
-            i1 = *(int*)(M + (uint)l12 + 196UL);
-            *(int*)(M + (uint)l12 + 180UL) = (i1 + 16);
-            i0 = m.G0;
-            l34 = (i0 - 16);
-            m.G0 = l34;
-            l18 = (l12 + 176);
-            *(int*)(M + (uint)l34 + 12UL) = l18;
-            l13 = 8452113;
-            i0 = m.G0;
-            l16 = (i0 - 640);
-            m.G0 = l16;
-            *(long*)(M + (uint)l16 + 88UL) = 0L;
-            *(long*)(M + (uint)l16 + 80UL) = 0L;
-            *(long*)(M + (uint)l16 + 72UL) = 0L;
-            i0 = (l16 + 72);
-            l37 = 8452113;
-            if ((l37 & 3) == 0) goto L66;
-            i1 = (int)*(byte*)(M + (uint)8452113);
-            if (!(i1 == 0)) goto L68;
-            i1 = 0;
-            goto L64;
-            L68:;
-            l37 = 8452114;
-            if ((l37 & 3) == 0) goto L66;
-            i1 = (int)*(byte*)(M + (uint)8452114);
-            if (i1 == 0) goto L65;
-            l37 = 8452115;
-            if ((l37 & 3) == 0) goto L66;
-            i1 = (int)*(byte*)(M + (uint)8452115);
-            if (i1 == 0) goto L65;
-            l37 = 8452116;
-            if ((l37 & 3) == 0) goto L66;
-            i1 = (int)*(byte*)(M + (uint)8452116);
-            if (i1 == 0) goto L65;
-            l37 = 8452117;
-            if ((l37 & 3) != 0) goto L65;
-            L66:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L69:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i2 = *(int*)(M + (uint)l38);
-            l39 = i2;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L69;
-            L70:;
-            l37 = (l37 + 1);
-            i1 = (int)*(byte*)(M + (uint)l38);
-            l40 = i1;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L70;
-            L65:;
-            i1 = (l37 - 8452113);
-            L64:;
-            i0 = F_1.F439(m, i0, i1);
-            l17 = i0;
-            if (l17 == 0) goto L63;
-            *(int*)(M + (uint)l16 + 88UL) = 1;
-            l35 = ((l16 + 608) | 2);
-            L71:;
-            i0 = (int)*(byte*)(M + (uint)l13);
-            l15 = i0;
-            if (!(l15 != 37)) goto L78;
-            if (l15 != 0) goto L76;
-            i0 = F_1.F440(m, (l16 + 72), l17);
-            goto L62;
-            L78:;
-            l14 = (l13 + 1);
-            L79:;
-            l15 = l14;
-            l14 = (l15 + 1);
-            i0 = (int)*(byte*)(M + (uint)l15);
-            l15 = i0;
-            i0 = (int)*(byte*)(M + (uint)((l15 << 2) + 8925216));
-            if ((i0 & 4) != 0) goto L79;
-            if (!(l15 != 46)) goto L82;
-            l14 = (l14 - 1);
-            l20 = 0;
-            goto L80;
-            L82:;
-            l20 = 0;
-            L83:;
-            i0 = (int)*(byte*)(M + (uint)l14);
-            l15 = i0;
-            i0 = (int)*(byte*)(M + (uint)((l15 << 2) + 8925216));
-            if ((i0 & 4) == 0) goto L80;
-            l14 = (l14 + 1);
-            l20 = (((int)(sbyte)l15 + (l20 * 10)) - 48);
-            goto L83;
-            L80:;
-            l14 = (l14 + 1);
-            L86:;
-            l15 = (l15 & 255);
-            i0 = (0 ^ ((l15 ^ 0) & -(((l15 != 37)) ? 1 : 0)));
-            if (!(i0 == 0)) goto L88;
-            l15 = 1;
-            i0 = (l14 - 1);
-            goto L85;
-            L88:;
-            i0 = (int)*(byte*)(M + (uint)((l15 << 2) + 8925216));
-            if (!((i0 & 3) == 0)) goto L90;
-            i0 = (int)*(byte*)(M + (uint)l14);
-            l15 = i0;
-            l14 = (l14 + 1);
-            goto L86;
-            L90:;
-            l41 = (l14 - 1);
-            if (!(l15 != 108)) goto L94;
-            if (l15 == 122) goto L92;
-            goto L91;
-            L94:;
-            l33 = 1;
-            l15 = 0;
-            i0 = (int)*(byte*)(M + (uint)l14);
-            l28 = i0;
-            if (l28 == 100) goto L84;
-            if (l28 != 117) goto L91;
-            goto L84;
-            L92:;
-            l33 = 0;
-            l15 = 1;
-            i0 = (int)*(byte*)(M + (uint)l14);
-            l28 = i0;
-            if ((((l28 == 100) ? 1 : 0) | ((l28 == 117) ? 1 : 0)) != 0) goto L84;
-            L91:;
-            l15 = 1;
-            i0 = l41;
-            L85:;
-            l14 = i0;
-            l33 = 1;
-            L84:;
-            i1 = *(int*)(M + (uint)l16 + 80UL);
-            l32 = (i1 + ((l14 ^ (-1)) + l13));
-            *(int*)(M + (uint)l16 + 80UL) = l32;
-            i0 = (int)*(byte*)(M + (uint)l14);
-            l28 = i0;
-            switch ((l28 - 112))
-            {
-            case 0:
-            {
-                goto L97;
-            }
-            case 1: case 2: case 4: case 6: case 7:
-            {
-                goto L104;
-            }
-            case 3:
-            {
-                goto L98;
-            }
-            case 5:
-            {
-                goto L101;
-            }
-            case 8:
-            {
-                goto L99;
-            }
-            default:
-            {
-                goto L105;
-            }
-            }
-            L105:;
-            switch ((l28 - 99))
-            {
-            case 0:
-            {
-                goto L103;
-            }
-            case 1:
-            {
-                goto L102;
-            }
-            case 2: case 3: case 4: case 5:
-            {
-                goto L104;
-            }
-            case 6:
-            {
-                goto L100;
-            }
-            default:
-            {
-                goto L106;
-            }
-            }
-            L106:;
-            if (l28 == 37) goto L96;
-            if (l28 != 0) goto L104;
-            *(int*)(M + (uint)l16 + 80UL) = (l32 + 1);
-            L104:;
-            l14 = (l16 + 72);
-            i0 = l14;
-            i1 = l17;
-            i2 = l13;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L109;
-            i3 = (int)*(byte*)(M + (uint)l13);
-            if (!(i3 == 0)) goto L111;
-            i3 = 0;
-            goto L107;
-            L111:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L109;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L108;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L109;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L108;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L109;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L108;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L108;
-            L109:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L112:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i4 = *(int*)(M + (uint)l38);
-            l39 = i4;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L112;
-            L113:;
-            l37 = (l37 + 1);
-            i3 = (int)*(byte*)(M + (uint)l38);
-            l40 = i3;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L113;
-            L108:;
-            i3 = (l37 - l13);
-            L107:;
-            i0 = F_1.F441(m, i0, i1, i2, i3);
-            l13 = i0;
-            if (l13 == 0) goto L74;
-            i0 = F_1.F440(m, l14, l13);
-            goto L62;
-            L103:;
-            i0 = *(int*)(M + (uint)l18);
-            l15 = i0;
-            if ((uint)l15 > (uint)255) goto L75;
-            *(int*)(M + (uint)l16 + 80UL) = (l32 + 1);
-            l18 = (l18 + 4);
-            goto L95;
-            L102:;
-            i1 = *(int*)(M + (uint)l18);
-            *(int*)(M + (uint)l16) = i1;
-            l13 = (l16 + 608);
-            i1 = ((l33 != 0) ? 8573391 : 8556223);
-            i1 = (8559905 ^ ((i1 ^ 8559905) & -(((l15 != 0)) ? 1 : 0)));
-            i0 = F_41.F10031(m, l13, i1, l16);
-            i0 = (l16 + 72);
-            i1 = l17;
-            i2 = l13;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L116;
-            i3 = (int)*(byte*)(M + (uint)l13);
-            if (!(i3 == 0)) goto L118;
-            i3 = 0;
-            goto L114;
-            L118:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L116;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L115;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L116;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L115;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L116;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L115;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L115;
-            L116:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L119:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i4 = *(int*)(M + (uint)l38);
-            l39 = i4;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L119;
-            L120:;
-            l37 = (l37 + 1);
-            i3 = (int)*(byte*)(M + (uint)l38);
-            l40 = i3;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L120;
-            L115:;
-            i3 = (l37 - l13);
-            L114:;
-            i0 = F_1.F441(m, i0, i1, i2, i3);
-            l17 = i0;
-            if (l17 == 0) goto L74;
-            goto L73;
-            L101:;
-            i1 = *(int*)(M + (uint)l18);
-            *(int*)(M + (uint)l16 + 16UL) = i1;
-            l13 = (l16 + 608);
-            i1 = ((l33 != 0) ? 8397150 : 8396755);
-            i1 = (8397006 ^ ((i1 ^ 8397006) & -(((l15 != 0)) ? 1 : 0)));
-            i0 = F_41.F10031(m, l13, i1, (l16 + 16));
-            i0 = (l16 + 72);
-            i1 = l17;
-            i2 = l13;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L123;
-            i3 = (int)*(byte*)(M + (uint)l13);
-            if (!(i3 == 0)) goto L125;
-            i3 = 0;
-            goto L121;
-            L125:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L123;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L122;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L123;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L122;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L123;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L122;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L122;
-            L123:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L126:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i4 = *(int*)(M + (uint)l38);
-            l39 = i4;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L126;
-            L127:;
-            l37 = (l37 + 1);
-            i3 = (int)*(byte*)(M + (uint)l38);
-            l40 = i3;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L127;
-            L122:;
-            i3 = (l37 - l13);
-            L121:;
-            i0 = F_1.F441(m, i0, i1, i2, i3);
-            l17 = i0;
-            if (l17 != 0) goto L73;
-            goto L74;
-            L100:;
-            i1 = *(int*)(M + (uint)l18);
-            *(int*)(M + (uint)l16 + 32UL) = i1;
-            l13 = (l16 + 608);
-            i0 = F_41.F10031(m, l13, 8501982, (l16 + 32));
-            i0 = (l16 + 72);
-            i1 = l17;
-            i2 = l13;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L130;
-            i3 = (int)*(byte*)(M + (uint)l13);
-            if (!(i3 == 0)) goto L132;
-            i3 = 0;
-            goto L128;
-            L132:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L130;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L129;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L130;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L129;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L130;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L129;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L129;
-            L130:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L133:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i4 = *(int*)(M + (uint)l38);
-            l39 = i4;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L133;
-            L134:;
-            l37 = (l37 + 1);
-            i3 = (int)*(byte*)(M + (uint)l38);
-            l40 = i3;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L134;
-            L129:;
-            i3 = (l37 - l13);
-            L128:;
-            i0 = F_1.F441(m, i0, i1, i2, i3);
-            l17 = i0;
-            if (l17 != 0) goto L73;
-            goto L74;
-            L99:;
-            i1 = *(int*)(M + (uint)l18);
-            *(int*)(M + (uint)l16 + 48UL) = i1;
-            l13 = (l16 + 608);
-            i0 = F_41.F10031(m, l13, 8395046, (l16 + 48));
-            i0 = (l16 + 72);
-            i1 = l17;
-            i2 = l13;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L137;
-            i3 = (int)*(byte*)(M + (uint)l13);
-            if (!(i3 == 0)) goto L139;
-            i3 = 0;
-            goto L135;
-            L139:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L137;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L136;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L137;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L136;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L137;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L136;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L136;
-            L137:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L140:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i4 = *(int*)(M + (uint)l38);
-            l39 = i4;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L140;
-            L141:;
-            l37 = (l37 + 1);
-            i3 = (int)*(byte*)(M + (uint)l38);
-            l40 = i3;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L141;
-            L136:;
-            i3 = (l37 - l13);
-            L135:;
-            i0 = F_1.F441(m, i0, i1, i2, i3);
-            l17 = i0;
-            if (l17 != 0) goto L73;
-            goto L74;
-            L98:;
-            i0 = *(int*)(M + (uint)l18);
-            l13 = i0;
-            if (!(l20 > 0)) goto L144;
-            l15 = 0;
-            L145:;
-            if (l15 == l20) goto L142;
-            i0 = (int)*(byte*)(M + (uint)(l13 + l15));
-            if (!(i0 != 0)) goto L147;
-            l15 = (l15 + 1);
-            goto L145;
-            L147:;
-            l20 = l15;
-            goto L142;
-            L144:;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L150;
-            i0 = (int)*(byte*)(M + (uint)l13);
-            if (!(i0 == 0)) goto L152;
-            i0 = 0;
-            goto L148;
-            L152:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L150;
-            i0 = (int)*(byte*)(M + (uint)l37);
-            if (i0 == 0) goto L149;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L150;
-            i0 = (int)*(byte*)(M + (uint)l37);
-            if (i0 == 0) goto L149;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L150;
-            i0 = (int)*(byte*)(M + (uint)l37);
-            if (i0 == 0) goto L149;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L149;
-            L150:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L153:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i1 = *(int*)(M + (uint)l38);
-            l39 = i1;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L153;
-            L154:;
-            l37 = (l37 + 1);
-            i0 = (int)*(byte*)(M + (uint)l38);
-            l40 = i0;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L154;
-            L149:;
-            i0 = (l37 - l13);
-            L148:;
-            l20 = i0;
-            L142:;
-            i0 = F_1.F441(m, (l16 + 72), l17, l13, l20);
-            l17 = i0;
-            if (l17 != 0) goto L73;
-            goto L74;
-            L97:;
-            i1 = *(int*)(M + (uint)l18);
-            *(int*)(M + (uint)l16 + 64UL) = i1;
-            l13 = (l16 + 608);
-            i0 = F_41.F10031(m, l13, 8474755, (l16 - (-64)));
-            i0 = (int)*(byte*)(M + (uint)l16 + 609UL);
-            l15 = i0;
-            if (!(l15 != 88)) goto L157;
-            if (l15 == 120) goto L155;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L160;
-            i0 = (int)*(byte*)(M + (uint)l13);
-            if (!(i0 == 0)) goto L162;
-            i0 = 0;
-            goto L158;
-            L162:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L160;
-            i0 = (int)*(byte*)(M + (uint)l37);
-            if (i0 == 0) goto L159;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L160;
-            i0 = (int)*(byte*)(M + (uint)l37);
-            if (i0 == 0) goto L159;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L160;
-            i0 = (int)*(byte*)(M + (uint)l37);
-            if (i0 == 0) goto L159;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L159;
-            L160:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L163:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i1 = *(int*)(M + (uint)l38);
-            l39 = i1;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L163;
-            L164:;
-            l37 = (l37 + 1);
-            i0 = (int)*(byte*)(M + (uint)l38);
-            l40 = i0;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L164;
-            L159:;
-            i0 = (l37 - l13);
-            L158:;
-            l15 = (i0 + 1);
-            if (!(l15 != 0)) goto L166;
-            W.Copy(m.Mem0, (uint)l35, m.Mem0, (uint)l13, (uint)l15);
-            L166:;
-            *(byte*)(M + (uint)l16 + 608UL) = (byte)48;
-            L157:;
-            *(byte*)(M + (uint)l16 + 609UL) = (byte)120;
-            L155:;
-            l13 = (l16 + 608);
-            i0 = (l16 + 72);
-            i1 = l17;
-            i2 = l13;
-            l37 = l13;
-            if ((l37 & 3) == 0) goto L169;
-            i3 = (int)*(byte*)(M + (uint)l13);
-            if (!(i3 == 0)) goto L171;
-            i3 = 0;
-            goto L167;
-            L171:;
-            l37 = (l13 + 1);
-            if ((l37 & 3) == 0) goto L169;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L168;
-            l37 = (l13 + 2);
-            if ((l37 & 3) == 0) goto L169;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L168;
-            l37 = (l13 + 3);
-            if ((l37 & 3) == 0) goto L169;
-            i3 = (int)*(byte*)(M + (uint)l37);
-            if (i3 == 0) goto L168;
-            l37 = (l13 + 4);
-            if ((l37 & 3) != 0) goto L168;
-            L169:;
-            l38 = (l37 - 4);
-            l37 = (l37 - 5);
-            L172:;
-            l37 = (l37 + 4);
-            l38 = (l38 + 4);
-            i4 = *(int*)(M + (uint)l38);
-            l39 = i4;
-            if ((((16843008 - l39) | l39) & (-2139062144)) == (-2139062144)) goto L172;
-            L173:;
-            l37 = (l37 + 1);
-            i3 = (int)*(byte*)(M + (uint)l38);
-            l40 = i3;
-            l38 = (l38 + 1);
-            if (l40 != 0) goto L173;
-            L168:;
-            i3 = (l37 - l13);
-            L167:;
-            i0 = F_1.F441(m, i0, i1, i2, i3);
-            l17 = i0;
-            if (l17 != 0) goto L73;
-            goto L74;
-            L96:;
-            *(int*)(M + (uint)l16 + 80UL) = (l32 + 1);
-            l15 = 37;
-            L95:;
-            l13 = l14;
-            L76:;
-            *(byte*)(M + (uint)l17) = (byte)l15;
-            l17 = (l17 + 1);
-            goto L72;
-            L75:;
-            i0 = *(int*)(M + (uint)11216404);
-            F_16.F3716(m, i0, 8583917);
-            L74:;
-            l36 = (l16 + 72);
-            i0 = *(int*)(M + (uint)l36);
-            l37 = i0;
-            if (l37 == 0) goto L174;
-            *(int*)(M + (uint)l36) = 0;
-            i0 = *(int*)(M + (uint)l37);
-            l36 = i0;
-            if (l36 > 1073741823) goto L174;
-            l36 = (l36 - 1);
-            *(int*)(M + (uint)l37) = l36;
-            if (l36 != 0) goto L174;
-            F_5.F1799(m, l37);
-            L174:;
-            goto L63;
-            L73:;
-            l18 = (l18 + 4);
-            l13 = l14;
-            L72:;
-            l13 = (l13 + 1);
-            goto L71;
-            L63:;
-            i0 = 0;
-            L62:;
-            l14 = i0;
-            m.G0 = (l16 + 640);
-            m.G0 = (l34 + 16);
-            if (l14 == 0) goto L18;
-            i0 = F_37.F8694(m, l14, l31);
-            if (!(i0 == 0)) goto L176;
-            l22 = (l22 + 1);
-            i0 = *(int*)(M + (uint)l14);
-            l0 = i0;
-            if (l0 > 1073741823) goto L18;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l14) = l0;
-            if (l0 != 0) goto L18;
-            F_5.F1799(m, l14);
-            goto L18;
-            L176:;
-            i0 = *(int*)(M + (uint)l23);
-            l13 = i0;
-            if (l13 > 1073741823) goto L177;
-            l13 = (l13 - 1);
-            *(int*)(M + (uint)l23) = l13;
-            if (l13 != 0) goto L177;
-            F_5.F1799(m, l23);
-            L177:;
-            i0 = *(int*)(M + (uint)l24);
-            l13 = i0;
-            if (l13 > 1073741823) goto L178;
-            l13 = (l13 - 1);
-            *(int*)(M + (uint)l24) = l13;
-            if (l13 != 0) goto L178;
-            F_5.F1799(m, l24);
-            L178:;
-            i0 = *(int*)(M + (uint)l12 + 216UL);
-            l13 = i0;
-            if (l13 == 0) goto L179;
-            *(int*)(M + (uint)l12 + 216UL) = 0;
-            i0 = *(int*)(M + (uint)l13);
-            l15 = i0;
-            if (l15 > 1073741823) goto L179;
-            l15 = (l15 - 1);
-            *(int*)(M + (uint)l13) = l15;
-            if (l15 != 0) goto L179;
-            F_5.F1799(m, l13);
-            L179:;
-            i0 = *(int*)(M + (uint)l12 + 196UL);
-            l13 = i0;
-            if (l13 == 0) goto L180;
-            *(int*)(M + (uint)l12 + 196UL) = 0;
-            i0 = *(int*)(M + (uint)l13);
-            l15 = i0;
-            if (l15 > 1073741823) goto L180;
-            l15 = (l15 - 1);
-            *(int*)(M + (uint)l13) = l15;
-            if (l15 != 0) goto L180;
-            F_5.F1799(m, l13);
-            L180:;
-            i0 = *(int*)(M + (uint)l14);
-            l13 = i0;
-            if (l13 > 1073741823) goto L181;
-            l13 = (l13 - 1);
-            *(int*)(M + (uint)l14) = l13;
-            if (l13 != 0) goto L181;
-            F_5.F1799(m, l14);
-            L181:;
-            l22 = (l22 + 1);
-            l31 = (l31 + 4);
-            goto L30;
-            L32:;
-            i0 = *(int*)(M + (uint)l27);
-            l14 = i0;
-            if (l14 > 1073741823) goto L182;
-            l14 = (l14 - 1);
-            *(int*)(M + (uint)l27) = l14;
-            if (l14 != 0) goto L182;
-            F_5.F1799(m, l27);
-            L182:;
-            i0 = *(int*)(M + (uint)l30);
-            l14 = i0;
-            if (l14 > 1073741823) goto L183;
-            l14 = (l14 - 1);
-            *(int*)(M + (uint)l30) = l14;
-            if (l14 != 0) goto L183;
-            F_5.F1799(m, l30);
-            L183:;
-            *(int*)(M + (uint)(l19 + (l26 << 2))) = 0;
-            L24:;
-            l21 = l19;
-            i0 = ((l5 != 11253016) ? l5 : 0);
-            if (i0 != 0) goto L22;
-            l19 = 0;
-            i0 = 0;
-            goto L21;
-            L23:;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8399282, 0);
-            i0 = 0;
-            goto L19;
-            L22:;
-            l22 = 0;
-            i0 = F_3.F1195(m, 0);
-            l19 = i0;
-            if (l19 == 0) goto L1;
-            i0 = F_0.F267(m, l5, 8528574);
-            l14 = i0;
-            if (l14 == 0) goto L0;
-            l5 = (l12 + 196);
-            if (!(l5 != 0)) goto L185;
-            *(int*)(M + (uint)l5 + 8UL) = (-1);
-            *(long*)(M + (uint)l5) = (-1L);
-            L185:;
-            *(int*)(M + (uint)11611864) = 0;
-            l15 = (l14 + 16);
-            l20 = (l14 + 4);
-            l31 = (l14 + 8);
-            l16 = (l12 + 84);
-            l17 = (l14 + 12);
-            l24 = 0;
-            l23 = 0;
-            L188:;
-            i0 = *(int*)(M + (uint)l31);
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l20);
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 2) == 0)) goto L191;
-            if (l5 > l23)
-            {
-                i0 = l15;
-                goto L189;
-            }
-            goto L186;
-            L191:;
-            if (l5 <= l23) goto L186;
-            i0 = *(int*)(M + (uint)l17);
-            L189:;
-            i0 = *(int*)(M + (uint)(i0 + l24));
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l5);
-            l13 = i0;
-            if (!(l13 <= 1073741823)) goto L193;
-            *(int*)(M + (uint)l5) = (l13 + 1);
-            L193:;
-            i0 = *(int*)(M + (uint)(l5 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 4) != 0)) goto L196;
-            i0 = *(int*)(M + (uint)(l5 + 8));
-            if (i0 != 0) goto L194;
-            L196:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8533652);
-            goto L187;
-            L194:;
-            i0 = *(int*)(M + (uint)(l5 + 16));
-            i0 = F_3.F1293(m, i0);
-            switch ((i0 + 1))
-            {
-            case 0:
-            {
-                goto L200;
-            }
-            case 1:
-            {
-                goto L204;
-            }
-            case 2:
-            {
-                goto L203;
-            }
-            case 3:
-            {
-                goto L202;
-            }
-            case 4:
-            {
-                goto L201;
-            }
-            default:
-            {
-                goto L199;
-            }
-            }
-            L204:;
-            *(int*)(M + (uint)l12 + 72UL) = 3821;
-            *(int*)(M + (uint)(l12 + 80)) = (l12 + 264);
-            *(int*)(M + (uint)l16) = (l12 + 208);
-            *(int*)(M + (uint)l12 + 64UL) = (l12 + 216);
-            *(int*)(M + (uint)l12 + 68UL) = (l12 + 268);
-            *(int*)(M + (uint)l12 + 76UL) = (l12 + 212);
-            i0 = F_16.F3843(m, l5, 8423100, (l12 - (-64)));
-            if (i0 == 0) goto L187;
-            i1 = *(int*)(M + (uint)l12 + 212UL);
-            i0 = F_3.F1205(m, l19, i1);
-            if (!(i0 != 0)) goto L206;
-            i0 = *(int*)(M + (uint)l12 + 212UL);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L187;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L187;
-            goto L197;
-            L206:;
-            i0 = *(int*)(M + (uint)l12 + 268UL);
-            i0 = *(int*)(M + (uint)l12 + 212UL);
-            i0 = *(int*)(M + (uint)l12 + 264UL);
-            i0 = *(int*)(M + (uint)l12 + 208UL);
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)l12 + 212UL);
-            l13 = i0;
-            i0 = *(int*)(M + (uint)l13);
-            l18 = i0;
-            if (l18 > 1073741823) goto L198;
-            l18 = (l18 - 1);
-            *(int*)(M + (uint)l13) = l18;
-            if (l18 != 0) goto L198;
-            F_5.F1799(m, l13);
-            goto L198;
-            L203:;
-            *(int*)(M + (uint)l12 + 96UL) = (l12 + 216);
-            *(int*)(M + (uint)l12 + 100UL) = (l12 + 268);
-            i0 = F_16.F3843(m, l5, 8423257, (l12 + 96));
-            if (i0 == 0) goto L187;
-            i0 = *(int*)(M + (uint)l12 + 268UL);
-            *(int*)(M + (uint)11611864) = 0;
-            goto L198;
-            L202:;
-            *(int*)(M + (uint)l12 + 112UL) = (l12 + 216);
-            *(int*)(M + (uint)l12 + 116UL) = (l12 + 268);
-            *(int*)(M + (uint)l12 + 120UL) = (l12 + 264);
-            i0 = F_16.F3843(m, l5, 8423153, (l12 + 112));
-            if (i0 == 0) goto L187;
-            i0 = *(int*)(M + (uint)l12 + 268UL);
-            l13 = i0;
-            l18 = (l12 + 196);
-            i1 = *(int*)(M + (uint)l12 + 264UL);
-            l27 = i1;
-            if (!((((l18 == 0) ? 1 : 0) | (((uint)l27 > (uint)2) ? 1 : 0)) == 0)) goto L208;
-            *(int*)(M + (uint)(l18 + (l27 << 2))) = l13;
-            L208:;
-            *(int*)(M + (uint)11611864) = 0;
-            goto L198;
-            L201:;
-            *(int*)(M + (uint)l12 + 128UL) = (l12 + 216);
-            *(int*)(M + (uint)l12 + 132UL) = (l12 + 268);
-            i0 = F_16.F3843(m, l5, 8423203, (l12 + 128));
-            if (i0 == 0) goto L187;
-            i0 = *(int*)(M + (uint)l12 + 268UL);
-            *(int*)(M + (uint)11611864) = 0;
-            goto L198;
-            L200:;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 72));
-            l36 = i0;
-            if (!(l36 != 0)) goto L211;
-            i0 = *(int*)(M + (uint)(l36 + 4));
-            goto L210;
-            L211:;
-            i0 = 0;
-            L210:;
-            if (i0 != 0) goto L187;
-            L199:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8466539);
-            goto L187;
-            L198:;
-            i0 = *(int*)(M + (uint)l5);
-            l13 = i0;
-            if (l13 > 1073741823) goto L212;
-            l13 = (l13 - 1);
-            *(int*)(M + (uint)l5) = l13;
-            if (l13 != 0) goto L212;
-            F_5.F1799(m, l5);
-            L212:;
-            l24 = (l24 + 4);
-            l23 = (l23 + 1);
-            goto L188;
-            L197:;
-            F_5.F1799(m, l0);
-            L187:;
-            i0 = *(int*)(M + (uint)l14);
-            l0 = i0;
-            if (l0 > 1073741823) goto L213;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l14) = l0;
-            if (l0 != 0) goto L213;
-            F_5.F1799(m, l14);
-            L213:;
-            i0 = *(int*)(M + (uint)l5);
-            l0 = i0;
-            if (l0 > 1073741823) goto L214;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l5) = l0;
-            if (l0 != 0) goto L214;
-            F_5.F1799(m, l5);
-            L214:;
-            goto L0;
-            L186:;
-            i0 = *(int*)(M + (uint)l14);
-            l5 = i0;
-            if (l5 > 1073741823) goto L215;
-            l5 = (l5 - 1);
-            *(int*)(M + (uint)l14) = l5;
-            if (l5 != 0) goto L215;
-            F_5.F1799(m, l14);
-            L215:;
-            i0 = (l12 + 196);
-            L21:;
-            l5 = i0;
-            *(int*)(M + (uint)11611864) = 0;
-            if (l6 == 0)
-            {
-                i0 = 0;
-                goto L218;
-            }
-            if (l6 == 11253016)
-            {
-                i0 = 0;
-                goto L218;
-            }
-            i0 = F_3.F1294(m, l6);
-            if (!(i0 == (-1))) goto L220;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L217;
-            L220:;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = 2;
-            L218:;
-            l41 = i0;
-            if (!((l9 | l10) != 0)) goto L222;
-            i0 = *(int*)(M + (uint)11216132);
-            F_16.F3716(m, i0, 8491027);
-            goto L217;
-            L222:;
-            l6 = (l41 | ((l7 != 0) ? 1 : 0));
-            i0 = ((l8 != 0) ? (l6 | 128) : l6);
-            l6 = i0;
-            if (!((((l11 == 0) ? 1 : 0) | ((l11 == 11253016) ? 1 : 0)) != 0)) goto L224;
-            i0 = l6;
-            goto L223;
-            L224:;
-            *(int*)(M + (uint)l12 + 160UL) = (l12 + 268);
-            *(int*)(M + (uint)l12 + 164UL) = (l12 + 264);
-            i0 = F_16.F3843(m, l11, 8422954, (l12 + 160));
-            if (i0 == 0) goto L217;
-            i0 = *(int*)(M + (uint)l12 + 264UL);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)(l6 + 4));
-            i1 = *(int*)(M + (uint)(l1 + 16));
-            i1 = *(int*)(M + (uint)(i1 + 12));
-            if (!(i0 != i1)) goto L226;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8413169);
-            goto L217;
-            L226:;
-            i0 = *(int*)(M + (uint)(l6 + 16));
-            i0 = F_3.F1293(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L229;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L217;
-            L229:;
-            *(int*)(M + (uint)l12 + 216UL) = l1;
-            i0 = *(int*)(M + (uint)l12 + 268UL);
-            l1 = i0;
-            if (!(l1 != 11253016)) goto L231;
-            i0 = F_3.F1294(m, l1);
-            if (!(i0 == (-1))) goto L233;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L217;
-            L233:;
-            *(int*)(M + (uint)11611864) = 0;
-            L231:;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = 0;
-            L223:;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)(l2 + 52));
-            l1 = i0;
-            *(int*)(M + (uint)l12 + 152UL) = l4;
-            *(int*)(M + (uint)l12 + 148UL) = l3;
-            *(int*)(M + (uint)l12 + 144UL) = l1;
-            l22 = 0;
-            i0 = F_22.F4807(m, 8476261, 8599620, (l12 + 144));
-            if (i0 < 0) goto L216;
-            i0 = *(int*)(M + (uint)(l2 + 32));
-            l1 = i0;
-            if (!(l0 != 0)) goto L236;
-            i0 = F_0.F182(m, (l12 + 216), l1, l5, l25, l21);
-            goto L234;
-            L236:;
-            i0 = F_0.F182(m, (l12 + 216), l1, l5, l25, l21);
-            L234:;
-            l0 = i0;
-            if (!(l0 != 0)) goto L238;
-            *(int*)(M + (uint)11611864) = l0;
-            i0 = *(int*)(M + (uint)11216056);
-            i1 = *(int*)(M + (uint)(l2 + 52));
-            i0 = F_16.F3737(m, i0, i1);
-            goto L216;
-            L238:;
-            i0 = *(int*)(M + (uint)l12 + 216UL);
-            i0 = F_3.F1287(m, i0);
-            l22 = i0;
-            goto L216;
-            L217:;
-            l22 = 0;
-            L216:;
-            goto L0;
-            L20:;
-            l27 = 0;
-            i0 = 0;
-            L19:;
-            l23 = i0;
-            L18:;
-            F_0.F116(m, l23);
-            F_0.F116(m, l24);
-            i0 = *(int*)(M + (uint)l12 + 216UL);
-            F_0.F116(m, i0);
-            i0 = *(int*)(M + (uint)l12 + 196UL);
-            F_0.F116(m, i0);
-            F_0.F116(m, l30);
-            F_0.F116(m, l27);
-            F_37.F8695(m, l19, l22);
-            goto L2;
-            L3:;
-            l21 = 0;
-            L2:;
-            l22 = 0;
-            L1:;
-            l19 = 0;
-            L0:;
-            if (l21 == 0) goto L239;
-            i1 = *(int*)(M + (uint)11611892);
-            if (l21 == i1) goto L239;
-            F_37.F8695(m, l21, l26);
-            L239:;
-            if (!(l25 != 0)) goto L241;
-            F_37.F8695(m, l25, l29);
-            L241:;
-            F_0.F116(m, l19);
-            m.G0 = (l12 + 272);
-            return l22;
-        }
-    }
-
-    internal static int F8621(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 112);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l4 + 4), m.Mem0, (uint)10648236, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 3) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536372, 3, 3, 0, 0, (l4 - (-64)));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 4));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l9 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l10 = i0;
-            l2 = (l2 + l5);
-            l3 = (l2 - 3);
-            if (!(l3 == 0)) goto L11;
-            l5 = 0;
-            goto L9;
-            L11:;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            l11 = i0;
-            if (l11 == 0) goto L12;
-            l3 = (l2 - 4);
-            if (l3 != 0) goto L12;
-            l5 = 0;
-            goto L9;
-            L12:;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            l5 = i0;
-            if (l5 == 0) goto L13;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L13;
-            goto L9;
-            L13:;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 20));
-            l6 = i0;
-            if (!(l6 == 0)) goto L15;
-            l6 = 0;
-            goto L8;
-            L15:;
-            i0 = F_5.F1822(m, l6);
-            l6 = i0;
-            if (l6 < 0) goto L2;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L8;
-            L9:;
-            l2 = 0;
-            goto L7;
-            L8:;
-            i0 = *(int*)(M + (uint)(l1 + 24));
-            l7 = i0;
-            if (l7 == 0) goto L16;
-            i0 = F_5.F1822(m, l7);
-            l2 = i0;
-            if (l2 < 0) goto L2;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L16;
-            l7 = 0;
-            goto L7;
-            L16:;
-            i0 = *(int*)(M + (uint)(l1 + 28));
-            l7 = i0;
-            if (l7 == 0) goto L17;
-            l3 = (l3 - 1);
-            if (l3 != 0) goto L17;
-            i0 = 0;
-            goto L5;
-            L17:;
-            i0 = *(int*)(M + (uint)(l1 + 32));
-            l8 = i0;
-            if ((((l8 == 0) ? 1 : 0) | (((uint)l3 >= (uint)2) ? 1 : 0)) != 0) goto L6;
-            L7:;
-            i0 = 0;
-            goto L5;
-            L6:;
-            i0 = *(int*)(M + (uint)(l1 + 36));
-            L5:;
-            l1 = i0;
-            i0 = F_36.F8620(m, 1, l0, (l4 + 4), l10, l9, l11, l5, l6, l2, l7, l8, l1);
-            l8 = i0;
-            L2:;
-            F_36.F8604(m, (l4 + 4));
-            m.G0 = (l4 + 112);
-            return l8;
-        }
-    }
-
-    internal static int F8622(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 4192);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 12), m.Mem0, (uint)10648308, (uint)60);
-            *(int*)(M + (uint)l0 + 8UL) = (-2);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536448, 1, 1, 0, 0, (l0 + 72));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 12));
-            if (i0 == 0) goto L2;
-            l3 = (-2);
-            if (!((l2 + l5) != 1)) goto L6;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_36.F8602(m, i0, (l0 + 8));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            l3 = i0;
-            L6:;
-            i0 = F_17.F3879(m);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l0 + 44UL);
-            l1 = i0;
-            if (!(l3 != (-2))) goto L9;
-            l2 = (l0 + 80);
-            i0 = (int)*(byte*)(M + (uint)l1);
-            if (i0 != 47) goto L11;
-            i0 = F_41.F9904(m, l1, l2);
-            goto L10;
-            L11:;
-            i0 = F_41.F9883(m, l3, l1, l2);
-            L10:;
-            goto L7;
-            L9:;
-            i0 = F_41.F9904(m, l1, (l0 + 80));
-            L7:;
-            l1 = i0;
-            F_17.F3880(m, l6);
-            if (!(l1 < 0)) goto L13;
-            i0 = *(int*)(M + (uint)l0 + 64UL);
-            i0 = F_36.F8607(m, i0);
-            l4 = i0;
-            goto L2;
-            L13:;
-            l2 = (l0 + 80);
-            *(byte*)(M + (uint)(l2 + l1)) = (byte)0;
-            i0 = *(int*)(M + (uint)l0 + 64UL);
-            i0 = *(int*)(M + (uint)(i0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 16) != 0)) goto L15;
-            i0 = F_8.F2732(m, l2, l1);
-            l4 = i0;
-            goto L2;
-            L15:;
-            i0 = F_1.F435(m, (l0 + 80), l1);
-            l4 = i0;
-            L2:;
-            F_36.F8604(m, (l0 + 12));
-            m.G0 = (l0 + 4192);
-            return l4;
-        }
-    }
-
-    internal static int F8623(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10095(m, l1, l2, l3, 11536532, 10648448, 10648388);
-            return i0;
-        }
-    }
-
-    internal static int F8624(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10095(m, l1, l2, l3, 11536616, 10648592, 10648532);
-            return i0;
-        }
-    }
-
-    internal static int F8625(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 80);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 12), m.Mem0, (uint)10648664, (uint)60);
-            *(int*)(M + (uint)l0 + 8UL) = (-2);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536692, 1, 1, 0, 0, (l0 + 72));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 12));
-            if (i0 == 0) goto L2;
-            l3 = (-2);
-            if (!((l2 + l5) != 1)) goto L6;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_36.F8602(m, i0, (l0 + 8));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            l3 = i0;
-            L6:;
-            i1 = *(int*)(M + (uint)l0 + 64UL);
-            l2 = i1;
-            *(int*)(M + (uint)l0) = l2;
-            i1 = ((l3 == (-2)) ? (-1) : l3);
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            i0 = F_22.F4807(m, 8461447, 8501298, l0);
-            if (i0 < 0) goto L2;
-            i0 = F_17.F3879(m);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l0 + 44UL);
-            l1 = i0;
-            if (!(l3 != (-2))) goto L9;
-            i0 = F_41.F9868(m, l3, l1, 4);
-            goto L7;
-            L9:;
-            i0 = F_41.F9908(m, l1);
-            L7:;
-            l1 = i0;
-            F_17.F3880(m, l6);
-            if (!(l1 == 0)) goto L11;
-            l4 = 11253016;
-            goto L2;
-            L11:;
-            i0 = F_36.F8607(m, l2);
-            l4 = i0;
-            L2:;
-            F_36.F8604(m, (l0 + 12));
-            m.G0 = (l0 + 80);
-            return l4;
-        }
-    }
-
-    internal static int F8626(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 160);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 84), m.Mem0, (uint)10648756, (uint)60);
-            W.Copy(m.Mem0, (uint)(l0 + 24), m.Mem0, (uint)10648816, (uint)60);
-            *(int*)(M + (uint)l0 + 20UL) = (-2);
-            if (!(((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((l2 & (-2)) == 2) ? 1 : 0)) == 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11536776, 2, 3, 0, 0, (l0 + 144));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 84));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_36.F8601(m, i0, (l0 + 24));
-            if (i0 == 0) goto L2;
-            l2 = (l2 + l5);
-            if (l2 == 2)
-            {
-                i0 = (-2);
-                goto L5;
-            }
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l3 = i0;
-            if (!(l3 != 0)) goto L7;
-            i0 = F_5.F1822(m, l3);
-            if (i0 < 0) goto L2;
-            if (l2 == 3)
-            {
-                i0 = (-2);
-                goto L5;
-            }
-            L7:;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            i0 = F_36.F8602(m, i0, (l0 + 20));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)l0 + 20UL);
-            L5:;
-            l1 = i0;
-            i1 = *(int*)(M + (uint)l0 + 136UL);
-            *(int*)(M + (uint)l0) = i1;
-            i1 = *(int*)(M + (uint)l0 + 76UL);
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            i1 = ((l1 == (-2)) ? (-1) : l1);
-            *(int*)(M + (uint)l0 + 8UL) = i1;
-            i0 = F_22.F4807(m, 8498286, 8501297, l0);
-            if (i0 < 0) goto L2;
-            i0 = F_17.F3879(m);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l0 + 56UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l0 + 116UL);
-            l3 = i0;
-            if (!(l1 != (-2))) goto L10;
-            i0 = (int)*(byte*)(M + (uint)l2);
-            if (i0 != 47) goto L12;
-            i0 = F_41.F9911(m, l3, l2);
-            goto L11;
-            L12:;
-            i0 = F_41.F9882(m, l3, l1, l2);
-            L11:;
-            goto L8;
-            L10:;
-            i0 = F_41.F9911(m, l3, l2);
-            L8:;
-            l1 = i0;
-            F_17.F3880(m, l6);
-            if (!(l1 == 0)) goto L14;
-            l4 = 11253016;
-            goto L2;
-            L14:;
-            i0 = F_36.F8615(m, (l0 + 84), (l0 + 24));
-            l4 = i0;
-            L2:;
-            F_36.F8604(m, (l0 + 84));
-            F_36.F8604(m, (l0 + 24));
-            m.G0 = (l0 + 160);
-            return l4;
-        }
-    }
-
-    internal static int F8627(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 400);
-            m.G0 = l3;
-            i0 = F_17.F3879(m);
-            l4 = i0;
-            i0 = F_41.F9925(m, (l3 + 10));
-            F_17.F3880(m, l4);
-            l1 = 0;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            i0 = *(int*)(M + (uint)(i0 + 36));
-            i0 = F_6.F2207(m, i0);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            i0 = F_8.F2731(m, (l3 + 10));
-            l2 = i0;
-            if (!(l2 == 0)) goto L3;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L0;
-            goto L1;
-            L3:;
-            *(int*)(M + (uint)(l0 + 16)) = l2;
-            i0 = F_8.F2731(m, (l3 + 75));
-            l2 = i0;
-            if (!(l2 == 0)) goto L5;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 == 0) goto L1;
-            goto L0;
-            L5:;
-            *(int*)(M + (uint)((l0 + 4) + 16)) = l2;
-            i0 = F_8.F2731(m, (l3 + 140));
-            l1 = i0;
-            if (!(l1 == 0)) goto L7;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 == 0) goto L1;
-            goto L0;
-            L7:;
-            *(int*)(M + (uint)((l0 + 8) + 16)) = l1;
-            i0 = F_8.F2731(m, (l3 + 205));
-            l1 = i0;
-            if (!(l1 == 0)) goto L9;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 == 0) goto L1;
-            goto L0;
-            L9:;
-            *(int*)(M + (uint)((l0 + 12) + 16)) = l1;
-            i0 = F_8.F2731(m, (l3 + 270));
-            l1 = i0;
-            if (!(l1 == 0)) goto L11;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 == 0) goto L1;
-            goto L0;
-            L11:;
-            *(int*)(M + (uint)((l0 + 16) + 16)) = l1;
-            l1 = l0;
-            goto L0;
-            L1:;
-            F_5.F1799(m, l0);
-            L0:;
-            m.G0 = (l3 + 400);
-            return l1;
-        }
-    }
-
-    internal static int F8628(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10096(m, l1, l2, l3, 11536852, 10648888);
-            return i0;
-        }
-    }
-
-    internal static int F8629(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10096(m, l1, l2, l3, 11536928, 10648960);
-            return i0;
-        }
-    }
-
-    internal static int F8630(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            long l8 = 0L;
-            long l9 = 0L;
-            long l10 = 0L;
-            long l11 = 0L;
-            int l12 = 0;
-            int l13 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            long j0 = 0L, j1 = 0L, j2 = 0L, j3 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 192);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l4 + 20), m.Mem0, (uint)10649048, (uint)60);
-            *(int*)(M + (uint)l4 + 16UL) = (-2);
-            if (!(((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((uint)(l2 - 1) < (uint)2) ? 1 : 0)) == 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537016, 1, 2, 0, 0, (l4 + 80));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 20));
-            if (i0 == 0) goto L5;
-            l7 = 1;
-            l5 = (l2 + l5);
-            l2 = (l5 - 1);
-            if (!(l2 == 0)) goto L10;
-            l3 = 11253016;
-            goto L8;
-            L10:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l3 = i0;
-            if (!(l3 == 0)) goto L12;
-            l3 = 11253016;
-            goto L7;
-            L12:;
-            l2 = (l5 - 2);
-            if (l2 != 0) goto L7;
-            L8:;
-            l5 = 0;
-            goto L6;
-            L7:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l5 = i0;
-            if (!(l5 != 0)) goto L14;
-            l2 = (l2 - 1);
-            if (l2 == 0) goto L6;
-            L14:;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            l6 = i0;
-            if (!(l6 != 0)) goto L16;
-            i0 = F_36.F8602(m, l6, (l4 + 16));
-            if (i0 == 0) goto L5;
-            if ((uint)l2 < (uint)2) goto L6;
-            L16:;
-            l6 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            i0 = F_5.F1822(m, i0);
-            l7 = i0;
-            if (l7 < 0) goto L2;
-            L6:;
-            i0 = *(int*)(M + (uint)l4 + 16UL);
-            l1 = i0;
-            W.Fill(m.Mem0, (uint)(l4 + 120), 0, (uint)40);
-            if (!((((l5 == 0) ? 1 : 0) | ((l3 == 11253016) ? 1 : 0)) == 0)) goto L18;
-            l6 = 0;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8502167);
-            goto L2;
-            L18:;
-            if (!(l3 != 11253016)) goto L21;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            if (!(i0 == 11261760)) goto L24;
-            i0 = F_6.F2233(m, l3);
-            if (i0 == 2) goto L22;
-            L24:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8528067);
-            goto L5;
-            L22:;
-            *(int*)(M + (uint)l4 + 120UL) = 0;
-            i0 = *(int*)(M + (uint)(l3 + 16));
-            i0 = F_22.F4689(m, i0, (l4 + 160), (l4 + 108), 0);
-            if (i0 == (-1)) goto L5;
-            i0 = *(int*)(M + (uint)(l3 + 20));
-            i0 = F_22.F4689(m, i0, (l4 + 112), (l4 + 104), 0);
-            if (i0 == (-1)) goto L5;
-            j1 = *(long*)(M + (uint)l4 + 160UL);
-            *(long*)(M + (uint)l4 + 128UL) = j1;
-            i1 = *(int*)(M + (uint)l4 + 108UL);
-            *(int*)(M + (uint)l4 + 136UL) = i1;
-            j1 = *(long*)(M + (uint)l4 + 112UL);
-            *(long*)(M + (uint)l4 + 144UL) = j1;
-            i1 = *(int*)(M + (uint)l4 + 104UL);
-            *(int*)(M + (uint)l4 + 152UL) = i1;
-            goto L19;
-            L21:;
-            if (!(l5 != 0)) goto L26;
-            i0 = *(int*)(M + (uint)(l5 + 4));
-            if (!(i0 == 11261760)) goto L29;
-            i0 = F_6.F2233(m, l5);
-            if (i0 == 2) goto L27;
-            L29:;
-            l6 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8420201);
-            goto L2;
-            L27:;
-            l6 = 0;
-            *(int*)(M + (uint)l4 + 120UL) = 0;
-            i1 = *(int*)(M + (uint)(l5 + 16));
-            i0 = F_36.F8631(m, l0, i1, (l4 + 128), (l4 + 136));
-            if (i0 == 0) goto L2;
-            i1 = *(int*)(M + (uint)(l5 + 20));
-            i0 = F_36.F8631(m, l0, i1, (l4 + 144), (l4 + 152));
-            if (i0 != 0) goto L19;
-            goto L2;
-            L26:;
-            *(int*)(M + (uint)l4 + 120UL) = 1;
-            L19:;
-            l6 = 0;
-            i0 = F_36.F8632(m, 8530028, (l4 + 20), l1);
-            if (i0 != 0) goto L2;
-            i2 = *(int*)(M + (uint)l4 + 56UL);
-            l0 = i2;
-            i0 = F_36.F8633(m, 8530028, l1, l0);
-            if (i0 != 0) goto L2;
-            i0 = F_36.F8634(m, 8530028, l0, l7);
-            if (i0 != 0) goto L2;
-            i1 = *(int*)(M + (uint)l4 + 72UL);
-            *(int*)(M + (uint)l4) = i1;
-            *(int*)(M + (uint)l4 + 4UL) = l3;
-            i1 = ((l5 != 0) ? l5 : 11253016);
-            *(int*)(M + (uint)l4 + 8UL) = i1;
-            i1 = ((l1 == (-2)) ? (-1) : l1);
-            *(int*)(M + (uint)l4 + 12UL) = i1;
-            i0 = F_22.F4807(m, 8530025, 8501296, l4);
-            if (i0 < 0) goto L2;
-            i0 = F_17.F3879(m);
-            l12 = i0;
-            if (!((l7 | ((l1 != (-2)) ? 1 : 0)) == 0)) goto L32;
-            i0 = *(int*)(M + (uint)l4 + 52UL);
-            l13 = i0;
-            i2 = *(int*)(M + (uint)l4 + 120UL);
-            i0 = (-2);
-            i1 = l13;
-            if (!(i2 != 0)) goto L34;
-            i2 = 0;
-            goto L33;
-            L34:;
-            j3 = *(long*)(M + (uint)l4 + 128UL);
-            *(long*)(M + (uint)l4 + 160UL) = j3;
-            i3 = *(int*)(M + (uint)l4 + 136UL);
-            *(int*)(M + (uint)l4 + 168UL) = i3;
-            j3 = *(long*)(M + (uint)l4 + 144UL);
-            *(long*)(M + (uint)l4 + 176UL) = j3;
-            i3 = *(int*)(M + (uint)l4 + 152UL);
-            *(int*)(M + (uint)l4 + 184UL) = i3;
-            i2 = (l4 + 160);
-            L33:;
-            i0 = F_41.F9892(m, i0, i1, i2, 1);
-            goto L30;
-            L32:;
-            i0 = ((l1 == (-2)) ? l7 : 0);
-            if (!(i0 == 0)) goto L36;
-            i0 = *(int*)(M + (uint)l4 + 52UL);
-            l13 = i0;
-            i2 = *(int*)(M + (uint)l4 + 120UL);
-            i0 = l1;
-            i1 = l13;
-            if (!(i2 != 0)) goto L38;
-            i2 = 0;
-            goto L37;
-            L38:;
-            j3 = *(long*)(M + (uint)l4 + 128UL);
-            *(long*)(M + (uint)l4 + 160UL) = j3;
-            i3 = *(int*)(M + (uint)l4 + 136UL);
-            *(int*)(M + (uint)l4 + 168UL) = i3;
-            j3 = *(long*)(M + (uint)l4 + 144UL);
-            *(long*)(M + (uint)l4 + 176UL) = j3;
-            i3 = *(int*)(M + (uint)l4 + 152UL);
-            *(int*)(M + (uint)l4 + 184UL) = i3;
-            i2 = (l4 + 160);
-            L37:;
-            i0 = F_41.F9892(m, i0, i1, i2, ((l7 == 0) ? 1 : 0));
-            goto L30;
-            L36:;
-            i0 = *(int*)(M + (uint)l4 + 56UL);
-            l7 = i0;
-            if (!(l7 != (-1))) goto L40;
-            i0 = *(int*)(M + (uint)l4 + 120UL);
-            if (!(i0 != 0)) goto L42;
-            i0 = 0;
-            goto L41;
-            L42:;
-            j1 = *(long*)(M + (uint)l4 + 128UL);
-            *(long*)(M + (uint)l4 + 160UL) = j1;
-            i1 = *(int*)(M + (uint)l4 + 136UL);
-            *(int*)(M + (uint)l4 + 168UL) = i1;
-            j1 = *(long*)(M + (uint)l4 + 144UL);
-            *(long*)(M + (uint)l4 + 176UL) = j1;
-            i1 = *(int*)(M + (uint)l4 + 152UL);
-            *(int*)(M + (uint)l4 + 184UL) = i1;
-            i0 = (l4 + 160);
-            L41:;
-            l1 = i0;
-            l2 = 0;
-            i0 = m.G0;
-            l0 = (i0 + (-64));
-            m.G0 = l0;
-            if (!(l1 == 0)) goto L47;
-            l2 = 10;
-            goto L45;
-            L47:;
-            i0 = *(int*)(M + (uint)l1 + 8UL);
-            l3 = i0;
-            switch ((l3 + 2))
-            {
-            case 0:
-            {
-                goto L48;
-            }
-            case 1:
-            {
-                goto L50;
-            }
-            default:
-            {
-                goto L49;
-            }
-            }
-            L50:;
-            l2 = 2;
-            goto L48;
-            L49:;
-            l5 = 28;
-            if ((uint)l3 > (uint)999999999) goto L44;
-            j0 = *(long*)(M + (uint)l1);
-            l8 = j0;
-            if (l8 < 0L) goto L44;
-            *(int*)(M + (uint)l0 + 60UL) = 0;
-            F_41.F9856(m, (l0 + 32), l8, (l0 + 60));
-            i0 = *(int*)(M + (uint)l0 + 60UL);
-            j2 = *(long*)(M + (uint)l0 + 40UL);
-            l9 = j2;
-            l8 = (0L - (l9 & 1L));
-            if (((i0 | (((l8 ^ l9) != 0L) ? 1 : 0)) | ((l8 < 0L) ? 1 : 0)) != 0) goto L44;
-            j2 = *(long*)(M + (uint)l0 + 32UL);
-            l9 = j2;
-            l10 = (l9 + (long)(uint)l3);
-            l8 = (l8 + (long)(uint)(((ulong)l10 < (ulong)l9) ? 1 : 0));
-            l9 = (0L - (l8 & 1L));
-            if (((((l9 ^ l8) != 0L) ? 1 : 0) | ((l9 < 0L) ? 1 : 0)) != 0) goto L44;
-            l2 = 1;
-            L48:;
-            i0 = *(int*)(M + (uint)l1 + 24UL);
-            l3 = i0;
-            switch ((l3 + 2))
-            {
-            case 0:
-            {
-                goto L45;
-            }
-            case 1:
-            {
-                goto L52;
-            }
-            default:
-            {
-                goto L51;
-            }
-            }
-            L52:;
-            l2 = (l2 | 8);
-            goto L45;
-            L51:;
-            l5 = 28;
-            if ((uint)l3 > (uint)999999999) goto L44;
-            j0 = *(long*)(M + (uint)l1 + 16UL);
-            l8 = j0;
-            if (l8 < 0L) goto L44;
-            *(int*)(M + (uint)l0 + 28UL) = 0;
-            F_41.F9856(m, l0, l8, (l0 + 28));
-            i0 = *(int*)(M + (uint)l0 + 28UL);
-            j2 = *(long*)(M + (uint)l0 + 8UL);
-            l9 = j2;
-            l8 = (0L - (l9 & 1L));
-            if (((i0 | (((l8 ^ l9) != 0L) ? 1 : 0)) | ((l8 < 0L) ? 1 : 0)) != 0) goto L44;
-            j2 = *(long*)(M + (uint)l0);
-            l9 = j2;
-            l11 = (l9 + (long)(uint)l3);
-            l8 = (l8 + (long)(uint)(((ulong)l11 < (ulong)l9) ? 1 : 0));
-            l9 = (0L - (l8 & 1L));
-            if (((((l9 ^ l8) != 0L) ? 1 : 0) | ((l9 < 0L) ? 1 : 0)) != 0) goto L44;
-            l2 = (l2 | 4);
-            L45:;
-            i0 = F24(m, l7, l10, l11, l2);
-            l5 = (i0 & 65535);
-            if (l5 != 0) goto L44;
-            i0 = 0;
-            goto L43;
-            L44:;
-            *(int*)(M + (uint)11611864) = l5;
-            i0 = (-1);
-            L43:;
-            l13 = i0;
-            m.G0 = (l0 - (-64));
-            i0 = l13;
-            goto L30;
-            L40:;
-            i0 = *(int*)(M + (uint)l4 + 52UL);
-            l13 = i0;
-            i2 = *(int*)(M + (uint)l4 + 120UL);
-            i0 = (-2);
-            i1 = l13;
-            if (!(i2 != 0)) goto L54;
-            i2 = 0;
-            goto L53;
-            L54:;
-            j3 = *(long*)(M + (uint)l4 + 128UL);
-            *(long*)(M + (uint)l4 + 160UL) = j3;
-            i3 = *(int*)(M + (uint)l4 + 136UL);
-            *(int*)(M + (uint)l4 + 168UL) = i3;
-            j3 = *(long*)(M + (uint)l4 + 144UL);
-            *(long*)(M + (uint)l4 + 176UL) = j3;
-            i3 = *(int*)(M + (uint)l4 + 152UL);
-            *(int*)(M + (uint)l4 + 184UL) = i3;
-            i2 = (l4 + 160);
-            L53:;
-            i0 = F_41.F9892(m, i0, i1, i2, 0);
-            L30:;
-            l0 = i0;
-            F_17.F3880(m, l12);
-            l6 = 11253016;
-            if (l0 >= 0) goto L2;
-            i0 = *(int*)(M + (uint)l4 + 72UL);
-            i0 = F_36.F8607(m, i0);
-            L5:;
-            l6 = 0;
-            L2:;
-            F_36.F8604(m, (l4 + 20));
-            m.G0 = (l4 + 192);
-            return l6;
-        }
-    }
-
-    internal static int F8631(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            long l7 = 0L;
-            int l8 = 0;
-            int i0 = 0, i1 = 0;
-            long j1 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i1 = *(int*)(M + (uint)(l0 + 16));
-            i1 = *(int*)(M + (uint)i1);
-            i0 = F_0.F221(m, l1, i1);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            l5 = (l0 + 4);
-            i0 = *(int*)(M + (uint)l5);
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 4) != 0)) goto L3;
-            i0 = *(int*)(M + (uint)(l0 + 8));
-            if (i0 == 2) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)11216016);
-            l8 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_6.F2283(m, i0);
-            l1 = i0;
-            i1 = *(int*)(M + (uint)l5);
-            i1 = F_6.F2283(m, i1);
-            *(int*)(M + (uint)l4 + 4UL) = i1;
-            *(int*)(M + (uint)l4) = l1;
-            i0 = F_16.F3702(m, l8, 8445738, l4);
-            goto L0;
-            L1:;
-            i1 = *(int*)(M + (uint)(l0 + 16));
-            j1 = F_22.F4684(m, i1);
-            l7 = j1;
-            *(long*)(M + (uint)l2) = l7;
-            if (!(l7 == (-1L))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L5:;
-            i1 = *(int*)(M + (uint)(l0 + 20));
-            i1 = F_3.F1293(m, i1);
-            l1 = i1;
-            *(int*)(M + (uint)l3) = l1;
-            if (!(l1 == (-1))) goto L7;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L7:;
-            l6 = 1;
-            L0:;
-            F_0.F116(m, l0);
-            m.G0 = (l4 + 16);
-            return l6;
-        }
-    }
-
-    internal static int F8632(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            if (l2 == (-2)) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 28));
-            if (i0 != 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 32));
-            if (i0 != 0) goto L0;
-            *(int*)(M + (uint)l3) = l0;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8502952, l3);
-            l4 = 1;
-            L0:;
-            m.G0 = (l3 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8633(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            if (!((((l1 == (-2)) ? 1 : 0) | ((l2 == (-1)) ? 1 : 0)) == 0)) goto L1;
-            *(int*)(M + (uint)l3) = l0;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8560797, l3);
-            l4 = 1;
-            L1:;
-            m.G0 = (l3 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8634(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            if (!((((l1 < 0) ? 1 : 0) | l2) == 0)) goto L1;
-            *(int*)(M + (uint)l3) = l0;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8467309, l3);
-            l4 = 1;
-            L1:;
-            m.G0 = (l3 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8635(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            long l5 = 0L;
-            long l6 = 0L;
-            long l7 = 0L;
-            long l8 = 0L;
-            long l9 = 0L;
-            double l10 = 0d;
-            int i0 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 32);
-            m.G0 = l3;
-            l2 = (l0 + 16);
-            i0 = *(int*)(M + (uint)l2);
-            i0 = *(int*)(M + (uint)(i0 + 44));
-            l4 = i0;
-            l0 = 0;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            j0 = F_33.F7229(m);
-            l5 = j0;
-            *(long*)(M + (uint)l3 + 8UL) = 0L;
-            *(long*)(M + (uint)l3) = l5;
-            *(long*)(M + (uint)l3 + 16UL) = 0L;
-            *(long*)(M + (uint)l3 + 24UL) = 0L;
-            *(long*)(M + (uint)l1 + 8UL) = 0L;
-            i0 = F_41.F9872(m, 1, 0L, (l1 + 8));
-            j0 = *(long*)(M + (uint)l1 + 8UL);
-            l5 = j0;
-            m.G0 = (l1 + 16);
-            if (!(l5 == (-1L))) goto L2;
-            i0 = F_32.F7177(m);
-            l0 = i0;
-            goto L0;
-            L2:;
-            j0 = *(long*)(M + (uint)l3 + 24UL);
-            l6 = j0;
-            j0 = *(long*)(M + (uint)l3 + 16UL);
-            l7 = j0;
-            j0 = *(long*)(M + (uint)l3 + 8UL);
-            l8 = j0;
-            j0 = *(long*)(M + (uint)l3);
-            l9 = j0;
-            i0 = *(int*)(M + (uint)l2);
-            i0 = *(int*)(M + (uint)(i0 + 32));
-            i0 = F_6.F2207(m, i0);
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            l10 = (double)l4;
-            i0 = F_2.F949(m, ((double)l9 / l10));
-            l2 = i0;
-            if (!(l2 == 0)) goto L5;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L0;
-            goto L3;
-            L5:;
-            *(int*)(M + (uint)(l1 + 16)) = l2;
-            i0 = F_2.F949(m, ((double)l8 / l10));
-            l2 = i0;
-            if (!(l2 == 0)) goto L7;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L7:;
-            *(int*)(M + (uint)((l1 + 4) + 16)) = l2;
-            i0 = F_2.F949(m, ((double)l7 / l10));
-            l0 = i0;
-            if (!(l0 == 0)) goto L9;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L9:;
-            *(int*)(M + (uint)((l1 + 8) + 16)) = l0;
-            i0 = F_2.F949(m, ((double)l6 / l10));
-            l0 = i0;
-            if (!(l0 == 0)) goto L11;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L11:;
-            *(int*)(M + (uint)((l1 + 12) + 16)) = l0;
-            i0 = F_2.F949(m, ((double)l5 / l10));
-            l0 = i0;
-            if (!(l0 == 0)) goto L13;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L13:;
-            *(int*)(M + (uint)((l1 + 16) + 16)) = l0;
-            l0 = l1;
-            goto L0;
-            L3:;
-            F_5.F1799(m, l1);
-            L0:;
-            m.G0 = (l3 + 32);
-            return l0;
-        }
-    }
-
-    internal static int F8636(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537088, 1, 1, 0, 0, (l0 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            F_41.F9855(m, l1);
-            throw W.Unreachable();
-            L0:;
-            m.G0 = (l0 + 16);
-            return 0;
-        }
-    }
-
-    internal static int F8637(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            i0 = F_17.F3879(m);
-            l2 = i0;
-            i0 = F_41.F9854(m);
-            l1 = i0;
-            F_17.F3880(m, l2);
-            if (!(l1 < 0)) goto L1;
-            i0 = F_32.F7177(m);
-            goto L0;
-            L1:;
-            i0 = 11253016;
-            L0:;
-            return i0;
-        }
-    }
-
-    internal static int F8638(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F9(m);
-            i0 = F_3.F1287(m, i0);
-            return i0;
-        }
-    }
-
-    internal static int F8639(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(l2 != 2)) goto L3;
-            i0 = F_17.F3861(m, 8559940, l2, 2, 2);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_3.F1294(m, i0);
-            l6 = i0;
-            if (!(l6 == (-1))) goto L7;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L7:;
-            *(int*)(M + (uint)l0 + 12UL) = 0;
-            L8:;
-            i0 = F_17.F3879(m);
-            l7 = i0;
-            l3 = (l0 + 12);
-            l1 = 0;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            *(int*)(M + (uint)l4 + 12UL) = 0;
-            i0 = F8(m, l2, l6, (l4 + 12));
-            l5 = i0;
-            if (!(l5 == 0)) goto L13;
-            if (l3 == 0) goto L11;
-            i1 = *(int*)(M + (uint)l4 + 12UL);
-            *(int*)(M + (uint)l3) = i1;
-            goto L11;
-            L13:;
-            l3 = (l5 >> 31);
-            l3 = ((l5 ^ l3) - l3);
-            if (l3 == 6) goto L10;
-            *(int*)(M + (uint)11611864) = l3;
-            l1 = (-1);
-            goto L10;
-            L11:;
-            l1 = l2;
-            L10:;
-            m.G0 = (l4 + 16);
-            F_17.F3880(m, l7);
-            if (l1 >= 0) goto L9;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 != 27) goto L9;
-            i0 = F_37.F8721(m);
-            if (i0 == 0) goto L8;
-            goto L1;
-            L9:;
-            if (!(l1 < 0)) goto L15;
-            i0 = F_32.F7177(m);
-            goto L0;
-            L15:;
-            i1 = F_3.F1287(m, l1);
-            *(int*)(M + (uint)l0) = i1;
-            i1 = *(int*)(M + (uint)l0 + 12UL);
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            i0 = F_18.F4233(m, 8501301, l0);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l7 = i0;
-            m.G0 = (l0 + 16);
-            return l7;
-        }
-    }
-
-    internal static int F8640(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            long l12 = 0L;
-            long l13 = 0L;
-            int l14 = 0;
-            long l15 = 0L;
-            int l16 = 0;
-            int l17 = 0;
-            int l18 = 0;
-            int i0 = 0, i1 = 0, i3 = 0;
-            long j0 = 0L, j1 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 128);
-            m.G0 = l0;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l6 = i0;
-            W.Copy(m.Mem0, (uint)(l0 + 52), m.Mem0, (uint)10649140, (uint)60);
-            *(int*)(M + (uint)l0 + 48UL) = (-2);
-            if (!(((((l3 | ((l1 == 0) ? 1 : 0)) == 0) ? 1 : 0) & (((l2 & (-2)) == 2) ? 1 : 0)) == 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537172, 2, 3, 0, 0, (l0 + 112));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 52));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_3.F1294(m, i0);
-            l4 = i0;
-            if (!(l4 == (-1))) goto L6;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L2;
-            L6:;
-            l3 = 511;
-            l5 = (-2);
-            l2 = (l2 + l6);
-            if (l2 == 2) goto L7;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l3 = i0;
-            if (!(l3 == 0)) goto L10;
-            l3 = 511;
-            goto L8;
-            L10:;
-            i0 = F_3.F1294(m, l3);
-            l3 = i0;
-            if (!(l3 == (-1))) goto L12;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L2;
-            L12:;
-            if (l2 == 3) goto L7;
-            L8:;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            i0 = F_36.F8602(m, i0, (l0 + 48));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)l0 + 48UL);
-            l5 = i0;
-            L7:;
-            i1 = *(int*)(M + (uint)l0 + 104UL);
-            l6 = i1;
-            *(int*)(M + (uint)l0 + 32UL) = l6;
-            *(int*)(M + (uint)l0 + 36UL) = 11253016;
-            *(int*)(M + (uint)l0 + 40UL) = l4;
-            i0 = F_22.F4807(m, 8489874, 8501297, (l0 + 32));
-            if (i0 < 0) goto L14;
-            i0 = *(int*)(M + (uint)l0 + 84UL);
-            l2 = i0;
-            l7 = ((l5 == (-2)) ? 1 : 0);
-            L15:;
-            i0 = F_17.F3879(m);
-            l14 = i0;
-            if (!(l7 == 0)) goto L18;
-            *(int*)(M + (uint)l0 + 16UL) = l3;
-            if (!(l5 != (-2))) goto L22;
-            i0 = (int)*(byte*)(M + (uint)l2);
-            if (i0 != 47) goto L20;
-            L22:;
-            i0 = F_41.F9902(m, l2, l4);
-            goto L19;
-            L20:;
-            i0 = m.G0;
-            l11 = (i0 - 32);
-            m.G0 = l11;
-            l10 = (((l4 & 503316480) - 33554432) >>> 25);
-            if (!((uint)l10 <= (uint)9)) goto L28;
-            l10 = (1 << l10);
-            if ((l10 & 642) != 0) goto L26;
-            if ((l10 & 9) != 0)
-            {
-                j0 = (-4211012L);
-                goto L25;
-            }
-            L28:;
-            *(int*)(M + (uint)11611864) = 28;
-            l10 = (-1);
-            goto L24;
-            L26:;
-            j0 = (((l4 & 67108864) != 0) ? (-4194626L) : (-4211012L));
-            l12 = j0;
-            j0 = (((l4 & 268435456) != 0) ? (l12 | 4194625L) : l12);
-            L25:;
-            l15 = j0;
-            i0 = F_41.F9873(m, l5, (l11 + 8));
-            l10 = i0;
-            if (!(l10 != 0)) goto L30;
-            *(int*)(M + (uint)11611864) = l10;
-            l10 = (-1);
-            goto L24;
-            L30:;
-            l10 = (-1);
-            l16 = ((l4 >>> 12) & 4095);
-            j1 = *(long*)(M + (uint)l11 + 24UL);
-            l13 = j1;
-            l12 = (l15 & l13);
-            l17 = (l4 & 4095);
-            l18 = (l11 + 4);
-            i3 = F_42.F10052(m, l2);
-            i0 = F39(m, l5, (((l4 ^ (-1)) >>> 24) & 1), l2, i3, l16, l12, l13, l17, l18);
-            l9 = (i0 & 65535);
-            if (!(l9 != 0)) goto L32;
-            *(int*)(M + (uint)11611864) = l9;
-            goto L24;
-            L32:;
-            i0 = *(int*)(M + (uint)l11 + 4UL);
-            l10 = i0;
-            L24:;
-            m.G0 = (l11 + 32);
-            i0 = l10;
-            L19:;
-            goto L16;
-            L18:;
-            *(int*)(M + (uint)l0) = l3;
-            i0 = F_41.F9902(m, l2, l4);
-            L16:;
-            l1 = i0;
-            F_17.F3880(m, l14);
-            if (l1 >= 0) goto L33;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 != 27) goto L33;
-            i0 = F_37.F8721(m);
-            if (i0 == 0) goto L15;
-            goto L14;
-            L33:;
-            if (!(l1 < 0)) goto L35;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3737(m, i0, l6);
-            goto L14;
-            L35:;
-            i0 = F_23.F5025(m, l1, 0, 11458044);
-            if (i0 >= 0) goto L13;
-            i0 = F_41.F9871(m, l1);
-            L14:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L2;
-            l1 = (-1);
-            L13:;
-            i0 = F_3.F1287(m, l1);
-            l8 = i0;
-            L2:;
-            F_36.F8604(m, (l0 + 52));
-            m.G0 = (l0 + 128);
-            return l8;
-        }
-    }
-
-}
-
-internal static partial class F_37
-{
-    internal static int F8641(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537244, 1, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l0 = i0;
-            if (l0 != (-1)) goto L3;
-            i0 = F_16.F3717(m);
-            if (i0 == 0) goto L3;
-            l0 = 0;
-            goto L0;
-            L3:;
-            i0 = F_17.F3879(m);
-            l5 = i0;
-            i0 = F_41.F9871(m, l0);
-            l0 = i0;
-            F_17.F3880(m, l5);
-            if (!(l0 >= 0)) goto L5;
-            l0 = 11253016;
-            goto L0;
-            L5:;
-            i0 = F_32.F7177(m);
-            l0 = i0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8642(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8540269, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L6;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L6:;
-            i0 = F_17.F3879(m);
-            l3 = i0;
-            l1 = (l1 - 1);
-            i0 = ((l0 > 0) ? l0 : 0);
-            l0 = i0;
-            L7:;
-            if (!(l0 <= l1)) goto L9;
-            i0 = F_41.F9871(m, l0);
-            l0 = (l0 + 1);
-            goto L7;
-            L9:;
-            F_17.F3880(m, l3);
-            return 11253016;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8643(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537316, 1, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L4;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = F_17.F3879(m);
-            l5 = i0;
-            i0 = F_41.F9898(m, l1);
-            l1 = i0;
-            F_17.F3880(m, l5);
-            if (l1 == 0)
-            {
-                i0 = 11253016;
-                goto L5;
-            }
-            i1 = *(int*)(M + (uint)11293568);
-            if (i1 != 0)
-            {
-                i0 = 11308032;
-                goto L5;
-            }
-            i0 = F_23.F5011(m);
-            L5:;
-            l0 = i0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8644(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_3.F1294(m, l1);
-            if (!(i0 == (-1))) goto L2;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_23.F5039(m);
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = F_3.F1287(m, (-1));
-            return i0;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8645(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            long l3 = 0L;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(l2 != 3)) goto L3;
-            i0 = F_17.F3861(m, 8498330, l2, 3, 3);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l4 = i0;
-            if (!(l4 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L5:;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_37.F8646(m, i0, (l0 + 8));
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L7;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L7:;
-            j0 = *(long*)(M + (uint)l0 + 8UL);
-            l3 = j0;
-            i0 = F_17.F3879(m);
-            l5 = i0;
-            j0 = F_41.F9866(m, l4, l3, l1);
-            l3 = j0;
-            F_17.F3880(m, l5);
-            if (l3 >= 0L) goto L8;
-            i0 = F_32.F7177(m);
-            if (l3 != (-1L)) goto L8;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L8:;
-            i0 = F_3.F1311(m, l3);
-            l2 = i0;
-            goto L0;
-            L1:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8646(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            long j1 = 0L;
-            byte* M = m.Mem0.Base;
-            j1 = F_3.F1312(m, l0);
-            *(long*)(M + (uint)l1) = j1;
-            i0 = F_16.F3717(m);
-            return ((i0 == 0) ? 1 : 0);
-        }
-    }
-
-    internal static int F8647(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            if (!(l2 != 2)) goto L3;
-            i0 = F_17.F3861(m, 8570597, l2, 2, 2);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l4 = i0;
-            if (!(l4 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_0.F193(m, i0);
-            l1 = i0;
-            if (!(l1 != 0)) goto L10;
-            i0 = F_3.F1295(m, l1);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L11;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L11;
-            F_5.F1799(m, l1);
-            L11:;
-            if (l0 != (-1)) goto L8;
-            L10:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            goto L7;
-            L8:;
-            if (l0 >= 0) goto L6;
-            L7:;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = F_32.F7177(m);
-            l2 = i0;
-            goto L0;
-            L6:;
-            i1 = F_1.F435(m, 0, l0);
-            l2 = i1;
-            *(int*)(M + (uint)l3 + 12UL) = l2;
-            if (l2 == 0) goto L1;
-            i0 = F_23.F5029(m, l4, (l2 + 16), l0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L13;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L1;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L1;
-            F_5.F1799(m, l2);
-            goto L1;
-            L13:;
-            if (l0 == l1) goto L0;
-            i0 = F_1.F446(m, (l3 + 12), l1);
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l2 = i0;
-            goto L0;
-            L1:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l3 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8648(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 48);
-            m.G0 = l0;
-            W.Fill(m.Mem0, (uint)(l0 + 4), 0, (uint)44);
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8474773, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            l1 = (l1 + 4);
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_0.F201(m, i0, (l0 + 4), 1);
-            if (!(i0 < 0)) goto L6;
-            i3 = *(int*)(M + (uint)l1);
-            F_16.F3848(m, 8474773, 8621896, 8414354, i3);
-            goto L0;
-            L6:;
-            i1 = *(int*)(M + (uint)l0 + 4UL);
-            i2 = *(int*)(M + (uint)l0 + 12UL);
-            i0 = F_23.F5029(m, l2, i1, i2);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L8;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L8:;
-            i0 = F_3.F1287(m, l1);
-            l3 = i0;
-            L0:;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            if (!(i0 != 0)) goto L10;
-            F_0.F200(m, (l0 + 4));
-            L10:;
-            m.G0 = (l0 + 48);
-            return l3;
-        }
-    }
-
-    internal static int F8649(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            long l7 = 0L;
-            int l8 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l2 != 3)) goto L3;
-            i0 = F_17.F3861(m, 8569823, l2, 3, 3);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l5 = i0;
-            if (!(l5 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_0.F193(m, i0);
-            l2 = i0;
-            if (!(l2 != 0)) goto L8;
-            i0 = F_3.F1295(m, l2);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (l3 > 1073741823) goto L9;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l2) = l3;
-            if (l3 != 0) goto L9;
-            F_5.F1799(m, l2);
-            L9:;
-            if (l0 != (-1)) goto L6;
-            L8:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            l0 = (-1);
-            L6:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_37.F8646(m, i0, l4);
-            if (i0 == 0) goto L1;
-            if (!(l0 < 0)) goto L11;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = F_32.F7177(m);
-            l2 = i0;
-            goto L0;
-            L11:;
-            j0 = *(long*)(M + (uint)l4);
-            l7 = j0;
-            l2 = 0;
-            i1 = F_1.F435(m, 0, l0);
-            l1 = i1;
-            *(int*)(M + (uint)l4 + 12UL) = l1;
-            if (l1 == 0) goto L0;
-            l6 = (l1 + 16);
-            L14:;
-            i0 = F_17.F3879(m);
-            l8 = i0;
-            i0 = m.G0;
-            l2 = (i0 - 48);
-            m.G0 = l2;
-            if (!(l7 < 0L)) goto L18;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = (-1);
-            goto L16;
-            L18:;
-            *(int*)(M + (uint)l2 + 44UL) = l0;
-            *(int*)(M + (uint)l2 + 40UL) = l6;
-            i0 = F25(m, l5, (l2 + 40), 1, l7, (l2 + 36));
-            l3 = (i0 & 65535);
-            if (!(l3 != 0)) goto L20;
-            if (l3 != 76) goto L21;
-            l3 = 76;
-            i0 = F_41.F9873(m, l5, (l2 + 8));
-            if (i0 != 0) goto L21;
-            i2 = (int)*(byte*)(M + (uint)l2 + 16UL);
-            i0 = (8 ^ ((70 ^ 8) & -((((i2 & 2) != 0)) ? 1 : 0)));
-            l3 = i0;
-            L21:;
-            *(int*)(M + (uint)11611864) = l3;
-            i0 = (-1);
-            goto L16;
-            L20:;
-            i0 = *(int*)(M + (uint)l2 + 36UL);
-            L16:;
-            l3 = i0;
-            m.G0 = (l2 + 48);
-            F_17.F3880(m, l8);
-            if (l3 >= 0) goto L15;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 != 27) goto L15;
-            i0 = F_37.F8721(m);
-            if (i0 == 0) goto L14;
-            goto L13;
-            L15:;
-            if (l3 >= 0) goto L12;
-            i0 = F_32.F7177(m);
-            L13:;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l1);
-            goto L0;
-            L12:;
-            l2 = l1;
-            if (l0 == l3) goto L0;
-            i0 = F_1.F446(m, (l4 + 12), l3);
-            i0 = *(int*)(M + (uint)l4 + 12UL);
-            l2 = i0;
-            goto L0;
-            L1:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8650(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 48);
-            m.G0 = l0;
-            W.Fill(m.Mem0, (uint)(l0 + 4), 0, (uint)44);
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8520910, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_0.F201(m, i0, (l0 + 4), 0);
-            if (i0 != 0) goto L0;
-            i1 = *(int*)(M + (uint)l0 + 4UL);
-            i2 = *(int*)(M + (uint)l0 + 12UL);
-            i0 = F_23.F5030(m, l2, i1, i2);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L6;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L6:;
-            i0 = F_3.F1287(m, l1);
-            l3 = i0;
-            L0:;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            if (!(i0 != 0)) goto L8;
-            F_0.F200(m, (l0 + 4));
-            L8:;
-            m.G0 = (l0 + 48);
-            return l3;
-        }
-    }
-
-    internal static int F8651(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            long l6 = 0L;
-            int l7 = 0;
-            int i0 = 0, i2 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 + (-64));
-            m.G0 = l0;
-            W.Fill(m.Mem0, (uint)(l0 + 20), 0, (uint)44);
-            if (!(l2 != 3)) goto L2;
-            i0 = F_17.F3861(m, 8520909, l2, 3, 3);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l4 = i0;
-            if (!(l4 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_0.F201(m, i0, (l0 + 20), 0);
-            if (i0 != 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_37.F8646(m, i0, (l0 + 8));
-            if (i0 == 0) goto L0;
-            j0 = *(long*)(M + (uint)l0 + 8UL);
-            l6 = j0;
-            L7:;
-            i0 = F_17.F3879(m);
-            l7 = i0;
-            i0 = *(int*)(M + (uint)l0 + 20UL);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l0 + 28UL);
-            l5 = i0;
-            i0 = m.G0;
-            l2 = (i0 - 48);
-            m.G0 = l2;
-            if (!(l6 < 0L)) goto L11;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = (-1);
-            goto L9;
-            L11:;
-            *(int*)(M + (uint)l2 + 44UL) = l5;
-            *(int*)(M + (uint)l2 + 40UL) = l1;
-            i0 = F28(m, l4, (l2 + 40), 1, l6, (l2 + 36));
-            l1 = (i0 & 65535);
-            if (!(l1 != 0)) goto L13;
-            if (l1 != 76) goto L14;
-            l1 = 76;
-            i0 = F_41.F9873(m, l4, (l2 + 8));
-            if (i0 != 0) goto L14;
-            i2 = (int)*(byte*)(M + (uint)l2 + 16UL);
-            i0 = (8 ^ ((70 ^ 8) & -((((i2 & 64) != 0)) ? 1 : 0)));
-            l1 = i0;
-            L14:;
-            *(int*)(M + (uint)11611864) = l1;
-            i0 = (-1);
-            goto L9;
-            L13:;
-            i0 = *(int*)(M + (uint)l2 + 36UL);
-            L9:;
-            l1 = i0;
-            m.G0 = (l2 + 48);
-            F_17.F3880(m, l7);
-            if (l1 >= 0) goto L8;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 != 27) goto L8;
-            i0 = F_37.F8721(m);
-            if (i0 == 0) goto L7;
-            goto L6;
-            L8:;
-            if (l1 >= 0) goto L5;
-            i0 = F_32.F7177(m);
-            L6:;
-            if (l1 != (-1)) goto L5;
-            l3 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L5:;
-            i0 = F_3.F1287(m, l1);
-            l3 = i0;
-            L0:;
-            i0 = *(int*)(M + (uint)l0 + 24UL);
-            if (!(i0 != 0)) goto L16;
-            F_0.F200(m, (l0 + 20));
-            L16:;
-            m.G0 = (l0 - (-64));
-            return l3;
-        }
-    }
-
-    internal static int F8652(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 160);
-            m.G0 = l4;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537388, 1, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            L6:;
-            i0 = F_17.F3879(m);
-            l6 = i0;
-            i0 = F_41.F9858(m, l2, (l4 + 16));
-            l1 = i0;
-            F_17.F3880(m, l6);
-            if (l1 == 0) goto L5;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 != 27) goto L5;
-            i0 = F_37.F8721(m);
-            if (i0 == 0) goto L6;
-            goto L0;
-            L5:;
-            if (!(l1 != 0)) goto L8;
-            i0 = F_32.F7177(m);
-            l5 = i0;
-            goto L0;
-            L8:;
-            i0 = F_37.F8653(m, l0, (l4 + 16));
-            l5 = i0;
-            L0:;
-            m.G0 = (l4 + 160);
-            return l5;
-        }
-    }
-
-    internal static int F8653(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i6 = 0;
-            long j0 = 0L, j5 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            i0 = *(int*)(M + (uint)(i0 + 20));
-            i0 = F_6.F2207(m, i0);
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 24));
-            i0 = F_3.F1287(m, i0);
-            l3 = i0;
-            if (l3 == 0) goto L1;
-            *(int*)(M + (uint)(l2 + 16)) = l3;
-            j0 = *(long*)(M + (uint)(l1 + 8));
-            i0 = F_3.F1290(m, j0);
-            l3 = i0;
-            if (l3 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 4) + 16)) = l3;
-            j0 = *(long*)(M + (uint)l1);
-            i0 = F_3.F1290(m, j0);
-            l3 = i0;
-            if (l3 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 8) + 16)) = l3;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            i0 = F_3.F1287(m, i0);
-            l3 = i0;
-            if (l3 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 12) + 16)) = l3;
-            i0 = *(int*)(M + (uint)(l1 + 28));
-            i0 = F_36.F8594(m, i0);
-            l3 = i0;
-            if (l3 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 16) + 16)) = l3;
-            i0 = *(int*)(M + (uint)(l1 + 32));
-            i0 = F_36.F8594(m, i0);
-            l3 = i0;
-            if (l3 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 20) + 16)) = l3;
-            j0 = *(long*)(M + (uint)(l1 + 48));
-            i0 = F_3.F1311(m, j0);
-            l3 = i0;
-            if (l3 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 24) + 16)) = l3;
-            i0 = *(int*)(M + (uint)(l1 + 112));
-            l3 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 96));
-            l4 = i0;
-            j5 = *(long*)(M + (uint)(l1 + 72));
-            i6 = *(int*)(M + (uint)(l1 + 80));
-            i0 = F_37.F8693(m, l0, l2, 7, 10, 13, j5, i6);
-            if (i0 < 0) goto L1;
-            j5 = *(long*)(M + (uint)(l1 + 88));
-            i0 = F_37.F8693(m, l0, l2, 8, 11, 14, j5, l4);
-            if (i0 < 0) goto L1;
-            j5 = *(long*)(M + (uint)(l1 + 104));
-            i0 = F_37.F8693(m, l0, l2, 9, 12, 15, j5, l3);
-            if (i0 < 0) goto L1;
-            i0 = *(int*)(M + (uint)(l1 + 56));
-            i0 = F_3.F1287(m, i0);
-            l0 = i0;
-            if (l0 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 64) + 16)) = l0;
-            i0 = *(int*)(M + (uint)(l1 - (-64)));
-            i0 = F_3.F1287(m, i0);
-            l0 = i0;
-            if (l0 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 68) + 16)) = l0;
-            j0 = *(long*)(M + (uint)(l1 + 40));
-            i0 = F_3.F1290(m, j0);
-            l0 = i0;
-            if (l0 == 0) goto L1;
-            *(int*)(M + (uint)((l2 + 72) + 16)) = l0;
-            return l2;
-            L1:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l2);
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8654(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            i0 = F_3.F1294(m, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L2;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_17.F3879(m);
-            l2 = i0;
-            i0 = F_41.F9898(m, l0);
-            l0 = i0;
-            F_17.F3880(m, l2);
-            if (!(l0 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = ((l0 != 0) ? 11206960 : 11206976);
-            return i0;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8655(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            i0 = F_17.F3879(m);
-            l3 = i0;
-            l1 = (l0 + 8);
-            i0 = 11611864;
-            if (!(l1 != 0)) goto L2;
-            i2 = F7(m, l1);
-            l1 = i2;
-            if (l1 == 0)
-            {
-                i0 = 0;
-                goto L0;
-            }
-            l2 = (l1 >> 31);
-            i1 = ((l1 ^ l2) - l2);
-            goto L1;
-            L2:;
-            i1 = 21;
-            L1:;
-            *(int*)(M + (uint)i0) = i1;
-            i0 = (-1);
-            L0:;
-            l1 = i0;
-            F_17.F3880(m, l3);
-            if (!(l1 == 0)) goto L6;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            i0 = F_23.F5025(m, i0, 0, 0);
-            if (!(i0 < 0)) goto L8;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            i0 = F_41.F9871(m, i0);
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            i0 = F_41.F9871(m, i0);
-            goto L3;
-            L8:;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            i0 = F_23.F5025(m, i0, 0, 0);
-            l3 = i0;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            l1 = i0;
-            if (l3 >= 0) goto L4;
-            i0 = F_41.F9871(m, l1);
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            i0 = F_41.F9871(m, i0);
-            l1 = 0;
-            goto L3;
-            L6:;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3740(m, i0);
-            l1 = 0;
-            goto L3;
-            L4:;
-            *(int*)(M + (uint)l0) = l1;
-            i1 = *(int*)(M + (uint)l0 + 12UL);
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            i0 = F_18.F4233(m, 8667480, l0);
-            l1 = i0;
-            L3:;
-            m.G0 = (l0 + 16);
-            return l1;
-        }
-    }
-
-    internal static int F8656(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            long j1 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(l2 != 2)) goto L3;
-            i0 = F_17.F3861(m, 8522674, l2, 2, 2);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L5:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_37.F8646(m, i0, (l0 + 8));
-            if (i0 == 0) goto L1;
-            j1 = *(long*)(M + (uint)l0 + 8UL);
-            i0 = F_37.F8657(m, l2, j1);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l3 = i0;
-            m.G0 = (l0 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F8657(PythonModule m, int l0, long l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            *(long*)(M + (uint)l3 + 8UL) = l1;
-            *(int*)(M + (uint)l3) = l0;
-            i0 = F_22.F4807(m, 8522684, 8488714, l3);
-            if (i0 < 0) goto L0;
-            L2:;
-            i0 = F_17.F3879(m);
-            l5 = i0;
-            if (!(l1 < 0L)) goto L6;
-            l4 = 28;
-            goto L4;
-            L6:;
-            i0 = F23(m, l0, l1);
-            l4 = (i0 & 65535);
-            if (l4 != 0) goto L4;
-            i0 = 0;
-            goto L3;
-            L4:;
-            *(int*)(M + (uint)11611864) = l4;
-            i0 = (-1);
-            L3:;
-            l2 = i0;
-            F_17.F3880(m, l5);
-            if (l2 == 0) goto L1;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 != 27) goto L1;
-            i0 = F_37.F8721(m);
-            if (i0 == 0) goto L2;
-            l2 = 0;
-            goto L0;
-            L1:;
-            if (!(l2 == 0)) goto L8;
-            l2 = 11253016;
-            goto L0;
-            L8:;
-            i0 = F_32.F7177(m);
-            l2 = i0;
-            L0:;
-            m.G0 = (l3 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8658(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            long l5 = 0L;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 96);
-            m.G0 = l0;
-            W.Copy(m.Mem0, (uint)(l0 + 28), m.Mem0, (uint)10649236, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 2) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537464, 2, 2, 0, 0, (l0 + 88));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l0 + 28));
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_37.F8646(m, i0, (l0 + 16));
-            if (i0 == 0) goto L0;
-            j0 = *(long*)(M + (uint)l0 + 16UL);
-            l5 = j0;
-            i0 = *(int*)(M + (uint)l0 + 64UL);
-            l1 = i0;
-            if (!(l1 != (-1))) goto L4;
-            i0 = F_37.F8657(m, l1, l5);
-            l4 = i0;
-            goto L0;
-            L4:;
-            i1 = *(int*)(M + (uint)l0 + 80UL);
-            l2 = i1;
-            *(int*)(M + (uint)l0) = l2;
-            *(long*)(M + (uint)l0 + 8UL) = l5;
-            i0 = F_22.F4807(m, 8522684, 8490369, l0);
-            if (i0 < 0) goto L0;
-            i0 = F_17.F3879(m);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l0 + 60UL);
-            i0 = F_41.F9902(m, i0, 268435456);
-            l1 = i0;
-            if (!(l1 >= 0)) goto L6;
-            i0 = F_41.F9865(m, l1, l5);
-            if (!(i0 != 0)) goto L9;
-            i0 = *(int*)(M + (uint)11611864);
-            l4 = i0;
-            i0 = F_41.F9871(m, l1);
-            *(int*)(M + (uint)11611864) = l4;
-            i0 = (-1);
-            goto L7;
-            L9:;
-            i0 = F_41.F9871(m, l1);
-            L7:;
-            goto L5;
-            L6:;
-            i0 = (-1);
-            L5:;
-            l1 = i0;
-            F_17.F3880(m, l6);
-            l4 = 11253016;
-            if (l1 >= 0) goto L0;
-            i0 = F_36.F8607(m, l2);
-            l4 = i0;
-            L0:;
-            F_36.F8604(m, (l0 + 28));
-            m.G0 = (l0 + 96);
-            return l4;
-        }
-    }
-
-    internal static int F8659(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            long l3 = 0L;
-            long l4 = 0L;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(l2 != 4)) goto L3;
-            i0 = F_17.F3861(m, 8523141, l2, 4, 4);
-            if (i0 == 0) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l5 = i0;
-            if (!(l5 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L5:;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_37.F8646(m, i0, (l0 + 8));
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_37.F8646(m, i0, l0);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            i0 = F_3.F1294(m, i0);
-            l6 = i0;
-            if (!(l6 == (-1))) goto L7;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L7:;
-            j0 = *(long*)(M + (uint)l0);
-            l3 = j0;
-            j0 = *(long*)(M + (uint)l0 + 8UL);
-            l4 = j0;
-            L8:;
-            i0 = F_17.F3879(m);
-            l7 = i0;
-            if (!((l3 | l4) < 0L)) goto L11;
-            i0 = 28;
-            goto L10;
-            L11:;
-            i0 = F17(m, l5, l4, l3, (l6 & 255));
-            i0 = (i0 & 65535);
-            L10:;
-            l1 = i0;
-            F_17.F3880(m, l7);
-            if (!(l1 != 27)) goto L13;
-            if (l1 != 0) goto L9;
-            l2 = 11253016;
-            goto L0;
-            L13:;
-            i0 = F_37.F8721(m);
-            if (i0 == 0) goto L8;
-            goto L0;
-            L9:;
-            *(int*)(M + (uint)11611864) = l1;
-            i0 = F_32.F7177(m);
-            l2 = i0;
-            goto L0;
-            L1:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8660(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 12UL) = 0;
-            *(int*)(M + (uint)l0 + 8UL) = 0;
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8396274, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_8.F2735(m, i0, (l0 + 12));
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_8.F2735(m, i0, (l0 + 8));
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            l2 = i0;
-            l4 = (l2 + 16);
-            i0 = F_42.F10046(m, l4, 61);
-            if (!(i0 != 0)) goto L4;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8531920);
-            goto L0;
-            L4:;
-            *(int*)(M + (uint)l0 + 4UL) = l1;
-            *(int*)(M + (uint)l0) = l2;
-            i0 = F_22.F4807(m, 8396271, 8599631, l0);
-            if (i0 < 0) goto L0;
-            i0 = F_41.F9918(m, l4, (l1 + 16));
-            if (!(i0 == 0)) goto L6;
-            l3 = 11253016;
-            goto L0;
-            L6:;
-            i0 = F_32.F7177(m);
-            l3 = i0;
-            L0:;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            F_0.F116(m, i0);
-            i0 = *(int*)(M + (uint)l0 + 8UL);
-            F_0.F116(m, i0);
-            m.G0 = (l0 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F8661(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 12UL) = 0;
-            i0 = F_8.F2735(m, l1, (l0 + 12));
-            if (i0 == 0) goto L0;
-            i1 = *(int*)(M + (uint)l0 + 12UL);
-            l1 = i1;
-            *(int*)(M + (uint)l0) = l1;
-            i0 = F_22.F4807(m, 8396281, 8675713, l0);
-            if (i0 < 0) goto L0;
-            i0 = F_41.F9919(m, (l1 + 16));
-            if (!(i0 == 0)) goto L2;
-            l2 = 11253016;
-            goto L0;
-            L2:;
-            i0 = F_32.F7177(m);
-            l2 = i0;
-            L0:;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            F_0.F116(m, i0);
-            m.G0 = (l0 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8662(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_3.F1294(m, l1);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L2;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_41.F9920(m, l1);
-            l0 = i0;
-            if (!(l0 == 0)) goto L4;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8540728);
-            return 0;
-            L4:;
-            i0 = F_8.F2730(m, l0, 8527301);
-            l0 = i0;
-            L0:;
-            return l0;
-        }
-    }
-
-    internal static int F8663(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10097(m, l1, l2, l3, 4919, 11537536);
-            return i0;
-        }
-    }
-
-    internal static int F8664(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10097(m, l1, l2, l3, 4920, 11537608);
-            return i0;
-        }
-    }
-
-    internal static int F8665(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537680, 1, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L4;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            l5 = (((l1 & 255) == 127) ? 1 : 0);
-            i0 = ((l5 != 0) ? 11206960 : 11206976);
-            l0 = i0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8666(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537752, 1, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L4;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            l5 = (((((l1 << 24) & 2130706432) + 16777216) > 33554431) ? 1 : 0);
-            i0 = ((l5 != 0) ? 11206960 : 11206976);
-            l0 = i0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8667(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537824, 1, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L4;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            l5 = (((l1 & 127) == 0) ? 1 : 0);
-            i0 = ((l5 != 0) ? 11206960 : 11206976);
-            l0 = i0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8668(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10098(m, l1, l2, l3, 11537896);
-            return i0;
-        }
-    }
-
-    internal static int F8669(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11537968, 1, 1, 0, 0, (l4 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L4;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = F_3.F1287(m, (l1 & 127));
-            l0 = i0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F8670(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10098(m, l1, l2, l3, 11538040);
-            return i0;
-        }
-    }
-
-    internal static int F8671(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 272);
-            m.G0 = l2;
-            i0 = F_37.F8672(m, l0, l1, (l2 + 12), 8438948);
-            if (i0 == 0) goto L1;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)l2 + 12UL);
-            l1 = i0;
-            i0 = F_41.F9940(m, l1, (l2 + 16), 255);
-            l0 = i0;
-            if (!(l0 == 0)) goto L3;
-            i0 = *(int*)(M + (uint)11611864);
-            if (!(i0 == 0)) goto L5;
-            l1 = 11253016;
-            goto L0;
-            L5:;
-            i0 = F_32.F7177(m);
-            goto L1;
-            L3:;
-            if (!((uint)l0 >= (uint)255)) goto L7;
-            i0 = F_5.F2021(m, l0);
-            l3 = i0;
-            if (!(l3 == 0)) goto L9;
-            i0 = F_16.F3736(m);
-            l1 = i0;
-            goto L0;
-            L9:;
-            i1 = F_41.F9940(m, l1, l3, l0);
-            i0 = F_8.F2732(m, l3, (i1 - 1));
-            l1 = i0;
-            F_5.F2024(m, l3);
-            goto L0;
-            L7:;
-            i0 = F_8.F2732(m, (l2 + 16), (l0 - 1));
-            l1 = i0;
-            goto L0;
-            L1:;
-            l1 = 0;
-            L0:;
-            m.G0 = (l2 + 272);
-            return l1;
-        }
-    }
-
-    internal static int F8672(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 16) != 0)) goto L2;
-            i0 = F_5.F1825(m, l0, l3);
-            l0 = i0;
-            if (!(l0 == 0)) goto L4;
-            return 0;
-            L4:;
-            i0 = F_0.F190(m, l0, l1);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l3 = i0;
-            if (l3 > 1073741823) goto L5;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l0) = l3;
-            if (l3 != 0) goto L5;
-            F_5.F1799(m, l0);
-            L5:;
-            if (l1 != 0) goto L0;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8531625);
-            return 0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            *(int*)(M + (uint)l1) = (l0 + 1);
-            L0:;
-            i0 = F_0.F252(m, l1);
-            if (!(i0 == 0)) goto L8;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8427920);
-            goto L6;
-            L8:;
-            i0 = F_3.F1294(m, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L10;
-            l3 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L6;
-            L10:;
-            *(int*)(M + (uint)l2) = l0;
-            l3 = 1;
-            L6:;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L11;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L11;
-            F_5.F1799(m, l1);
-            L11:;
-            return l3;
-        }
-    }
-
-    internal static int F8673(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i0 = F_37.F8672(m, l0, l1, (l2 + 12), 8438984);
-            if (i0 == 0) goto L1;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)l2 + 12UL);
-            i0 = F_41.F9942(m, i0);
-            l0 = i0;
-            if (!(l0 != (-1))) goto L6;
-            l1 = 1;
-            goto L4;
-            L6:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 == 0) goto L4;
-            i0 = F_32.F7177(m);
-            goto L3;
-            L4:;
-            if (l1 != 0) goto L2;
-            L3:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L2:;
-            i0 = F_3.F1287(m, l0);
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l3 = i0;
-            m.G0 = (l2 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F8674(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            if (!(l2 != 2)) goto L3;
-            i0 = F_17.F3861(m, 8512282, l2, 2, 2);
-            if (i0 == 0) goto L1;
-            L3:;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_2.F937(m, i0);
-            if (i0 < 0) goto L0;
-            i1 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_37.F8672(m, l0, i1, (l3 + 12), 8438998);
-            if (i0 == 0) goto L0;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            i0 = F_41.F9941(m, i0);
-            l0 = i0;
-            if (!(l0 != (-1))) goto L8;
-            l1 = 1;
-            goto L6;
-            L8:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 == 0) goto L6;
-            i0 = F_32.F7177(m);
-            goto L5;
-            L6:;
-            if (l1 != 0) goto L4;
-            L5:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L1;
-            L4:;
-            i0 = F_3.F1287(m, l0);
-            l2 = i0;
-            goto L0;
-            L1:;
-            l2 = 0;
-            L0:;
-            m.G0 = (l3 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8675(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 80);
-            m.G0 = l4;
-            W.Copy(m.Mem0, (uint)(l4 + 12), m.Mem0, (uint)10649372, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 2) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11538116, 2, 2, 0, 0, (l4 + 72));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 12));
-            if (i0 == 0) goto L0;
-            i1 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_37.F8672(m, l0, i1, (l4 + 8), 8438998);
-            if (i0 == 0) goto L0;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)l4 + 8UL);
-            l0 = i0;
-            i0 = (int)*(byte*)(M + (uint)l4 + 52UL);
-            if (!(i0 == 1)) goto L8;
-            i0 = *(int*)(M + (uint)l4 + 48UL);
-            i0 = F_41.F9941(m, l0);
-            goto L6;
-            L8:;
-            i0 = *(int*)(M + (uint)l4 + 44UL);
-            i0 = F_41.F9941(m, l0);
-            L6:;
-            l0 = i0;
-            if (!(l0 != (-1))) goto L10;
-            l1 = 1;
-            goto L5;
-            L10:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11611864);
-            l2 = i0;
-            if (l2 == 0) goto L5;
-            if (!(l2 == 28)) goto L12;
-            i0 = F_32.F7177(m);
-            goto L4;
-            L12:;
-            i0 = *(int*)(M + (uint)l4 + 64UL);
-            i0 = F_36.F8607(m, i0);
-            goto L4;
-            L5:;
-            if (l1 != 0) goto L3;
-            L4:;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L3:;
-            i0 = F_3.F1287(m, l0);
-            l5 = i0;
-            L0:;
-            F_36.F8604(m, (l4 + 12));
-            m.G0 = (l4 + 80);
-            return l5;
-        }
-    }
-
-    internal static int F8676(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 96);
-            m.G0 = l4;
-            W.Copy(m.Mem0, (uint)(l4 + 24), m.Mem0, (uint)10649440, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11538188, 1, 1, 0, 0, (l4 + 84));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 24));
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)l4 + 72UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l4 + 52UL);
-            l1 = i0;
-            l0 = l1;
-            *(int*)(M + (uint)(l4 + 92)) = 0;
-            l8 = (l4 + 88);
-            i0 = l8;
-            i2 = *(int*)(M + (uint)l0);
-            if (i2 != 47)
-            {
-                i1 = 0;
-                goto L3;
-            }
-            i2 = *(int*)(M + (uint)(l0 + 4));
-            if (i2 != 47)
-            {
-                i1 = 1;
-                goto L3;
-            }
-            i3 = *(int*)(M + (uint)(l0 + 8));
-            i1 = ((i3 == 47) ? 1 : 2);
-            L3:;
-            *(int*)(M + (uint)i0) = i1;
-            i1 = *(int*)(M + (uint)l4 + 92UL);
-            i0 = F_7.F2654(m, l1, i1);
-            l0 = i0;
-            if (!(l0 == 0)) goto L6;
-            l1 = 0;
-            l3 = 0;
-            l2 = 0;
-            goto L4;
-            L6:;
-            i1 = *(int*)(M + (uint)l4 + 92UL);
-            i0 = (l1 + (i1 << 2));
-            i1 = *(int*)(M + (uint)l4 + 88UL);
-            i0 = F_7.F2654(m, i0, i1);
-            l5 = i0;
-            if (!(l5 == 0)) goto L8;
-            l1 = 0;
-            l3 = 0;
-            l2 = l0;
-            goto L4;
-            L8:;
-            i1 = *(int*)(M + (uint)l4 + 92UL);
-            l3 = i1;
-            i1 = *(int*)(M + (uint)l4 + 88UL);
-            i0 = (l1 + (l3 << 2));
-            l1 = i1;
-            i0 = F_7.F2654(m, (i0 + (l1 << 2)), (l2 - (l1 + l3)));
-            l1 = i0;
-            if (!(l1 == 0)) goto L10;
-            l1 = 0;
-            l3 = l5;
-            l2 = l0;
-            goto L4;
-            L10:;
-            i0 = *(int*)(M + (uint)l4 + 76UL);
-            i0 = *(int*)(M + (uint)(i0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 8) == 0)) goto L13;
-            l6 = l1;
-            l3 = l5;
-            l2 = l0;
-            goto L11;
-            L13:;
-            i0 = F_7.F2712(m, l0);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l3 = i0;
-            if (l3 > 1073741823) goto L14;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l0) = l3;
-            if (l3 != 0) goto L14;
-            F_5.F1799(m, l0);
-            L14:;
-            if (!(l2 == 0)) goto L16;
-            l3 = l5;
-            l2 = 0;
-            goto L4;
-            L16:;
-            i0 = F_7.F2712(m, l5);
-            l3 = i0;
-            i0 = *(int*)(M + (uint)l5);
-            l0 = i0;
-            if (l0 > 1073741823) goto L17;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l5) = l0;
-            if (l0 != 0) goto L17;
-            F_5.F1799(m, l5);
-            L17:;
-            if (!(l3 == 0)) goto L19;
-            l3 = 0;
-            goto L4;
-            L19:;
-            i0 = F_7.F2712(m, l1);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L20;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L20;
-            F_5.F1799(m, l1);
-            L20:;
-            l1 = 0;
-            if (l6 == 0) goto L4;
-            L11:;
-            *(int*)(M + (uint)l4 + 8UL) = l6;
-            *(int*)(M + (uint)l4 + 4UL) = l3;
-            *(int*)(M + (uint)l4) = l2;
-            i0 = F_6.F2236(m, 3, l4);
-            l7 = i0;
-            l1 = l6;
-            L4:;
-            F_0.F116(m, l2);
-            F_0.F116(m, l3);
-            F_0.F116(m, l1);
-            L0:;
-            F_36.F8604(m, (l4 + 24));
-            m.G0 = (l4 + 96);
-            return l7;
-        }
-    }
-
-    internal static int F8677(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 80);
-            m.G0 = l4;
-            W.Copy(m.Mem0, (uint)(l4 + 12), m.Mem0, (uint)10649508, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11538260, 1, 1, 0, 0, (l4 + 72));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 12));
-            if (!(i0 == 0)) goto L4;
-            l0 = 0;
-            goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)l4 + 40UL);
-            i1 = *(int*)(M + (uint)l4 + 60UL);
-            i0 = F_23.F5037(m, i0, i1, (l4 + 76));
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l4 + 76UL);
-            l1 = i0;
-            if (!(l1 == 0)) goto L7;
-            i0 = F_7.F2695(m, 46);
-            goto L5;
-            L7:;
-            i0 = F_7.F2654(m, l0, l1);
-            L5:;
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l4 + 64UL);
-            i0 = *(int*)(M + (uint)(i0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 8) == 0)) goto L9;
-            l0 = l1;
-            goto L0;
-            L9:;
-            i0 = F_7.F2712(m, l1);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            F_36.F8604(m, (l4 + 12));
-            m.G0 = (l4 + 80);
-            return l0;
-        }
-    }
-
-    internal static int F8678(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_0.F193(m, l1);
-            l0 = i0;
-            if (!(l0 != 0)) goto L5;
-            i0 = F_3.F1295(m, l0);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L6;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L6;
-            F_5.F1799(m, l0);
-            L6:;
-            if (l1 != (-1)) goto L3;
-            L5:;
-            i0 = F_16.F3717(m);
-            if (i0 == 0) goto L2;
-            goto L0;
-            L3:;
-            if (l1 >= 0) goto L1;
-            L2:;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8561562, 0);
-            return 0;
-            L1:;
-            i0 = F_1.F435(m, 0, l1);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            i1 = *(int*)(M + (uint)(l0 + 8));
-            i0 = F_22.F4719(m, (l0 + 16), i1);
-            if (!(i0 != (-1))) goto L8;
-            return l0;
-            L8:;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L0;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L0;
-            F_5.F1799(m, l0);
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8679(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_19.F4368(m);
-            i0 = *(int*)(M + (uint)(i0 + 200));
-            l0 = i0;
-            if (l0 > 0) goto L0;
-            i0 = F_41.F9942(m, 84);
-            l0 = i0;
-            if (l0 > 0) goto L0;
-            return 11253016;
-            L0:;
-            i0 = F_3.F1287(m, l0);
-            return i0;
-        }
-    }
-
-    internal static int F8680(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_3.F1294(m, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L2;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_23.F5024(m, l0, 1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = ((l0 != 0) ? 11206960 : 11206976);
-            return i0;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8681(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8537879, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L6;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L6:;
-            i2 = F_23.F5025(m, l0, l1, 0);
-            i0 = ((i2 >= 0) ? 11253016 : 0);
-            return i0;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8682(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_3.F1294(m, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L2;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_23.F5040(m, l0);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = ((l0 != 0) ? 11206960 : 11206976);
-            return i0;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8683(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i4 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8510020, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l3 = i0;
-            if (!(l3 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_5.F1822(m, i0);
-            l1 = i0;
-            if (!(l1 >= 0)) goto L6;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            *(int*)(M + (uint)l0 + 12UL) = ((l1 == 0) ? 1 : 0);
-            *(int*)(M + (uint)l0) = (l0 + 12);
-            i0 = m.G0;
-            l1 = (i0 - 176);
-            m.G0 = l1;
-            l2 = (-1);
-            i0 = F_41.F9873(m, l3, (l1 + 80));
-            l4 = i0;
-            if (!(l4 != 0)) goto L9;
-            *(int*)(M + (uint)11611864) = l4;
-            goto L7;
-            L9:;
-            *(int*)(M + (uint)l1 + 16UL) = l0;
-            *(int*)(M + (uint)l1 + 16UL) = (l0 + 4);
-            l2 = 0;
-            i1 = (int)*(ushort*)(M + (uint)l1 + 82UL);
-            i4 = *(int*)(M + (uint)l0);
-            i4 = *(int*)(M + (uint)i4);
-            i2 = ((i4 != 0) ? 4 : 0);
-            l4 = ((i1 & 65531) | i2);
-            *(short*)(M + (uint)l1 + 82UL) = (short)l4;
-            i0 = F_41.F9874(m, l3, l4);
-            l3 = i0;
-            if (l3 == 0) goto L7;
-            *(int*)(M + (uint)11611864) = l3;
-            l2 = (-1);
-            L7:;
-            m.G0 = (l1 + 176);
-            if (!(l2 < 0)) goto L11;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3740(m, i0);
-            l5 = (-1);
-            L11:;
-            m.G0 = (l0 + 16);
-            i0 = ((l5 >= 0) ? 11253016 : 0);
-            goto L5;
-            L6:;
-            i0 = 0;
-            L5:;
-            return i0;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8684(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 80);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            W.Copy(m.Mem0, (uint)(l4 + 16), m.Mem0, (uint)10649576, (uint)60);
-            if (!(((((l1 == 0) ? 1 : 0) | (((uint)l2 > (uint)1) ? 1 : 0)) | l3) != 0)) goto L4;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11538332, 0, 1, 0, 0, (l4 + 76));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            l3 = 0;
-            if (!((0 - l5) != l2)) goto L6;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8601(m, i0, (l4 + 16));
-            if (i0 == 0) goto L2;
-            i0 = *(int*)(M + (uint)l4 + 68UL);
-            l3 = i0;
-            L6:;
-            i1 = ((l3 != 0) ? l3 : 11253016);
-            *(int*)(M + (uint)l4) = i1;
-            i0 = F_22.F4807(m, 8461436, 8600022, l4);
-            if (i0 < 0) goto L2;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = F_5.F1804(m, i0);
-            l0 = i0;
-            if (l0 == 0) goto L2;
-            l1 = (l0 + 68);
-            *(int*)(M + (uint)l1) = 0;
-            l3 = (l0 + 8);
-            l2 = (l4 + 16);
-            W.Copy(m.Mem0, (uint)l3, m.Mem0, (uint)l2, (uint)60);
-            W.Fill(m.Mem0, (uint)l2, 0, (uint)60);
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = *(int*)(M + (uint)(l0 + 40));
-            l2 = i0;
-            i0 = F_17.F3879(m);
-            l7 = i0;
-            i1 = ((l2 != 0) ? l2 : 8657811);
-            i1 = F_41.F9910(m, i1);
-            *(int*)(M + (uint)l1) = i1;
-            F_17.F3880(m, l7);
-            i0 = *(int*)(M + (uint)l1);
-            if (!(i0 != 0)) goto L8;
-            l6 = l0;
-            goto L2;
-            L8:;
-            i0 = F_37.F8685(m, l3);
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L2;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L2;
-            F_5.F1799(m, l0);
-            L2:;
-            F_36.F8604(m, (l4 + 16));
-            m.G0 = (l4 + 80);
-            return l6;
-        }
-    }
-
-    internal static int F8685(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 52));
-            i0 = F_36.F8607(m, i0);
-            return i0;
-        }
-    }
-
-    internal static int F8686(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11538404, 1, 1, 0, 0, (l0 + 12));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_36.F8595(m, i0);
-            l4 = i0;
-            L0:;
-            m.G0 = (l0 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8687(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 32);
-            m.G0 = l0;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L2;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11538476, 1, 1, 0, 0, (l0 + 28));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L5;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            goto L3;
-            L5:;
-            l2 = (l1 & 127);
-            if (!(l2 != 127)) goto L9;
-            if (l2 != 0) goto L7;
-            i0 = ((l1 >>> 8) & 255);
-            goto L6;
-            L9:;
-            if ((l1 & 255) != 127) goto L3;
-            *(int*)(M + (uint)l0 + 16UL) = ((l1 >>> 8) & 255);
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8501798, (l0 + 16));
-            goto L0;
-            L7:;
-            i0 = (0 - l2);
-            L6:;
-            i0 = F_3.F1287(m, i0);
-            l4 = i0;
-            goto L0;
-            L3:;
-            *(int*)(M + (uint)l0) = l1;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8501961, l0);
-            L0:;
-            m.G0 = (l0 + 32);
-            return l4;
-        }
-    }
-
-    internal static int F8688(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11607140);
-            if (!(i0 != 0)) goto L1;
-            i0 = F_17.F3879(m);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)11607140);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i0, T_i); i0 = ((delegate*<object, int>)ce.Fn)(ce.Instance); }
-            l0 = i0;
-            F_17.F3880(m, l2);
-            L1:;
-            i0 = F_3.F1287(m, l0);
-            return i0;
-        }
-    }
-
-    internal static int F8689(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11607140);
-            l2 = ((i0 != 0) ? 1 : 0);
-            i0 = ((l2 != 0) ? 11206960 : 11206976);
-            return i0;
-        }
-    }
-
-    internal static int F8690(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_37.F8691(m);
-            return i0;
-        }
-    }
-
-    internal static int F8691(PythonModule m)
-    {
-        unchecked
-        {
-            int l0 = 0;
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_4.F1408(m);
-            l2 = i0;
-            if (l2 == 0) goto L2;
-            i0 = *(int*)(M + (uint)11611892);
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            L3:;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            i0 = F_42.F10046(m, l0, 61);
-            l1 = i0;
-            if (l1 == 0) goto L4;
-            l5 = (l1 - l0);
-            if (!(l5 < 0)) goto L9;
-            i0 = *(int*)(M + (uint)11216412);
-            F_16.F3716(m, i0, 8515207);
-            i0 = 0;
-            goto L7;
-            L9:;
-            if (!((((l0 == 0) ? 1 : 0) | ((l5 != 1) ? 1 : 0)) == 0)) goto L11;
-            i0 = (int)*(byte*)(M + (uint)l0);
-            i0 = ((i0 * 24) + 11301204);
-            goto L7;
-            L11:;
-            if (!(l5 == 0)) goto L13;
-            i0 = 11301184;
-            goto L7;
-            L13:;
-            i0 = F_1.F436(m, l5, 0);
-            l6 = i0;
-            if (!(l6 != 0)) goto L15;
-            if (!((((l0 == 0) ? 1 : 0) | ((l5 == 0) ? 1 : 0)) == 0)) goto L17;
-            W.Copy(m.Mem0, (uint)(l6 + 16), m.Mem0, (uint)l0, (uint)l5);
-            L17:;
-            i0 = l6;
-            goto L14;
-            L15:;
-            i0 = 0;
-            L14:;
-            L7:;
-            l0 = i0;
-            if (!(l0 == 0)) goto L19;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L1;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L1;
-            goto L6;
-            L19:;
-            l1 = (l1 + 1);
-            l8 = l1;
-            l5 = l1;
-            if ((l5 & 3) == 0) goto L23;
-            i0 = (int)*(byte*)(M + (uint)l1);
-            if (!(i0 == 0)) goto L25;
-            i0 = 0;
-            goto L21;
-            L25:;
-            l5 = (l1 + 1);
-            if ((l5 & 3) == 0) goto L23;
-            i0 = (int)*(byte*)(M + (uint)l5);
-            if (i0 == 0) goto L22;
-            l5 = (l1 + 2);
-            if ((l5 & 3) == 0) goto L23;
-            i0 = (int)*(byte*)(M + (uint)l5);
-            if (i0 == 0) goto L22;
-            l5 = (l1 + 3);
-            if ((l5 & 3) == 0) goto L23;
-            i0 = (int)*(byte*)(M + (uint)l5);
-            if (i0 == 0) goto L22;
-            l5 = (l1 + 4);
-            if ((l5 & 3) != 0) goto L22;
-            L23:;
-            l6 = (l5 - 4);
-            l5 = (l5 - 5);
-            L26:;
-            l5 = (l5 + 4);
-            l6 = (l6 + 4);
-            i1 = *(int*)(M + (uint)l6);
-            l7 = i1;
-            if ((((16843008 - l7) | l7) & (-2139062144)) == (-2139062144)) goto L26;
-            L27:;
-            l5 = (l5 + 1);
-            i0 = (int)*(byte*)(M + (uint)l6);
-            l11 = i0;
-            l6 = (l6 + 1);
-            if (l11 != 0) goto L27;
-            L22:;
-            i0 = (l5 - l1);
-            L21:;
-            l9 = i0;
-            if (!(l9 < 0)) goto L29;
-            i0 = *(int*)(M + (uint)11216412);
-            F_16.F3716(m, i0, 8515207);
-            i0 = 0;
-            goto L20;
-            L29:;
-            if (!((((l8 == 0) ? 1 : 0) | ((l9 != 1) ? 1 : 0)) == 0)) goto L31;
-            i0 = (int)*(byte*)(M + (uint)l8);
-            i0 = ((i0 * 24) + 11301204);
-            goto L20;
-            L31:;
-            if (!(l9 == 0)) goto L33;
-            i0 = 11301184;
-            goto L20;
-            L33:;
-            i0 = F_1.F436(m, l9, 0);
-            l10 = i0;
-            if (!(l10 != 0)) goto L35;
-            if (!((((l8 == 0) ? 1 : 0) | ((l9 == 0) ? 1 : 0)) == 0)) goto L37;
-            W.Copy(m.Mem0, (uint)(l10 + 16), m.Mem0, (uint)l8, (uint)l9);
-            L37:;
-            i0 = l10;
-            goto L34;
-            L35:;
-            i0 = 0;
-            L34:;
-            L20:;
-            l1 = i0;
-            if (!(l1 == 0)) goto L39;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L40;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L40;
-            F_5.F1799(m, l0);
-            L40:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L1;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L6;
-            goto L1;
-            L39:;
-            i0 = F_4.F1478(m, l2, l0, l1, 0);
-            if (i0 >= 0) goto L5;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            if (l3 > 1073741823) goto L41;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l1) = l3;
-            if (l3 != 0) goto L41;
-            F_5.F1799(m, l1);
-            L41:;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L42;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L42;
-            F_5.F1799(m, l0);
-            L42:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L1;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L1;
-            L6:;
-            F_5.F1799(m, l2);
-            goto L2;
-            L5:;
-            i0 = *(int*)(M + (uint)l0);
-            l4 = i0;
-            if (l4 > 1073741823) goto L43;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l0) = l4;
-            if (l4 != 0) goto L43;
-            F_5.F1799(m, l0);
-            L43:;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L4;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L4;
-            F_5.F1799(m, l1);
-            L4:;
-            l3 = (l3 + 4);
-            goto L3;
-            L2:;
-            return 0;
-            L1:;
-            return 0;
-            L0:;
-            return l2;
-        }
-    }
-
-    internal static int F8692(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            if (!(i0 == 11207136)) goto L2;
-            i0 = *(int*)(M + (uint)11216656);
-            i0 = F_9.F3091(m, i0, 8456685, 1);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_0.F193(m, l0);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            i0 = F_3.F1292(m, l0, (l3 + 12));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l4 = i0;
-            if (l4 > 1073741823) goto L3;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l0) = l4;
-            if (l4 != 0) goto L3;
-            F_5.F1799(m, l0);
-            L3:;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l0 = i0;
-            if (!(l0 > 0)) goto L5;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)11216404);
-            F_16.F3716(m, i0, 8490786);
-            goto L0;
-            L5:;
-            if (!(l0 < 0)) goto L7;
-            l2 = 0;
-            i0 = *(int*)(M + (uint)11216404);
-            F_16.F3716(m, i0, 8490967);
-            goto L0;
-            L7:;
-            *(int*)(M + (uint)l1) = l2;
-            l2 = 1;
-            L0:;
-            m.G0 = (l3 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F8693(PythonModule m, int l0, int l1, int l2, int l3, int l4, long l5, int l6)
-    {
-        unchecked
-        {
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            double d1 = 0d;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            l8 = (-1);
-            i0 = F_3.F1311(m, l5);
-            l7 = i0;
-            i1 = F_3.F1289(m, l6);
-            l9 = i1;
-            if ((((l7 == 0) ? 1 : 0) | ((l9 == 0) ? 1 : 0)) != 0) goto L1;
-            i1 = *(int*)(M + (uint)(l0 + 16));
-            i1 = *(int*)(M + (uint)i1);
-            i0 = F_0.F223(m, l7, i1);
-            l0 = i0;
-            if (l0 == 0) goto L1;
-            i0 = F_0.F222(m, l0, l9);
-            l10 = i0;
-            if (l10 == 0) goto L0;
-            d1 = 1E-09;
-            i0 = F_2.F949(m, (((double)(uint)l6 * d1) + (double)l5));
-            l6 = i0;
-            if (!(l6 == 0)) goto L3;
-            l11 = l10;
-            goto L0;
-            L3:;
-            *(int*)(M + (uint)((l1 + (l2 << 2)) + 16)) = l7;
-            *(int*)(M + (uint)((l1 + (l3 << 2)) + 16)) = l6;
-            *(int*)(M + (uint)((l1 + (l4 << 2)) + 16)) = l10;
-            l7 = 0;
-            l8 = 0;
-            goto L0;
-            L1:;
-            l0 = 0;
-            L0:;
-            F_0.F116(m, l7);
-            F_0.F116(m, l9);
-            F_0.F116(m, l0);
-            F_0.F116(m, l11);
-            return l8;
-        }
-    }
-
-    internal static int F8694(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i0 = F_8.F2735(m, l0, (l2 + 12));
-            if (!(i0 == 0)) goto L2;
-            l0 = 0;
-            goto L0;
-            L2:;
-            i1 = *(int*)(M + (uint)l2 + 12UL);
-            i1 = *(int*)(M + (uint)(i1 + 8));
-            l0 = (i1 + 1);
-            i1 = F_5.F2021(m, l0);
-            i0 = l1;
-            l1 = i1;
-            *(int*)(M + (uint)i0) = l1;
-            if (!(l1 != 0)) goto L5;
-            if (!(l0 != 0)) goto L7;
-            i1 = *(int*)(M + (uint)l2 + 12UL);
-            W.Copy(m.Mem0, (uint)l1, m.Mem0, (uint)(i1 + 16), (uint)l0);
-            L7:;
-            i0 = 1;
-            goto L3;
-            L5:;
-            i0 = F_16.F3736(m);
-            i0 = 0;
-            L3:;
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l2 + 12UL);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            if (l3 > 1073741823) goto L0;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l1) = l3;
-            if (l3 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            m.G0 = (l2 + 16);
-            return l0;
-        }
-    }
-
-    internal static void F8695(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = ((l1 > 0) ? l1 : 0);
-            l1 = i0;
-            l2 = l0;
-            L0:;
-            if (!(l1 != 0)) goto L2;
-            i0 = *(int*)(M + (uint)l2);
-            F_5.F2024(m, i0);
-            l1 = (l1 - 1);
-            l2 = (l2 + 4);
-            goto L0;
-            L2:;
-            F_5.F2024(m, l0);
-            return;
-        }
-    }
-
-    internal static int F8696(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 16);
-            m.G0 = l5;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            l2 = i0;
-            l4 = (-1);
-            i2 = F_37.F8691(m);
-            i0 = F_18.F4242(m, l0, 8477299, i2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603559, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603554, 4);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603549, 2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603544, 1);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8585436, 32);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8605198, 1);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609373, 2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8584974, 67108864);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8584965, 268435456);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8593508, 335544320);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603750, 4);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8608437, 1);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609825, 2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609808, 8);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609801, 16);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8584624, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8589341, 4096);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603268, 16384);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609837, 32768);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8610107, 33554432);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8604435, 134217728);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8588380, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8610122, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8607878, 503316480);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8584729, 8192);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8586206, 16777216);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603543, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8607819, 64);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8593890, 65);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8587541, 66);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8594224, 67);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8587598, 68);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8607694, 69);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8606899, 70);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8593864, 71);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8607421, 72);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8589349, 73);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8593873, 74);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603233, 75);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8601514, 76);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8601158, 77);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8605256, 78);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603346, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603378, 1);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8601213, 2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8606803, 5);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609276, 3);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609256, 4);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603716, 1);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603731, 2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603723, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8587645, 3);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8600875, 0);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8606822, 1);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8620364, 2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8601191, 3);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8584602, 1);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8586197, 2);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603445, 256);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8603410, 8);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8606660, 4096);
-            if (i0 != 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8609441, 4);
-            if (i0 != 0) goto L0;
-            i0 = F_37.F8697(m, 11538672, 20, 8438998, l0);
-            if (i0 != 0) goto L0;
-            i0 = F_37.F8697(m, 11538832, 3, 8438948, l0);
-            if (i0 != 0) goto L0;
-            i0 = F_37.F8697(m, 11538864, 96, 8438984, l0);
-            if (i0 != 0) goto L0;
-            i2 = *(int*)(M + (uint)11216056);
-            i0 = F_18.F4241(m, l0, 8459046, i2);
-            if (i0 < 0) goto L0;
-            *(int*)(M + (uint)11538520) = 8406769;
-            i0 = *(int*)(M + (uint)11538528);
-            i1 = *(int*)(M + (uint)8754028);
-            l1 = i1;
-            *(int*)(M + (uint)(i0 + 56)) = l1;
-            i0 = *(int*)(M + (uint)11538528);
-            *(int*)(M + (uint)(i0 - (-64))) = l1;
-            i0 = *(int*)(M + (uint)11538528);
-            *(int*)(M + (uint)(i0 + 72)) = l1;
-            l1 = (l2 + 20);
-            i1 = F_6.F2220(m, 11538520);
-            l3 = i1;
-            *(int*)(M + (uint)l1) = l3;
-            i0 = F_18.F4241(m, l0, 8406772, l3);
-            if (i0 < 0) goto L0;
-            i1 = *(int*)(M + (uint)l1);
-            l1 = (i1 + 156);
-            i1 = *(int*)(M + (uint)l1);
-            *(int*)(M + (uint)(l2 + 16)) = i1;
-            *(int*)(M + (uint)l1) = 4921;
-            *(int*)(M + (uint)11538536) = 8406784;
-            i1 = F_6.F2220(m, 11538536);
-            l1 = i1;
-            *(int*)(M + (uint)(l2 + 24)) = l1;
-            i0 = F_18.F4241(m, l0, 8406787, l1);
-            if (i0 < 0) goto L0;
-            *(int*)(M + (uint)11538552) = 8492524;
-            l1 = (l2 + 12);
-            i1 = F_6.F2220(m, 11538552);
-            l3 = i1;
-            *(int*)(M + (uint)l1) = l3;
-            i0 = F_18.F4241(m, l0, 8492530, l3);
-            if (i0 < 0) goto L0;
-            i0 = *(int*)(M + (uint)l1);
-            *(int*)(M + (uint)(i0 + 156)) = 4922;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_7.F2374(m, i0, 11538568);
-            if (i0 < 0) goto L0;
-            i0 = *(int*)(M + (uint)l1);
-            F_6.F2281(m, i0);
-            i1 = F_6.F2220(m, 11538584);
-            l1 = i1;
-            *(int*)(M + (uint)(l2 + 28)) = l1;
-            i0 = F_18.F4241(m, l0, 8514625, l1);
-            if (i0 < 0) goto L0;
-            i0 = F_6.F2320(m, l0, 11538600, 0);
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            *(int*)(M + (uint)(l2 + 8)) = l1;
-            i1 = F_6.F2320(m, l0, 11538620, 0);
-            l1 = i1;
-            *(int*)(M + (uint)(l2 + 4)) = l1;
-            i0 = F_18.F4241(m, l0, 8390697, l1);
-            if (i0 < 0) goto L0;
-            *(int*)(M + (uint)11538640) = 8406802;
-            i1 = F_6.F2220(m, 11538640);
-            l1 = i1;
-            *(int*)(M + (uint)(l2 + 32)) = l1;
-            i0 = F_18.F4241(m, l0, 8406808, l1);
-            if (i0 < 0) goto L0;
-            i1 = F_6.F2220(m, 11538656);
-            l1 = i1;
-            *(int*)(M + (uint)(l2 + 36)) = l1;
-            i0 = F_18.F4241(m, l0, 8406827, l1);
-            if (i0 < 0) goto L0;
-            i1 = F_3.F1287(m, 1000000000);
-            l1 = i1;
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 == 0) goto L0;
-            i1 = F_9.F2863(m, 8544924);
-            l1 = i1;
-            *(int*)(M + (uint)(l2 + 40)) = l1;
-            if (l1 == 0) goto L0;
-            i0 = F_36.F8609(m, 11253016, (l5 + 12));
-            i0 = F_3.F1195(m, 0);
-            l6 = i0;
-            if (l6 == 0) goto L0;
-            l1 = 10649664;
-            L1:;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            if (!(l3 != 0)) goto L3;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l4 = i0;
-            if (!(l4 != 0)) goto L6;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l4, T_i); i0 = ((delegate*<object, int>)ce.Fn)(ce.Instance); }
-            if (i0 == 0) goto L4;
-            L6:;
-            l4 = (-1);
-            i0 = l3;
-            l7 = l3;
-            if ((l7 & 3) == 0) goto L9;
-            i1 = (int)*(byte*)(M + (uint)l3);
-            if (!(i1 == 0)) goto L11;
-            i1 = 0;
-            goto L7;
-            L11:;
-            l7 = (l3 + 1);
-            if ((l7 & 3) == 0) goto L9;
-            i1 = (int)*(byte*)(M + (uint)l7);
-            if (i1 == 0) goto L8;
-            l7 = (l3 + 2);
-            if ((l7 & 3) == 0) goto L9;
-            i1 = (int)*(byte*)(M + (uint)l7);
-            if (i1 == 0) goto L8;
-            l7 = (l3 + 3);
-            if ((l7 & 3) == 0) goto L9;
-            i1 = (int)*(byte*)(M + (uint)l7);
-            if (i1 == 0) goto L8;
-            l7 = (l3 + 4);
-            if ((l7 & 3) != 0) goto L8;
-            L9:;
-            l8 = (l7 - 4);
-            l7 = (l7 - 5);
-            L12:;
-            l7 = (l7 + 4);
-            l8 = (l8 + 4);
-            i2 = *(int*)(M + (uint)l8);
-            l9 = i2;
-            if ((((16843008 - l9) | l9) & (-2139062144)) == (-2139062144)) goto L12;
-            L13:;
-            l7 = (l7 + 1);
-            i1 = (int)*(byte*)(M + (uint)l8);
-            l10 = i1;
-            l8 = (l8 + 1);
-            if (l10 != 0) goto L13;
-            L8:;
-            i1 = (l7 - l3);
-            L7:;
-            i0 = F_7.F2703(m, i0, i1, 0);
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            i0 = F_3.F1205(m, l6, l3);
-            if (i0 != 0) goto L0;
-            i0 = *(int*)(M + (uint)l3);
-            l4 = i0;
-            if (l4 > 1073741823) goto L4;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l3) = l4;
-            if (l4 != 0) goto L4;
-            F_5.F1799(m, l3);
-            L4:;
-            l1 = (l1 + 8);
-            goto L1;
-            L3:;
-            l4 = (-1);
-            i0 = F_41.F9942(m, 2);
-            l1 = i0;
-            if (!(l1 <= 0)) goto L15;
-            i0 = (-1);
-            goto L14;
-            L15:;
-            *(int*)(M + (uint)(l2 + 44)) = l1;
-            i0 = 0;
-            L14:;
-            if (!(i0 < 0)) goto L17;
-            i0 = *(int*)(M + (uint)11216120);
-            F_16.F3716(m, i0, 8558184);
-            goto L0;
-            L17:;
-            i0 = F_18.F4242(m, l0, 8429774, l6);
-            l4 = i0;
-            L0:;
-            m.G0 = (l5 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8697(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_4.F1408(m);
-            l4 = i0;
-            if (l4 == 0) goto L0;
-            L2:;
-            if (!(l1 != 0)) goto L4;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_3.F1287(m, i0);
-            l5 = i0;
-            if (!(l5 != 0)) goto L7;
-            i1 = *(int*)(M + (uint)l0);
-            i0 = F_4.F1495(m, l4, i1, l5);
-            if (i0 != (-1)) goto L5;
-            L7:;
-            if (l5 == 0) goto L8;
-            i0 = *(int*)(M + (uint)l5);
-            l7 = i0;
-            if (l7 > 1073741823) goto L8;
-            l7 = (l7 - 1);
-            *(int*)(M + (uint)l5) = l7;
-            if (l7 != 0) goto L8;
-            F_5.F1799(m, l5);
-            L8:;
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 != 0)
-            {
-                i0 = (-1);
-                goto L1;
-            }
-            F_5.F1799(m, l4);
-            return (-1);
-            L5:;
-            i0 = *(int*)(M + (uint)l5);
-            l6 = i0;
-            if (l6 > 1073741823) goto L9;
-            l6 = (l6 - 1);
-            *(int*)(M + (uint)l5) = l6;
-            if (l6 != 0) goto L9;
-            F_5.F1799(m, l5);
-            L9:;
-            l1 = (l1 - 1);
-            l0 = (l0 + 8);
-            goto L2;
-            L4:;
-            i0 = F_18.F4242(m, l3, l2, l4);
-            L1:;
-            return i0;
-            L0:;
-            return (-1);
-        }
-    }
-
-    internal static int F8698(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_17.F3951(m, 11327288);
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l3 + 16));
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l4 = i0;
-            if (l4 > 1073741823) goto L1;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l3) = l4;
-            if (l4 != 0) goto L1;
-            F_5.F1799(m, l3);
-            L1:;
-            if (l6 == 0) goto L0;
-            i3 = *(int*)(M + (uint)(l6 + 16));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, l1, l2); }
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            l1 = 0;
-            L2:;
-            if (!(l1 == 12)) goto L4;
-            l5 = l0;
-            goto L0;
-            L4:;
-            l2 = (l0 + l1);
-            l5 = (l2 + 56);
-            i0 = *(int*)(M + (uint)l5);
-            if (!(i0 == 11253016)) goto L6;
-            i0 = *(int*)(M + (uint)11253016);
-            l3 = i0;
-            if (l3 > 1073741823) goto L7;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)11253016) = l3;
-            if (l3 != 0) goto L7;
-            F_5.F1799(m, 11253016);
-            L7:;
-            i0 = *(int*)(M + (uint)(l2 + 44));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (!(l3 <= 1073741823)) goto L9;
-            *(int*)(M + (uint)l2) = (l3 + 1);
-            L9:;
-            *(int*)(M + (uint)l5) = l2;
-            L6:;
-            l1 = (l1 + 4);
-            goto L2;
-            L0:;
-            return l5;
-        }
-    }
-
-    internal static int F8699(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            l3 = (l1 + 16);
-            i1 = *(int*)(M + (uint)(l1 + 8));
-            l5 = i1;
-            if (!(((((((l3 == 0) ? 1 : 0) | l2) == 0) ? 1 : 0) & ((l5 == 1) ? 1 : 0)) == 0)) goto L2;
-            l1 = 0;
-            i0 = F_16.F3859(m, l3, l5, l2, 0, 11539932, 1, 1, 0, 0, (l4 + 12));
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            i0 = F_6.F2207(m, l0);
-            l1 = i0;
-            if (!(l1 == 0)) goto L4;
-            l1 = 0;
-            goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L6;
-            *(int*)(M + (uint)l2) = (l0 + 1);
-            L6:;
-            *(int*)(M + (uint)(l1 + 16)) = l2;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l1;
-        }
-    }
-
-    internal static int F8700(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l2 = i0;
-            i0 = l1;
-            i1 = *(int*)(M + (uint)(l0 + 16));
-            *(int*)(M + (uint)i0 + 4UL) = i1;
-            *(int*)(M + (uint)l1) = l2;
-            i0 = F_18.F4233(m, 8677988, l1);
-            l3 = i0;
-            m.G0 = (l1 + 16);
-            return l3;
-        }
-    }
-
-    internal static void F8701(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l1 = i0;
-            i0 = F_5.F1807(m, l0);
-            if (i0 < 0) goto L0;
-            i1 = F_6.F2325(m, l1, 74);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i1, Ti_); ((delegate*<object, int, void>)ce.Fn)(ce.Instance, l0); }
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            return;
-        }
-    }
-
-    internal static void F8702(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 32);
-            m.G0 = l1;
-            i0 = F_16.F3724(m);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)(l0 + 68));
-            if (i0 == 0) goto L0;
-            F_37.F8703(m, l0);
-            *(int*)(M + (uint)l1 + 16UL) = l0;
-            i0 = F_9.F3090(m, l0, 8596333, (l1 + 16));
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)11216636);
-            i0 = F_16.F3720(m, i0);
-            if (i0 == 0) goto L0;
-            *(int*)(M + (uint)l1) = l0;
-            F_16.F3749(m, 8596278, l1);
-            L0:;
-            F_36.F8604(m, (l0 + 8));
-            F_16.F3704(m, l2);
-            m.G0 = (l1 + 32);
-            return;
-        }
-    }
-
-    internal static void F8703(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            l0 = (l0 + 68);
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (!(l1 != 0)) goto L1;
-            *(int*)(M + (uint)l0) = 0;
-            i0 = F_17.F3879(m);
-            l2 = i0;
-            F_41.F9850(m, l1);
-            F_17.F3880(m, l2);
-            L1:;
-            return;
-        }
-    }
-
-    internal static int F8704(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            long l9 = 0L;
-            int l10 = 0;
-            int l11 = 0;
-            int l12 = 0;
-            int l13 = 0;
-            int l14 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            l2 = (l0 + 68);
-            i0 = *(int*)(M + (uint)l2);
-            if (!(i0 != 0)) goto L2;
-            L4:;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = F_17.F3879(m);
-            l14 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            i0 = F_41.F9851(m, i0);
-            l1 = i0;
-            F_17.F3880(m, l14);
-            if (!(l1 == 0)) goto L6;
-            i0 = *(int*)(M + (uint)11611864);
-            if (i0 == 0) goto L3;
-            i0 = F_37.F8685(m, (l0 + 8));
-            goto L3;
-            L6:;
-            l4 = (l1 + 9);
-            l10 = l4;
-            l11 = l10;
-            if ((l11 & 3) == 0) goto L9;
-            i0 = (int)*(byte*)(M + (uint)l10);
-            if (!(i0 == 0)) goto L11;
-            i0 = 0;
-            goto L7;
-            L11:;
-            l11 = (l10 + 1);
-            if ((l11 & 3) == 0) goto L9;
-            i0 = (int)*(byte*)(M + (uint)l11);
-            if (i0 == 0) goto L8;
-            l11 = (l10 + 2);
-            if ((l11 & 3) == 0) goto L9;
-            i0 = (int)*(byte*)(M + (uint)l11);
-            if (i0 == 0) goto L8;
-            l11 = (l10 + 3);
-            if ((l11 & 3) == 0) goto L9;
-            i0 = (int)*(byte*)(M + (uint)l11);
-            if (i0 == 0) goto L8;
-            l11 = (l10 + 4);
-            if ((l11 & 3) != 0) goto L8;
-            L9:;
-            l12 = (l11 - 4);
-            l11 = (l11 - 5);
-            L12:;
-            l11 = (l11 + 4);
-            l12 = (l12 + 4);
-            i1 = *(int*)(M + (uint)l12);
-            l13 = i1;
-            if ((((16843008 - l13) | l13) & (-2139062144)) == (-2139062144)) goto L12;
-            L13:;
-            l11 = (l11 + 1);
-            i0 = (int)*(byte*)(M + (uint)l12);
-            l14 = i0;
-            l12 = (l12 + 1);
-            if (l14 != 0) goto L13;
-            L8:;
-            i0 = (l11 - l10);
-            L7:;
-            l3 = i0;
-            i0 = (int)*(byte*)(M + (uint)l4);
-            if (i0 != 46) goto L14;
-            if (l3 == 1) goto L4;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 10));
-            if (i0 != 46) goto L14;
-            if (l3 == 2) goto L4;
-            L14:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_6.F2326(m, i0);
-            l14 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 8));
-            l8 = i0;
-            j0 = *(long*)(M + (uint)l1);
-            l9 = j0;
-            i0 = *(int*)(M + (uint)(l14 + 16));
-            i0 = *(int*)(M + (uint)(i0 + 4));
-            i0 = F_5.F1804(m, i0);
-            l2 = i0;
-            if (l2 == 0) goto L3;
-            *(long*)(M + (uint)(l2 + 16)) = 0L;
-            l7 = (l2 + 8);
-            *(long*)(M + (uint)l7) = 0L;
-            i0 = *(int*)(M + (uint)(l0 + 44));
-            l1 = i0;
-            if (!(l1 != (-1))) goto L18;
-            *(int*)(M + (uint)(l2 + 40)) = l1;
-            l1 = 0;
-            goto L16;
-            L18:;
-            *(int*)(M + (uint)(l2 + 40)) = (-2);
-            i0 = *(int*)(M + (uint)(l0 + 40));
-            l1 = i0;
-            if (!(l1 == 0)) goto L22;
-            l1 = 8657811;
-            i0 = 1;
-            goto L20;
-            L22:;
-            i0 = F_42.F10052(m, l1);
-            L20:;
-            l5 = i0;
-            l14 = l5;
-            i0 = l14;
-            if (!(l3 == (-1))) goto L24;
-            i1 = F_42.F10052(m, l4);
-            goto L23;
-            L24:;
-            i1 = l3;
-            L23:;
-            l6 = ((i0 + i1) + 2);
-            if (!(l6 >= 0)) goto L26;
-            i0 = F_5.F2021(m, l6);
-            l6 = i0;
-            if (l6 != 0) goto L19;
-            L26:;
-            i0 = F_16.F3736(m);
-            goto L15;
-            L19:;
-            i0 = F_42.F10049(m, l6, l1);
-            l1 = i0;
-            if (l5 <= 0) goto L27;
-            l6 = (l1 + l5);
-            i0 = (int)*(byte*)(M + (uint)(l6 - 1));
-            if (i0 == 47) goto L27;
-            l5 = (l5 + 1);
-            *(byte*)(M + (uint)l6) = (byte)47;
-            L27:;
-            i0 = F_42.F10049(m, (l1 + l5), l4);
-            L16:;
-            l14 = (l2 + 12);
-            i0 = l14;
-            i1 = *(int*)(M + (uint)(l0 + 40));
-            if (!(i1 != 0)) goto L32;
-            i1 = *(int*)(M + (uint)(l0 + 60));
-            i1 = *(int*)(M + (uint)(i1 + 4));
-            i1 = (int)*(byte*)(M + (uint)(i1 + 87));
-            if ((i1 & 8) != 0) goto L30;
-            L32:;
-            i2 = F_8.F2732(m, l4, l3);
-            *(int*)(M + (uint)l7) = i2;
-            if (l1 == 0) goto L28;
-            i1 = F_8.F2731(m, l1);
-            goto L29;
-            L30:;
-            i2 = F_1.F435(m, l4, l3);
-            *(int*)(M + (uint)l7) = i2;
-            if (l1 == 0) goto L28;
-            i1 = F_1.F438(m, l1);
-            L29:;
-            *(int*)(M + (uint)i0) = i1;
-            L28:;
-            F_5.F2024(m, l1);
-            i0 = *(int*)(M + (uint)l7);
-            l1 = i0;
-            if (l1 == 0) goto L15;
-            i0 = *(int*)(M + (uint)(l0 + 44));
-            if (!(i0 != (-1))) goto L34;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L36;
-            *(int*)(M + (uint)l1) = (l0 + 1);
-            L36:;
-            *(int*)(M + (uint)(l2 + 12)) = l1;
-            goto L0;
-            L34:;
-            i0 = *(int*)(M + (uint)(l2 + 12));
-            if (i0 != 0) goto L0;
-            L15:;
-            F_0.F116(m, l2);
-            L3:;
-            F_37.F8703(m, l0);
-            L2:;
-            return 0;
-            L0:;
-            *(long*)(M + (uint)(l2 + 32)) = l9;
-            *(byte*)(M + (uint)(l2 + 24)) = (byte)l8;
-            return l2;
-        }
-    }
-
-    internal static int F8705(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            F_37.F8703(m, l0);
-            return 11253016;
-        }
-    }
-
-    internal static void F8706(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)(l0 + 8));
-            F_0.F116(m, i0);
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            F_0.F116(m, i0);
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            F_0.F116(m, i0);
-            i0 = *(int*)(M + (uint)(l0 + 20));
-            F_0.F116(m, i0);
-            i1 = F_6.F2325(m, l1, 74);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i1, Ti_); ((delegate*<object, int, void>)ce.Fn)(ce.Instance, l0); }
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            return;
-        }
-    }
-
-    internal static int F8707(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10266(m, l0, 8614666);
-            return i0;
-        }
-    }
-
-    internal static int F8708(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10100(m, l0, l1, l2, l3, l4, 16384, 11540408);
-            return i0;
-        }
-    }
-
-    internal static int F8709(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i1 = (int)*(byte*)(M + (uint)(l1 + 24));
-            l4 = i1;
-            i0 = (((((l4 == 7) ? 1 : 0) & ((l2 != 0) ? 1 : 0)) != 0) ? 0 : l4);
-            if (!(i0 == 0)) goto L2;
-            i0 = F_37.F8714(m, l1, l0, l2);
-            l1 = i0;
-            if (!(l1 == 0)) goto L4;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216088);
-            i0 = F_16.F3720(m, i0);
-            if (i0 == 0) goto L0;
-            F_16.F3726(m);
-            return 0;
-            L4:;
-            i1 = F_6.F2326(m, l0);
-            i1 = *(int*)(M + (uint)(i1 + 16));
-            i1 = *(int*)(M + (uint)(i1 + 40));
-            i0 = F_5.F1826(m, l1, i1);
-            l0 = i0;
-            if (!(l0 == 0)) goto L6;
-            l0 = 0;
-            goto L0;
-            L6:;
-            i0 = F_3.F1293(m, l0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L8;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L8:;
-            i0 = *(int*)(M + (uint)l0);
-            l4 = i0;
-            if (l4 > 1073741823) goto L9;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l0) = l4;
-            if (l4 != 0) goto L9;
-            F_5.F1799(m, l0);
-            L9:;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L10;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L10;
-            F_5.F1799(m, l1);
-            L10:;
-            return (((l2 & 61440) == l3) ? 1 : 0);
-            L2:;
-            if (!(l4 != 7)) goto L12;
-            if (!(l3 == 16384)) goto L14;
-            return ((l4 == 3) ? 1 : 0);
-            L14:;
-            i0 = ((l4 == 4) ? 1 : 0);
-            goto L11;
-            L12:;
-            i0 = 0;
-            L11:;
-            return i0;
-            L0:;
-            F_0.F116(m, l0);
-            F_0.F116(m, l1);
-            return (-1);
-        }
-    }
-
-    internal static int F8710(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10100(m, l0, l1, l2, l3, l4, 32768, 11540480);
-            return i0;
-        }
-    }
-
-    internal static int F8711(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l3 == 0)) goto L2;
-            if (l4 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l4 + 8));
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8421445);
-            return 0;
-            L0:;
-            i0 = F_37.F8712(m, l0, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L5;
-            l3 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L3;
-            L5:;
-            i0 = ((l0 != 0) ? 11206960 : 11206976);
-            l3 = i0;
-            L3:;
-            return l3;
-        }
-    }
-
-    internal static int F8712(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 24));
-            l2 = i0;
-            if (!(l2 != 0)) goto L1;
-            return ((l2 == 7) ? 1 : 0);
-            L1:;
-            i0 = F_37.F8709(m, l1, l0, 0, 40960);
-            return i0;
-        }
-    }
-
-    internal static int F8713(PythonModule m, int l0, int l1, int l2, int l3, int l4)
-    {
-        unchecked
-        {
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 16);
-            m.G0 = l5;
-            if (!(l4 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l4 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l6 = i0;
-            if (!(((((l2 == 0) ? 1 : 0) | l3) | l4) != 0)) goto L4;
-            i0 = F_16.F3859(m, l2, l3, 0, l4, 11540552, 0, 0, 0, 0, (l5 + 12));
-            l2 = i0;
-            if (l2 == 0) goto L2;
-            L4:;
-            l4 = 1;
-            if (!((0 - l6) != l3)) goto L6;
-            i0 = *(int*)(M + (uint)l2);
-            i0 = F_5.F1822(m, i0);
-            l4 = i0;
-            if (l4 < 0) goto L2;
-            L6:;
-            i0 = F_37.F8714(m, l0, l1, l4);
-            l7 = i0;
-            L2:;
-            m.G0 = (l5 + 16);
-            return l7;
-        }
-    }
-
-    internal static int F8714(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l2 == 0)) goto L1;
-            i0 = F_37.F8716(m, l1, l0);
-            return i0;
-            L1:;
-            l3 = (l0 + 16);
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (!(l2 == 0)) goto L4;
-            i0 = l3;
-            i1 = F_37.F8712(m, l0, l1);
-            switch ((i1 + 1))
-            {
-            case 0:
-            {
-                goto L2;
-            }
-            case 1:
-            {
-                goto L6;
-            }
-            default:
-            {
-                goto L7;
-            }
-            }
-            L7:;
-            i1 = F_6.F2326(m, l1);
-            i1 = F_37.F8717(m, i1, l0, 1);
-            goto L5;
-            L6:;
-            i1 = F_37.F8716(m, l1, l0);
-            L5:;
-            l2 = i1;
-            *(int*)(M + (uint)i0) = l2;
-            if (l2 == 0) goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L9;
-            *(int*)(M + (uint)l2) = (l0 + 1);
-            L9:;
-            l4 = l2;
-            L2:;
-            return l4;
-        }
-    }
-
-    internal static int F8715(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            long j0 = 0L;
-            byte* M = m.Mem0.Base;
-            j0 = *(long*)(M + (uint)(l0 + 32));
-            i0 = F_3.F1290(m, j0);
-            return i0;
-        }
-    }
-
-    internal static int F8716(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            l3 = (l1 + 20);
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (!(l2 == 0)) goto L2;
-            i1 = F_6.F2326(m, l0);
-            i1 = F_37.F8717(m, i1, l1, 0);
-            l2 = i1;
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L4;
-            *(int*)(M + (uint)l2) = (l0 + 1);
-            L4:;
-            l4 = l2;
-            L0:;
-            return l4;
-        }
-    }
-
-    internal static int F8717(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 160);
-            m.G0 = l3;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            i0 = F_8.F2735(m, i0, (l3 + 12));
-            if (!(i0 == 0)) goto L2;
-            l2 = 0;
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l4 = (i0 + 16);
-            l6 = (l1 + 40);
-            i0 = *(int*)(M + (uint)l6);
-            l5 = i0;
-            i0 = F_17.F3879(m);
-            l7 = i0;
-            if (!(l5 != (-2))) goto L5;
-            i0 = *(int*)(M + (uint)l6);
-            i0 = F_41.F9891(m, i0, l4, (l3 + 16), (l2 ^ 1));
-            goto L3;
-            L5:;
-            if (!(l2 != 0)) goto L7;
-            i0 = F_41.F9905(m, l4, (l3 + 16));
-            goto L3;
-            L7:;
-            i0 = F_41.F9906(m, l4, (l3 + 16));
-            L3:;
-            l4 = i0;
-            F_17.F3880(m, l7);
-            i0 = *(int*)(M + (uint)11611864);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l5 = i0;
-            if (l5 > 1073741823) goto L8;
-            l5 = (l5 - 1);
-            *(int*)(M + (uint)l2) = l5;
-            if (l5 != 0) goto L8;
-            F_5.F1799(m, l2);
-            L8:;
-            if (!(l4 != 0)) goto L10;
-            l2 = 0;
-            *(int*)(M + (uint)11611864) = l6;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            i0 = F_36.F8607(m, i0);
-            goto L0;
-            L10:;
-            i0 = F_37.F8653(m, l0, (l3 + 16));
-            l2 = i0;
-            L0:;
-            m.G0 = (l3 + 160);
-            return l2;
-        }
-    }
-
-    internal static int F8718(PythonModule m)
-    {
-        unchecked
-        {
-            return 1;
-        }
-    }
-
-    internal static int F8719(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1676(m, 11540704);
-            return i0;
-        }
-    }
-
-    internal static int F8720(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            if ((((l0 == 0) ? 1 : 0) | ((l1 == 0) ? 1 : 0)) != 0) goto L0;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            if (i0 != 11243284) goto L0;
-            i0 = F_5.F1818(m, l0, l1, 2);
-            l2 = ((i0 == 1) ? 1 : 0);
-            L0:;
-            return l2;
-        }
-    }
-
-    internal static int F8721(PythonModule m)
-    {
-        unchecked
-        {
-            int l0 = 0;
-            int l1 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11608240);
-            l0 = i0;
-            l1 = (l0 + 12);
-            i0 = (int)*(byte*)(M + (uint)l1);
-            if (!((i0 & 16) != 0)) goto L1;
-            i1 = *(int*)(M + (uint)l1);
-            *(int*)(M + (uint)l1) = (i1 & (-17));
-            F_16.F3831(m, l0);
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + 8));
-            i0 = F_37.F8722(m, i0);
-            if (!(i0 != 0)) goto L3;
-            i0 = F_37.F8723(m, l0);
-            goto L2;
-            L3:;
-            i0 = 0;
-            L2:;
-            return i0;
-        }
-    }
-
-    internal static int F8722(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_19.F4373(m);
-            if (!(i0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i1 = *(int*)(M + (uint)11288640);
-            i0 = ((l0 == i1) ? 1 : 0);
-            return i0;
-        }
-    }
-
-    internal static int F8723(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 32);
-            m.G0 = l5;
-            i0 = *(int*)(M + (uint)11289412);
-            if (i0 == 0) goto L0;
-            *(int*)(M + (uint)11289412) = 0;
-            l1 = (l0 + 52);
-            L1:;
-            i0 = *(int*)(M + (uint)l1);
-            l4 = i0;
-            if (l4 == 0) goto L2;
-            i0 = (int)*(sbyte*)(M + (uint)(l4 + 38));
-            l1 = i0;
-            if (!(l1 <= 2)) goto L4;
-            if (l1 == 1) goto L2;
-            i0 = *(int*)(M + (uint)(l4 + 28));
-            i1 = *(int*)(M + (uint)l4);
-            l1 = (i1 & (-2));
-            i2 = *(int*)(M + (uint)(l1 + 120));
-            if ((uint)i0 >= (uint)((l1 + (i2 << 1)) + 128)) goto L2;
-            L4:;
-            l1 = (l4 + 4);
-            goto L1;
-            L2:;
-            l6 = 11288896;
-            l8 = (l4 + 24);
-            l1 = 1;
-            L5:;
-            if (l1 == 65) goto L0;
-            l3 = (l6 - 4);
-            i0 = *(int*)(M + (uint)l3);
-            if (i0 == 0) goto L7;
-            *(int*)(M + (uint)l3) = 0;
-            i0 = *(int*)(M + (uint)l6);
-            l3 = i0;
-            if ((((l3 == 0) ? 1 : 0) | ((l3 == 11253016) ? 1 : 0)) != 0) goto L9;
-            i0 = *(int*)(M + (uint)11289420);
-            l10 = i0;
-            l11 = 0;
-            if ((((l3 == 0) ? 1 : 0) | ((l10 == 0) ? 1 : 0)) != 0) goto L11;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            if (i0 != 11243284) goto L11;
-            i0 = F_5.F1818(m, l3, l10, 2);
-            l11 = ((i0 == 1) ? 1 : 0);
-            L11:;
-            i0 = l11;
-            if (i0 != 0) goto L9;
-            i0 = *(int*)(M + (uint)11289416);
-            l10 = i0;
-            l11 = 0;
-            if ((((l3 == 0) ? 1 : 0) | ((l10 == 0) ? 1 : 0)) != 0) goto L13;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            if (i0 != 11243284) goto L13;
-            i0 = F_5.F1818(m, l3, l10, 2);
-            l11 = ((i0 == 1) ? 1 : 0);
-            L13:;
-            i0 = l11;
-            if (i0 == 0) goto L8;
-            L9:;
-            *(int*)(M + (uint)l5) = l1;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3702(m, i0, 8478990, l5);
-            F_16.F3749(m, 8466029, 0);
-            goto L7;
-            L8:;
-            if (!(l4 == 0)) goto L16;
-            l2 = 11253016;
-            goto L14;
-            L16:;
-            i0 = *(int*)(M + (uint)l8);
-            l2 = i0;
-            if (l2 != 0) goto L14;
-            i0 = F_16.F3805(m, l4);
-            l2 = i0;
-            if (l2 == 0) goto L6;
-            L14:;
-            *(int*)(M + (uint)l5 + 20UL) = l2;
-            *(int*)(M + (uint)l5 + 16UL) = l1;
-            i0 = F_18.F4233(m, 8675620, (l5 + 16));
-            l2 = i0;
-            if (l2 == 0) goto L6;
-            i0 = F_1.F550(m, l0, l3, l2, 0);
-            l3 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l7 = i0;
-            if (l7 > 1073741823) goto L17;
-            l7 = (l7 - 1);
-            *(int*)(M + (uint)l2) = l7;
-            if (l7 != 0) goto L17;
-            F_5.F1799(m, l2);
-            L17:;
-            if (l3 == 0) goto L6;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (l2 > 1073741823) goto L7;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 != 0) goto L7;
-            F_5.F1799(m, l3);
-            L7:;
-            l6 = (l6 + 8);
-            l1 = (l1 + 1);
-            goto L5;
-            L6:;
-            *(int*)(M + (uint)11289412) = 1;
-            i0 = (((uint)l1 < (uint)65) ? (-1) : 0);
-            l9 = i0;
-            L0:;
-            m.G0 = (l5 + 32);
-            return l9;
-        }
-    }
-
-    internal static void F8724(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            *(int*)(M + (uint)((l0 << 3) + 11288884)) = 1;
-            *(int*)(M + (uint)11289412) = 1;
-            i0 = *(int*)(M + (uint)11288660);
-            l2 = (i0 + 12);
-            i1 = *(int*)(M + (uint)l2);
-            *(int*)(M + (uint)l2) = (i1 | 2);
-            i0 = *(int*)(M + (uint)11289404);
-            l2 = i0;
-            if (l2 == (-1)) goto L0;
-            i0 = *(int*)(M + (uint)11288640);
-            l3 = i0;
-            *(byte*)(M + (uint)l1 + 15UL) = (byte)l0;
-            i0 = F_23.F5032(m, l2, (l1 + 15), 1);
-            if (i0 >= 0) goto L0;
-            i0 = *(int*)(M + (uint)11289408);
-            i1 = *(int*)(M + (uint)11611864);
-            l0 = i1;
-            if ((((i0 == 0) ? 1 : 0) & ((l0 == 6) ? 1 : 0)) != 0) goto L0;
-            i0 = F_17.F3881(m, l3, 5027, l0, 1);
-            L0:;
-            m.G0 = (l1 + 16);
-            return;
-        }
-    }
-
-    internal static int F8725(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11611864);
-            l1 = i0;
-            *(int*)(M + (uint)11611864) = l0;
-            i0 = F_16.F3724(m);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3740(m, i0);
-            F_16.F3749(m, 8560733, 0);
-            F_16.F3704(m, l2);
-            *(int*)(M + (uint)11611864) = l1;
-            return 0;
-        }
-    }
-
-    internal static int F8726(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8465907, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            if (!(i0 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)11216044);
-            F_16.F3714(m, i0);
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static int F8727(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l2 != 2)) goto L2;
-            i0 = F_17.F3861(m, 8496922, l2, 2, 2);
-            if (i0 == 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l2 = i0;
-            if (!(l2 == (-1))) goto L4;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            l3 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l0 = i0;
-            i0 = *(int*)(M + (uint)11608240);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            i0 = F_37.F8722(m, i0);
-            if (!(i0 == 0)) goto L6;
-            i1 = *(int*)(M + (uint)11216040);
-            F_16.F3715(m, l1, i1, 8463759);
-            return 0;
-            L6:;
-            if (!((uint)(l2 - 65) <= (uint)(-65))) goto L8;
-            i1 = *(int*)(M + (uint)11216040);
-            F_16.F3715(m, l1, i1, 8540886);
-            return 0;
-            L8:;
-            i1 = F_5.F1844(m, l0);
-            if (i1 != 0)
-            {
-                i0 = 5028;
-                goto L10;
-            }
-            i2 = *(int*)(M + (uint)(l3 + 4));
-            i1 = F_37.F8720(m, l0, i2);
-            if (i1 != 0)
-            {
-                i0 = 1836;
-                goto L10;
-            }
-            i1 = *(int*)(M + (uint)l3);
-            i0 = F_37.F8720(m, l0, i1);
-            if (i0 == 0) goto L9;
-            i0 = 0;
-            L10:;
-            l3 = i0;
-            i0 = F_37.F8723(m, l1);
-            if (i0 != 0) goto L0;
-            i0 = F_19.F4319(m, l2, l3);
-            if (!(i0 == 1833)) goto L12;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3740(m, i0);
-            return 0;
-            L12:;
-            l1 = ((l2 << 3) + 11287840);
-            l4 = (l1 + 1044);
-            i0 = *(int*)(M + (uint)(l1 + 1048));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l3 = i0;
-            if (!(l3 <= 1073741823)) goto L14;
-            *(int*)(M + (uint)l0) = (l3 + 1);
-            L14:;
-            *(int*)(M + (uint)(l4 + 4)) = l0;
-            i0 = ((l1 != 0) ? l1 : 11253016);
-            return i0;
-            L9:;
-            i1 = *(int*)(M + (uint)11216016);
-            F_16.F3715(m, l1, i1, 8414250);
-            return 0;
-            L0:;
-            return 0;
-        }
-    }
-
-    internal static void F8728(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11611864);
-            l1 = i0;
-            F_37.F8724(m, l0);
-            if (!(l0 != 17)) goto L1;
-            i0 = F_19.F4319(m, l0, 5028);
-            L1:;
-            *(int*)(M + (uint)11611864) = l1;
-            return;
-        }
-    }
-
-    internal static int F8729(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_3.F1294(m, l1);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L2;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_17.F3879(m);
-            l2 = i0;
-            i0 = F_18.F4284(m, l1);
-            l1 = i0;
-            F_17.F3880(m, l2);
-            if (!(l1 != 0)) goto L4;
-            i0 = *(int*)(M + (uint)11216056);
-            i0 = F_16.F3740(m, i0);
-            return 0;
-            L4:;
-            i2 = F_37.F8721(m);
-            i0 = ((i2 != 0) ? 0 : 11253016);
-            l0 = i0;
-            L0:;
-            return l0;
-        }
-    }
-
-    internal static int F8730(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_3.F1294(m, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L4;
-            l1 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 == 0) goto L2;
-            goto L0;
-            L4:;
-            if ((uint)(l0 - 65) > (uint)(-65)) goto L1;
-            L2:;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8540886);
-            return 0;
-            L1:;
-            *(int*)(M + (uint)11611864) = 0;
-            i0 = F_18.F4282(m, l0);
-            l0 = i0;
-            l1 = 11253016;
-            i0 = *(int*)(M + (uint)11611864);
-            if ((i0 | ((l0 == 0) ? 1 : 0)) != 0) goto L0;
-            i0 = F_42.F10056(m, l0, 8496914);
-            if (i0 != 0) goto L0;
-            i0 = F_7.F2664(m, l0);
-            l1 = i0;
-            L0:;
-            return l1;
-        }
-    }
-
-    internal static int F8731(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_3.F1294(m, l1);
-            l0 = i0;
-            if (!(l0 == (-1))) goto L3;
-            i0 = F_16.F3717(m);
-            if (i0 == 0) goto L1;
-            return 0;
-            L3:;
-            if ((uint)(l0 - 65) > (uint)(-65)) goto L0;
-            L1:;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8540886);
-            return 0;
-            L0:;
-            i0 = *(int*)(M + (uint)((l0 << 3) + 11288888));
-            l0 = i0;
-            if (!(l0 == 0)) goto L5;
-            return 11253016;
-            L5:;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (!(l1 <= 1073741823)) goto L7;
-            *(int*)(M + (uint)l0) = (l1 + 1);
-            L7:;
-            return l0;
-        }
-    }
-
-    internal static int F8732(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 160);
-            m.G0 = l4;
-            if (!(l3 != 0)) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            l5 = i0;
-            if (!(((((l1 == 0) ? 1 : 0) | ((l2 != 1) ? 1 : 0)) | l3) != 0)) goto L4;
-            l0 = 0;
-            i0 = F_16.F3859(m, l1, l2, 0, l3, 11540940, 1, 1, 0, 0, (l4 + 8));
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            L4:;
-            l3 = 1;
-            i0 = *(int*)(M + (uint)l1);
-            l6 = i0;
-            if (!((l2 + l5) != 1)) goto L6;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = F_5.F1822(m, i0);
-            l3 = i0;
-            if (l3 < 0) goto L2;
-            L6:;
-            i0 = F_3.F1294(m, l6);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L9;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L7;
-            L9:;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11608240);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)(l2 + 8));
-            i0 = F_37.F8722(m, i0);
-            if (!(i0 == 0)) goto L11;
-            i1 = *(int*)(M + (uint)11216040);
-            F_16.F3715(m, l2, i1, 8463816);
-            goto L2;
-            L11:;
-            if (l1 == (-1)) goto L12;
-            i0 = F_23.F5022(m, l1, (l4 + 16));
-            if (i0 != 0) goto L7;
-            i0 = F_23.F5040(m, l1);
-            l5 = i0;
-            if (l5 < 0) goto L2;
-            if (l5 == 0) goto L12;
-            *(int*)(M + (uint)l4) = l1;
-            i1 = *(int*)(M + (uint)11216040);
-            F_16.F3707(m, l2, i1, 8545048, l4);
-            goto L2;
-            L12:;
-            i0 = *(int*)(M + (uint)11289404);
-            l7 = i0;
-            *(int*)(M + (uint)11289404) = l1;
-            *(int*)(M + (uint)11289408) = l3;
-            i0 = F_3.F1287(m, l7);
-            l0 = i0;
-            goto L2;
-            L7:;
-            l0 = 0;
-            L2:;
-            m.G0 = (l4 + 160);
-            return l0;
-        }
-    }
-
-    internal static int F8733(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 16));
-            l1 = i0;
-            i1 = *(int*)(M + (uint)11289416);
-            *(int*)(M + (uint)l1) = i1;
-            i1 = *(int*)(M + (uint)11289420);
-            *(int*)(M + (uint)(l1 + 4)) = i1;
-            l3 = (-1);
-            i0 = F_18.F4244(m, l0, 8605231, 65);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8598848, 1);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8588135, 2);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8588349, 3);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8602944, 4);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8599303, 5);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8588042, 6);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8587949, 6);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8607059, 8);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8602936, 9);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8591606, 7);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8586365, 11);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8591469, 31);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8607045, 13);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8601127, 14);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8601150, 15);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8622350, 10);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8620344, 12);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8608536, 17);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8593491, 30);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8599781, 29);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8604700, 23);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8604444, 28);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8602928, 29);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8598909, 19);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8598866, 20);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8588078, 18);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8600603, 21);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8586588, 22);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8601117, 26);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8605412, 27);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8586580, 24);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8584579, 25);
-            if (i0 < 0) goto L0;
-            i0 = F_18.F4244(m, l0, 8588339, 16);
-            if (i0 < 0) goto L0;
-            i0 = F_5.F1691(m, l0);
-            l4 = i0;
-            i2 = *(int*)(M + (uint)11289416);
-            i0 = F_4.F1495(m, l4, 8603260, i2);
-            if (i0 < 0) goto L0;
-            i2 = *(int*)(M + (uint)11289420);
-            i0 = F_4.F1495(m, l4, 8600833, i2);
-            if (i0 < 0) goto L0;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            l7 = i0;
-            i1 = *(int*)(M + (uint)11288640);
-            i0 = ((l7 == i1) ? 1 : 0);
-            if (i0 == 0) goto L1;
-            l1 = 11288896;
-            l0 = 1;
-            L3:;
-            if (!(l0 == 65)) goto L5;
-            i0 = *(int*)(M + (uint)11288904);
-            l0 = i0;
-            i1 = *(int*)(M + (uint)11289416);
-            if (l0 != i1) goto L1;
-            i0 = F_0.F273(m, l4, 8465907);
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            *(int*)(M + (uint)11288904) = l1;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L6;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L6;
-            F_5.F1799(m, l0);
-            L6:;
-            i0 = F_19.F4319(m, 2, 5028);
-            goto L1;
-            L5:;
-            if (!((uint)l0 >= (uint)65)) goto L9;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = 1833;
-            goto L7;
-            L9:;
-            switch ((l0 - 9))
-            {
-            case 0: case 10:
-            {
-                goto L11;
-            }
-            default:
-            {
-                goto L10;
-            }
-            }
-            L11:;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = 1833;
-            goto L7;
-            L10:;
-            l7 = (l0 << 2);
-            i0 = *(int*)(M + (uint)l7 + 11607968UL);
-            l9 = i0;
-            *(int*)(M + (uint)l7 + 11607968UL) = 1836;
-            i0 = l9;
-            L7:;
-            l2 = i0;
-            if (!(l2 != 1833)) goto L13;
-            if (!((uint)l0 >= (uint)65)) goto L16;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = 1833;
-            goto L14;
-            L16:;
-            switch ((l0 - 9))
-            {
-            case 0: case 10:
-            {
-                goto L18;
-            }
-            default:
-            {
-                goto L17;
-            }
-            }
-            L18:;
-            *(int*)(M + (uint)11611864) = 28;
-            i0 = 1833;
-            goto L14;
-            L17:;
-            l7 = (l0 << 2);
-            i0 = *(int*)(M + (uint)l7 + 11607968UL);
-            l9 = i0;
-            *(int*)(M + (uint)l7 + 11607968UL) = l2;
-            i0 = l9;
-            L14:;
-            L13:;
-            i0 = *(int*)(M + (uint)l1);
-            l6 = i0;
-            i1 = *(int*)(M + (uint)11289420);
-            i0 = (i1 ^ ((11253016 ^ i1) & -(((l2 != 1836)) ? 1 : 0)));
-            i1 = *(int*)(M + (uint)11289416);
-            i0 = (i1 ^ ((i0 ^ i1) & -(((l2 != 0)) ? 1 : 0)));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l5 = i0;
-            if (!(l5 <= 1073741823)) goto L20;
-            *(int*)(M + (uint)l2) = (l5 + 1);
-            L20:;
-            *(int*)(M + (uint)l1) = l2;
-            if (l6 == 0) goto L21;
-            i0 = *(int*)(M + (uint)l6);
-            l8 = i0;
-            if (l8 > 1073741823) goto L21;
-            l8 = (l8 - 1);
-            *(int*)(M + (uint)l6) = l8;
-            if (l8 != 0) goto L21;
-            F_5.F1799(m, l6);
-            L21:;
-            l1 = (l1 + 8);
-            l0 = (l0 + 1);
-            goto L3;
-            L1:;
-            l3 = 0;
-            L0:;
-            return l3;
-        }
-    }
-
-    internal static int F8734(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1682(m, 11540984, 1013);
-            return i0;
-        }
-    }
-
-    internal static int F8735(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            i0 = F_22.F4929(m);
-            l2 = i0;
-            i0 = ((l2 != 0) ? 11206960 : 11206976);
-            return i0;
-        }
-    }
-
-    internal static int F8736(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            F_18.F4305(m, 11293456);
-            i0 = *(int*)(M + (uint)11293388);
-            if (!(i0 != 0)) goto L1;
-            F_22.F4944(m);
-            L1:;
-            F_5.F2010(m, 11293456);
-            return 11253016;
-        }
-    }
-
-    internal static int F8737(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 32);
-            m.G0 = l0;
-            F_18.F4305(m, 11293456);
-            F_22.F4945(m, 1);
-            *(int*)(M + (uint)l0 + 20UL) = 0;
-            *(long*)(M + (uint)l0 + 12UL) = 0L;
-            *(int*)(M + (uint)l0 + 28UL) = 0;
-            i1 = F_3.F1195(m, 0);
-            l1 = i1;
-            *(int*)(M + (uint)l0 + 24UL) = l1;
-            if (l1 == 0) goto L0;
-            i0 = *(int*)(M + (uint)11293388);
-            if (i0 == 0) goto L0;
-            i1 = F_22.F4920(m, 1700, 1701, 0, 1984);
-            l2 = i1;
-            *(int*)(M + (uint)l0 + 20UL) = l2;
-            if (l2 == 0) goto L2;
-            i1 = *(int*)(M + (uint)11293480);
-            i1 = F_23.F4954(m, i1);
-            l3 = i1;
-            *(int*)(M + (uint)l0 + 12UL) = l3;
-            if (l3 == 0) goto L2;
-            i0 = *(int*)(M + (uint)11293484);
-            l4 = i0;
-            i0 = F_22.F4924(m);
-            l2 = i0;
-            if (!(l2 != 0)) goto L4;
-            i0 = F_17.F3941(m, l4, 1985, l2);
-            if (i0 == 0) goto L1;
-            F_17.F3947(m, l2);
-            L4:;
-            *(int*)(M + (uint)l0 + 16UL) = 0;
-            L2:;
-            i0 = F_16.F3736(m);
-            *(int*)(M + (uint)l0 + 24UL) = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l1);
-            goto L0;
-            L1:;
-            *(int*)(M + (uint)l0 + 16UL) = l2;
-            l1 = (l0 + 12);
-            i0 = F_17.F3941(m, l3, 1986, l1);
-            if (!(i0 == 0)) goto L6;
-            i0 = *(int*)(M + (uint)l0 + 16UL);
-            i0 = F_17.F3941(m, i0, 1987, l1);
-            if (i0 == 0) goto L0;
-            L6:;
-            i0 = *(int*)(M + (uint)l0 + 24UL);
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            *(int*)(M + (uint)l0 + 24UL) = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            F_22.F4945(m, 0);
-            F_5.F2010(m, 11293456);
-            i0 = *(int*)(M + (uint)l0 + 20UL);
-            l1 = i0;
-            if (!(l1 != 0)) goto L8;
-            F_17.F3947(m, l1);
-            L8:;
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            l1 = i0;
-            if (!(l1 != 0)) goto L10;
-            F_17.F3947(m, l1);
-            L10:;
-            i0 = *(int*)(M + (uint)l0 + 16UL);
-            l1 = i0;
-            if (!(l1 != 0)) goto L12;
-            F_17.F3947(m, l1);
-            L12:;
-            i0 = *(int*)(M + (uint)l0 + 24UL);
-            l5 = i0;
-            m.G0 = (l0 + 32);
-            return l5;
-        }
-    }
-
-    internal static int F8738(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i2 = *(int*)(M + (uint)(l1 + 4));
-            i2 = F_16.F3833(m, i2);
-            i0 = F_22.F4952(m, 0, (l1 - i2));
-            return i0;
-        }
-    }
-
-    internal static int F8739(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            if (!((uint)l2 >= (uint)2)) goto L2;
-            l0 = 0;
-            i0 = F_17.F3861(m, 8401237, l2, 0, 1);
-            if (i0 == 0) goto L0;
-            L2:;
-            l3 = 1;
-            if (l2 <= 0) goto L3;
-            i0 = *(int*)(M + (uint)l1);
-            i0 = F_3.F1294(m, i0);
-            l3 = i0;
-            if (l3 != (-1)) goto L3;
-            l0 = 0;
-            l3 = (-1);
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L3:;
-            i2 = F_22.F4928(m, l3);
-            i0 = ((i2 >= 0) ? 11253016 : 0);
-            l0 = i0;
-            L0:;
-            return l0;
-        }
-    }
-
-    internal static int F8740(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            F_22.F4943(m);
-            return 11253016;
-        }
-    }
-
-    internal static int F8741(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11293392);
-            i0 = F_3.F1287(m, i0);
-            return i0;
-        }
-    }
-
-    internal static int F8742(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            F_18.F4305(m, 11293456);
-            i0 = *(int*)(M + (uint)11293388);
-            if (!(i0 != 0)) goto L2;
-            i0 = l0;
-            i1 = *(int*)(M + (uint)11293476);
-            l2 = i1;
-            i1 = *(int*)(M + (uint)(l2 + 4));
-            i2 = *(int*)(M + (uint)l2);
-            i1 = (((i1 << 2) + (i2 << 4)) + 40);
-            i2 = *(int*)(M + (uint)11293468);
-            l2 = i2;
-            i2 = *(int*)(M + (uint)(l2 + 4));
-            i3 = *(int*)(M + (uint)l2);
-            i2 = (((i2 << 2) + (i3 << 4)) + 40);
-            i1 = (i1 + i2);
-            i2 = *(int*)(M + (uint)11293480);
-            l2 = i2;
-            i2 = *(int*)(M + (uint)(l2 + 4));
-            i3 = *(int*)(M + (uint)l2);
-            i2 = (((i2 << 2) + (i3 << 4)) + 40);
-            *(int*)(M + (uint)i0 + 12UL) = (i1 + i2);
-            i0 = *(int*)(M + (uint)11293484);
-            i0 = F_17.F3941(m, i0, 1989, (l0 + 12));
-            goto L0;
-            L2:;
-            *(int*)(M + (uint)l0 + 12UL) = 0;
-            L0:;
-            F_5.F2010(m, 11293456);
-            i0 = *(int*)(M + (uint)l0 + 12UL);
-            l3 = i0;
-            m.G0 = (l0 + 16);
-            i0 = F_3.F1289(m, l3);
-            return i0;
-        }
-    }
-
-    internal static int F8743(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l0 = (i0 - 16);
-            m.G0 = l0;
-            F_18.F4305(m, 11293456);
-            i0 = *(int*)(M + (uint)11293388);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)11293464);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)11293460);
-            l3 = i0;
-            F_5.F2010(m, 11293456);
-            i1 = ((l1 != 0) ? l2 : 0);
-            *(int*)(M + (uint)l0 + 4UL) = i1;
-            i1 = ((l1 != 0) ? l3 : 0);
-            *(int*)(M + (uint)l0) = i1;
-            i0 = F_18.F4233(m, 8487931, l0);
-            l4 = i0;
-            m.G0 = (l0 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F8744(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            F_18.F4305(m, 11293456);
-            i0 = *(int*)(M + (uint)11293388);
-            if (!(i0 != 0)) goto L1;
-            i1 = *(int*)(M + (uint)11293460);
-            *(int*)(M + (uint)11293464) = i1;
-            L1:;
-            F_5.F2010(m, 11293456);
-            return 11253016;
-        }
-    }
-
-    internal static int F8745(PythonModule m)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_5.F1676(m, 11541216);
-            return i0;
         }
     }
 

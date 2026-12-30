@@ -9,6 +9,7 @@ using Wasm2Cs.Runtime;
 
 namespace PythonWasm2Cs;
 
+[System.Runtime.CompilerServices.SkipLocalsInit]
 public sealed unsafe partial class PythonModule
 {
     // ---------------------------------------------------------------- imports
@@ -160,6 +161,8 @@ public sealed unsafe partial class PythonModule
     internal int G0;
     internal object?[]? E0;
     private readonly FuncRef?[] _refs = new FuncRef?[10343];
+
+    internal nuint __stackLimit, __stackSpan;
 
     /// <summary>The imports the instance was made with, for the instances of more threads (wasi-threads).</summary>
     internal readonly Imports imports_;

@@ -50,7 +50,7 @@ mkdir -p "$out"
 dotnet "$cache/wasm2cs/Wasm2Cs.Cli.dll" \
 	-i "$dir/$PYTHON_WASM_ASSET" -o "$out" \
 	-n PythonWasm2Cs -c PythonModule \
-	--wasi --data resource \
+	--wasi --data resource --stack-checks --inline-hint 48 \
 	--outline "${WASM2CS_OUTLINE:-0}"
 echo "$PYTHON_WASM_SHA256" > "$out/python.wasm.sha256"
 cp "$dir/$PYTHON_STDLIB_ASSET" "$root/src/PythonWasm2Cs/stdlib.zip"

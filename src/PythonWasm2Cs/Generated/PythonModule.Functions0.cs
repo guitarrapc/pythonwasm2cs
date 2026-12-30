@@ -123,6 +123,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F54(PythonModule m, int l0)
     {
         unchecked
@@ -133,6 +134,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F55(PythonModule m, int l0)
     {
         unchecked
@@ -142,6 +144,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static long F56(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -152,6 +155,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static long F58(PythonModule m, int l0)
     {
         unchecked
@@ -242,6 +246,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F60(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -286,6 +291,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F62(PythonModule m, int l0)
     {
         unchecked
@@ -332,6 +338,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F64(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -805,6 +812,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F71(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -816,6 +824,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F72(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -2812,6 +2821,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static long F82(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -4090,6 +4100,7 @@ internal static partial class F_0
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             long j0 = 0L, j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l10 = (i0 - 48);
             m.G0 = l10;
@@ -9515,6 +9526,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F107(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -9532,6 +9544,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F108(PythonModule m)
     {
         unchecked
@@ -9540,6 +9553,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F109(PythonModule m)
     {
         unchecked
@@ -9581,6 +9595,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F111(PythonModule m, int l0)
     {
         unchecked
@@ -9590,6 +9605,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F112(PythonModule m, int l0)
     {
         unchecked
@@ -9609,6 +9625,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F113(PythonModule m, int l0)
     {
         unchecked
@@ -9618,6 +9635,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F114(PythonModule m, int l0)
     {
         unchecked
@@ -9657,6 +9675,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F116(PythonModule m, int l0)
     {
         unchecked
@@ -10175,6 +10194,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F124(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -10870,6 +10890,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F127(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -10883,6 +10904,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F128(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -11269,6 +11291,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F137(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -11693,6 +11716,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F143(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -11988,6 +12012,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F147(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -12167,6 +12192,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F152(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -12190,6 +12216,7 @@ internal static partial class F_0
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
             long j0 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 112);
             m.G0 = l3;
@@ -12389,6 +12416,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F154(PythonModule m, int l0)
     {
         unchecked
@@ -12816,6 +12844,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F1(m, 8);
             l3 = i0;
             *(int*)(M + (uint)l3) = 11569356;
@@ -12910,6 +12939,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F161(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -12926,6 +12956,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F162(PythonModule m, int l0)
     {
         unchecked
@@ -12947,6 +12978,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F163(PythonModule m, int l0)
     {
         unchecked
@@ -13099,6 +13131,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F165(PythonModule m, int l0)
     {
         unchecked
@@ -13116,12 +13149,14 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F166(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!((uint)l0 >= (uint)1073741824)) goto L1;
             i0 = F1(m, 4);
             l0 = i0;
@@ -13134,6 +13169,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F167(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -13151,6 +13187,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F168(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -13226,6 +13263,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F171(PythonModule m, int l0)
     {
         unchecked
@@ -13247,6 +13285,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F172(PythonModule m)
     {
         unchecked
@@ -13257,6 +13296,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F173(PythonModule m, int l0)
     {
         unchecked
@@ -13335,6 +13375,7 @@ internal static partial class F_0
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 16);
             m.G0 = l6;
@@ -13441,6 +13482,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F177(PythonModule m, int l0)
     {
         unchecked
@@ -13462,12 +13504,14 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F178(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = 11611864;
             if (!(l0 == 1)) goto L2;
             i1 = F4(m, 1, l1);
@@ -13485,6 +13529,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F179(PythonModule m, int l0)
     {
         unchecked
@@ -13493,6 +13538,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F180(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -13501,6 +13547,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F181(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -13520,6 +13567,7 @@ internal static partial class F_0
             int l9 = 0;
             int i0 = 0, i1 = 0, i6 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 4112);
             m.G0 = l5;
@@ -13608,6 +13656,7 @@ internal static partial class F_0
             int l1 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 0)) goto L1;
             F_0.F184(m);
             return (-1);
@@ -13627,6 +13676,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F186(PythonModule m, int l0)
     {
         unchecked
@@ -13692,6 +13742,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -13814,6 +13865,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -13972,6 +14024,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 0)) goto L2;
             F_0.F184(m);
             goto L0;
@@ -14021,6 +14074,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 48);
             m.G0 = l3;
@@ -14135,6 +14189,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = ((l2 != 0) ? (((l0 == 0) ? 1 : 0) | ((l1 == 0) ? 1 : 0)) : 1);
             if (!(i0 != 0)) goto L2;
             F_0.F184(m);
@@ -14190,6 +14245,7 @@ internal static partial class F_0
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 0)) goto L2;
             F_0.F184(m);
             goto L0;
@@ -14238,6 +14294,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = ((l1 != 0) ? l0 : 0);
             if (!(i0 == 0)) goto L2;
             F_0.F184(m);
@@ -14293,6 +14350,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 0)) goto L2;
             F_0.F184(m);
             goto L0;
@@ -14333,6 +14391,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F199(PythonModule m, int l0)
     {
         unchecked
@@ -14358,6 +14417,7 @@ internal static partial class F_0
             int l2 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             if (l1 == 0) goto L0;
@@ -14393,6 +14453,7 @@ internal static partial class F_0
             int l6 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -14973,6 +15034,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F211(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -14989,6 +15051,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F212(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15035,6 +15098,7 @@ internal static partial class F_0
             int l7 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l6 = i0;
             i0 = *(int*)(M + (uint)(l6 + 48));
@@ -15129,6 +15193,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F216(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15139,6 +15204,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F217(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15149,6 +15215,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F218(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15159,6 +15226,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F219(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15169,6 +15237,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F220(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15179,6 +15248,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F221(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15196,6 +15266,7 @@ internal static partial class F_0
             int l2 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_0.F214(m, l0, l1, 0);
             l2 = i0;
             if (!(l2 == 11253792)) goto L1;
@@ -15284,6 +15355,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l2 + 4));
             i0 = *(int*)(M + (uint)(i0 + 48));
             l3 = i0;
@@ -15308,6 +15380,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F225(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15318,6 +15391,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F226(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15328,6 +15402,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F227(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15338,6 +15413,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F228(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15348,6 +15424,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F229(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -15371,6 +15448,7 @@ internal static partial class F_0
             int l10 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 32);
             m.G0 = l6;
@@ -15493,6 +15571,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F231(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15503,6 +15582,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F232(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15544,6 +15624,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = *(int*)(M + (uint)(i0 + 48));
             l4 = i0;
@@ -15569,6 +15650,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F235(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15579,6 +15661,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F236(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15589,6 +15672,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F237(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15599,6 +15683,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F238(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15609,6 +15694,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F239(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15619,6 +15705,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F240(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15629,6 +15716,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F241(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15639,6 +15727,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F242(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15649,6 +15738,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F243(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15667,6 +15757,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_0.F234(m, l0, l1, 76, 0);
             l3 = i0;
             if (!(l3 == 11253792)) goto L1;
@@ -15763,6 +15854,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = *(int*)(M + (uint)(i0 + 48));
             l3 = i0;
@@ -15788,6 +15880,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F247(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -15798,6 +15891,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F248(PythonModule m, int l0)
     {
         unchecked
@@ -15808,6 +15902,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F249(PythonModule m, int l0)
     {
         unchecked
@@ -15818,6 +15913,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F250(PythonModule m, int l0)
     {
         unchecked
@@ -15828,6 +15924,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F251(PythonModule m, int l0)
     {
         unchecked
@@ -15838,6 +15935,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F252(PythonModule m, int l0)
     {
         unchecked
@@ -15896,6 +15994,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 + (-64));
             m.G0 = l3;
@@ -16049,6 +16148,7 @@ internal static partial class F_0
             double d0 = 0d, d1 = 0d;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -16236,6 +16336,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F258(PythonModule m, int l0)
     {
         unchecked
@@ -16253,6 +16354,7 @@ internal static partial class F_0
             int l2 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = ((l1 != 0) ? l0 : 0);
             if (!(i0 == 0)) goto L3;
             F_0.F184(m);
@@ -16299,6 +16401,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 0)) goto L3;
             F_0.F184(m);
             goto L1;
@@ -16353,6 +16456,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = ((l1 != 0) ? l0 : 0);
             if (!(i0 == 0)) goto L3;
             F_0.F184(m);
@@ -16620,6 +16724,7 @@ internal static partial class F_0
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -16669,6 +16774,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F264(PythonModule m, int l0)
     {
         unchecked
@@ -16694,6 +16800,7 @@ internal static partial class F_0
         {
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 4));
             i2 = *(int*)(M + (uint)(i2 + 112));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Ti_i); i1 = ((delegate*<object, int, int>)ce.Fn)(ce.Instance, l0); }
@@ -16930,6 +17037,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F269(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -16947,6 +17055,7 @@ internal static partial class F_0
             int l2 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = *(int*)(M + (uint)(i0 + 52));
             l2 = i0;
@@ -16962,6 +17071,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F271(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -16972,6 +17082,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F272(PythonModule m, int l0)
     {
         unchecked
@@ -17086,6 +17197,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F276(PythonModule m, int l0)
     {
         unchecked
@@ -17181,6 +17293,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F278(PythonModule m, int l0)
     {
         unchecked
@@ -17201,6 +17314,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F279(PythonModule m, int l0)
     {
         unchecked
@@ -17221,6 +17335,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F280(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -17241,6 +17356,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i1 = *(int*)(M + (uint)(l1 + 4));
             if (!(l2 == i1)) goto L1;
             return 1;
@@ -17420,6 +17536,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F284(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -17440,6 +17557,7 @@ internal static partial class F_0
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l2 + 4));
             l3 = i0;
             if (!(l3 == 11262916)) goto L4;
@@ -17608,6 +17726,7 @@ internal static partial class F_0
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L2:;
             if (!(l0 == l1)) goto L4;
             if (l3 == 0) goto L5;
@@ -17719,6 +17838,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F289(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -17729,6 +17849,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F290(PythonModule m, int l0)
     {
         unchecked
@@ -17806,6 +17927,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F294(PythonModule m, int l0)
     {
         unchecked
@@ -17815,6 +17937,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F295(PythonModule m, int l0)
     {
         unchecked
@@ -17891,12 +18014,14 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F298(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11216644);
             i0 = F_9.F3091(m, i0, 8632502, 1);
             if (!(i0 >= 0)) goto L1;
@@ -17917,6 +18042,7 @@ internal static partial class F_0
         {
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             if (!(i0 == 11207136)) goto L2;
             i0 = *(int*)(M + (uint)(l1 + 4));
@@ -17939,6 +18065,7 @@ internal static partial class F_0
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             if (!(i0 == 11207136)) goto L2;
             i0 = *(int*)(M + (uint)(l1 + 4));
@@ -17960,6 +18087,7 @@ internal static partial class F_0
         {
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             if (!(i0 == 11207136)) goto L2;
             i0 = *(int*)(M + (uint)(l1 + 4));
@@ -17976,6 +18104,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F302(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -17986,6 +18115,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F303(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -17996,6 +18126,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F304(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -18006,6 +18137,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F305(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -18180,6 +18312,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F309(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -18189,6 +18322,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F310(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -18244,6 +18378,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F312(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -18297,6 +18432,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F314(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18519,6 +18655,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F319(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18841,6 +18978,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F321(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18851,6 +18989,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F322(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18868,6 +19007,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F323(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -18994,6 +19134,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F326(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -19136,6 +19277,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F329(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -19185,6 +19327,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F331(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -19717,6 +19860,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F336(PythonModule m, int l0)
     {
         unchecked
@@ -19790,6 +19934,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F338(PythonModule m, int l0)
     {
         unchecked
@@ -19801,6 +19946,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F339(PythonModule m, int l0)
     {
         unchecked
@@ -19816,6 +19962,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F340(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -19927,6 +20074,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F342(PythonModule m, int l0)
     {
         unchecked
@@ -20025,6 +20173,7 @@ internal static partial class F_0
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 24));
             if (!(i0 > 0)) goto L1;
             i0 = *(int*)(M + (uint)11216412);
@@ -20222,6 +20371,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F346(PythonModule m, int l0)
     {
         unchecked
@@ -20469,6 +20619,7 @@ internal static partial class F_0
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F349(PythonModule m, int l0)
     {
         unchecked
@@ -20502,6 +20653,7 @@ internal static partial class F_0
             double d4 = 0d;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 + (-64));
             m.G0 = l5;
@@ -21153,6 +21305,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F354(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -21345,6 +21498,7 @@ internal static partial class F_1
             int l5 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 48);
             m.G0 = l4;
@@ -21725,6 +21879,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F365(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -21751,6 +21906,7 @@ internal static partial class F_1
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 48);
             m.G0 = l3;
@@ -22026,6 +22182,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F368(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -22039,6 +22196,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F369(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -22051,6 +22209,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F370(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -22150,6 +22309,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F373(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -22347,6 +22507,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F377(PythonModule m, int l0)
     {
         unchecked
@@ -22442,6 +22603,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F379(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -22453,6 +22615,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F380(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23453,6 +23616,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F391(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23472,6 +23636,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F392(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23491,6 +23656,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F393(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23510,6 +23676,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F394(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23529,6 +23696,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F395(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23548,6 +23716,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F396(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23567,6 +23736,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F397(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23586,6 +23756,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F398(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -23630,6 +23801,7 @@ internal static partial class F_1
             int l20 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l10 = (i0 - 464);
             m.G0 = l10;
@@ -24009,6 +24181,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F402(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -25462,6 +25635,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F411(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -25479,6 +25653,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F412(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -26415,6 +26590,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F422(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -27027,6 +27203,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F426(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -27706,6 +27883,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F439(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -27797,6 +27975,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F441(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -27898,6 +28077,7 @@ internal static partial class F_1
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             l2 = i0;
             if (!(l1 >= 0)) goto L2;
@@ -28015,6 +28195,7 @@ internal static partial class F_1
             int l25 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 656);
             m.G0 = l7;
@@ -29238,6 +29419,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F449(PythonModule m, int l0)
     {
         unchecked
@@ -29264,6 +29446,7 @@ internal static partial class F_1
             int l2 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l2 = i0;
             i0 = *(int*)(M + (uint)(l0 + 4));
@@ -29962,6 +30145,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F460(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -30505,6 +30689,7 @@ internal static partial class F_1
             int l19 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l8 = (i0 - 464);
             m.G0 = l8;
@@ -31220,6 +31405,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F467(PythonModule m, int l0)
     {
         unchecked
@@ -31230,6 +31416,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F468(PythonModule m, int l0)
     {
         unchecked
@@ -31251,6 +31438,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F469(PythonModule m, int l0)
     {
         unchecked
@@ -31497,6 +31685,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F472(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -31522,6 +31711,7 @@ internal static partial class F_1
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 32);
             m.G0 = l6;
@@ -31941,6 +32131,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F476(PythonModule m, int l0)
     {
         unchecked
@@ -32017,6 +32208,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F479(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -32105,6 +32297,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F482(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -32238,6 +32431,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F484(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -32292,6 +32486,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F487(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -32961,6 +33156,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F499(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -32973,6 +33169,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F500(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -32985,6 +33182,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F501(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -32997,6 +33195,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F502(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33009,6 +33208,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F503(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33021,6 +33221,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F504(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33033,6 +33234,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F505(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33045,6 +33247,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F506(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33057,6 +33260,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F507(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33167,6 +33371,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F509(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -33186,6 +33391,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F510(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -33873,6 +34079,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F513(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -34862,6 +35069,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F521(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -35609,6 +35817,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F525(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -35619,6 +35828,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F526(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -35638,6 +35848,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F527(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -35882,6 +36093,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F529(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -35964,6 +36176,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F531(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -36110,6 +36323,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F535(PythonModule m, int l0)
     {
         unchecked
@@ -36128,6 +36342,7 @@ internal static partial class F_1
         {
             int l5 = 0;
             int i0 = 0, i2 = 0;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_1.F537(m, l1);
             l5 = i0;
             if (!(l5 == 0)) goto L1;
@@ -36140,6 +36355,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F537(PythonModule m, int l0)
     {
         unchecked
@@ -36172,6 +36388,7 @@ internal static partial class F_1
             int l9 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l1 + 4));
             i0 = *(int*)(M + (uint)(i0 - (-64)));
             l9 = i0;
@@ -36246,6 +36463,7 @@ internal static partial class F_1
             int l8 = 0;
             int i0 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -36510,6 +36728,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F543(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -36563,6 +36782,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F546(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -36629,6 +36849,7 @@ internal static partial class F_1
             int l7 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 16);
             m.G0 = l6;
@@ -36661,6 +36882,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F549(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -36680,6 +36902,7 @@ internal static partial class F_1
             int l4 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_1.F537(m, l1);
             l4 = i0;
             if (!(l4 != 0)) goto L1;
@@ -36705,6 +36928,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F551(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -36786,6 +37010,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F555(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -36836,6 +37061,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F557(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -37009,6 +37235,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F559(PythonModule m, int l0)
     {
         unchecked
@@ -37239,6 +37466,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F565(PythonModule m, int l0)
     {
         unchecked
@@ -37450,6 +37678,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F571(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -37508,6 +37737,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F574(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -37523,6 +37753,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F575(PythonModule m, int l0)
     {
         unchecked
@@ -37633,6 +37864,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F577(PythonModule m, int l0)
     {
         unchecked
@@ -37640,6 +37872,7 @@ internal static partial class F_1
             int l1 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 20));
             l1 = i0;
@@ -37679,6 +37912,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F579(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -37686,6 +37920,7 @@ internal static partial class F_1
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 24));
             l3 = i0;
             if (!(l3 == 0)) goto L1;
@@ -37696,12 +37931,14 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F580(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i1 = *(int*)(M + (uint)(l0 + 28));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i1, Ti_i); i0 = ((delegate*<object, int, int>)ce.Fn)(ce.Instance, l0); }
             return i0;
@@ -37762,6 +37999,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F582(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -37972,6 +38210,7 @@ internal static partial class F_1
             int l3 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l2 = i0;
             i0 = F_1.F589(m, l2);
@@ -38008,6 +38247,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F589(PythonModule m, int l0)
     {
         unchecked
@@ -38018,6 +38258,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F590(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -38066,6 +38307,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F592(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -38208,6 +38450,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F596(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -38220,6 +38463,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F597(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -38365,6 +38609,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F602(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -38377,6 +38622,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F603(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -38951,6 +39197,7 @@ internal static partial class F_1
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -39328,6 +39575,7 @@ internal static partial class F_1
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F620(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -39355,6 +39603,7 @@ internal static partial class F_1
             double d0 = 0d, d1 = 0d;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 80);
             m.G0 = l4;
@@ -39683,6 +39932,7 @@ internal static partial class F_2
             double d0 = 0d, d1 = 0d;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 16);
             m.G0 = l6;
@@ -40593,6 +40843,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F632(PythonModule m, int l0)
     {
         unchecked
@@ -40896,6 +41147,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F639(PythonModule m, int l0)
     {
         unchecked
@@ -40914,6 +41166,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F640(PythonModule m, int l0)
     {
         unchecked
@@ -41056,6 +41309,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F644(PythonModule m, int l0)
     {
         unchecked
@@ -41205,6 +41459,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F647(PythonModule m, int l0)
     {
         unchecked
@@ -41262,6 +41517,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F649(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -41278,6 +41534,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F650(PythonModule m, int l0)
     {
         unchecked
@@ -41297,6 +41554,7 @@ internal static partial class F_2
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -41351,6 +41609,7 @@ internal static partial class F_2
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -41383,6 +41642,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F653(PythonModule m, int l0)
     {
         unchecked
@@ -41476,6 +41736,7 @@ internal static partial class F_2
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -41565,6 +41826,7 @@ internal static partial class F_2
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l4 = i0;
             l2 = (l2 & 2147483647);
@@ -41608,6 +41870,7 @@ internal static partial class F_2
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l4 = i0;
             l2 = (l2 & 2147483647);
@@ -41632,6 +41895,7 @@ internal static partial class F_2
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l4 = i0;
             l2 = (l2 & 2147483647);
@@ -41657,6 +41921,7 @@ internal static partial class F_2
             int l6 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -41703,6 +41968,7 @@ internal static partial class F_2
             int l6 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -41751,6 +42017,7 @@ internal static partial class F_2
             int l7 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l6 = i0;
             l5 = (l2 & 2147483647);
@@ -41798,6 +42065,7 @@ internal static partial class F_2
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l4 = i0;
             l2 = (l2 & 2147483647);
@@ -41909,6 +42177,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F666(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -41919,6 +42188,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F667(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -41995,6 +42265,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F671(PythonModule m, int l0)
     {
         unchecked
@@ -42065,6 +42336,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F674(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -42110,6 +42382,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F676(PythonModule m, int l0)
     {
         unchecked
@@ -42120,6 +42393,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F677(PythonModule m, int l0)
     {
         unchecked
@@ -42132,6 +42406,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F678(PythonModule m, int l0)
     {
         unchecked
@@ -42144,6 +42419,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F679(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -42156,6 +42432,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F680(PythonModule m, int l0)
     {
         unchecked
@@ -42216,6 +42493,7 @@ internal static partial class F_2
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 8));
             F_0.F116(m, i0);
@@ -42234,6 +42512,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F683(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -42244,6 +42523,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F684(PythonModule m, int l0)
     {
         unchecked
@@ -42653,6 +42933,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F690(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42737,6 +43018,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F692(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42753,6 +43035,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F693(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42770,6 +43053,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F694(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42787,6 +43071,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F695(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42802,6 +43087,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F696(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42845,6 +43131,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F698(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42863,6 +43150,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F699(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42877,6 +43165,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F700(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42889,6 +43178,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F701(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42905,6 +43195,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F702(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42968,6 +43259,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F705(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -42986,6 +43278,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F706(PythonModule m, int l0)
     {
         unchecked
@@ -42998,6 +43291,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F707(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43039,6 +43333,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F709(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43051,6 +43346,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F710(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43070,6 +43366,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F711(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43082,6 +43379,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F712(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43094,6 +43392,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F713(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43106,6 +43405,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F714(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43118,6 +43418,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F715(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43216,6 +43517,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F717(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43226,6 +43528,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F718(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43381,6 +43684,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F723(PythonModule m, int l0)
     {
         unchecked
@@ -43391,6 +43695,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F724(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43457,6 +43762,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F726(PythonModule m, int l0)
     {
         unchecked
@@ -43467,6 +43773,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F727(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43484,6 +43791,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F728(PythonModule m, int l0)
     {
         unchecked
@@ -43494,6 +43802,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F729(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -43510,6 +43819,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F730(PythonModule m, int l0)
     {
         unchecked
@@ -43776,6 +44086,7 @@ internal static partial class F_2
             int l11 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 == 11253016)) goto L1;
             return 0;
             L1:;
@@ -43857,6 +44168,7 @@ internal static partial class F_2
             int l18 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l9 = (i0 - 16);
             m.G0 = l9;
@@ -44111,12 +44423,14 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F735(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = F_2.F736(m, l0);
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -44263,6 +44577,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 36));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -44333,6 +44648,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F738(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -44343,6 +44659,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F739(PythonModule m, int l0)
     {
         unchecked
@@ -44613,6 +44930,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F743(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -44705,6 +45023,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F746(PythonModule m, int l0)
     {
         unchecked
@@ -44717,6 +45036,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F747(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44727,6 +45047,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F748(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44737,6 +45058,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F749(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44747,6 +45069,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F750(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -44757,6 +45080,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F751(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44771,6 +45095,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F752(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44781,6 +45106,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F753(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44791,6 +45117,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F754(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44801,6 +45128,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F755(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44815,6 +45143,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F756(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44836,6 +45165,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F757(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -44966,6 +45296,7 @@ internal static partial class F_2
         {
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -45011,6 +45342,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = F_2.F739(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 4));
@@ -45041,6 +45373,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F763(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -45063,6 +45396,7 @@ internal static partial class F_2
         {
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (l3 == 0) goto L0;
             i0 = *(int*)(M + (uint)(l0 + 12));
             i0 = F_17.F3867(m, i0, l3);
@@ -45212,12 +45546,14 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F767(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = F_2.F739(m, l0);
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -45413,6 +45749,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F772(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45435,6 +45772,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F773(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45472,6 +45810,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F775(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45482,6 +45821,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F776(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -45492,6 +45832,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F777(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45539,6 +45880,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F779(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -45584,12 +45926,14 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F781(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = F_2.F782(m, l0);
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -45625,6 +45969,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F783(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -45632,6 +45977,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 36));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -45693,12 +46039,14 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F785(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = F_2.F782(m, l0);
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -45905,12 +46253,14 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F789(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = F_2.F790(m, l0);
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -45920,6 +46270,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F790(PythonModule m, int l0)
     {
         unchecked
@@ -46032,6 +46383,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F793(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -46373,12 +46725,14 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F800(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = F_2.F801(m, l0);
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -46485,6 +46839,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 36));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -46865,6 +47220,7 @@ internal static partial class F_2
             int l5 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -47182,6 +47538,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F812(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -47291,12 +47648,14 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F815(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = F_2.F816(m, l0);
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -47352,6 +47711,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 36));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -47690,6 +48050,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F822(PythonModule m, int l0)
     {
         unchecked
@@ -47710,6 +48071,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F823(PythonModule m, int l0)
     {
         unchecked
@@ -47717,6 +48079,7 @@ internal static partial class F_2
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             F_1.F585(m, l0);
@@ -47727,6 +48090,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F824(PythonModule m, int l0)
     {
         unchecked
@@ -47810,6 +48174,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F826(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -48202,6 +48567,7 @@ internal static partial class F_2
             int l16 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -48541,6 +48907,7 @@ internal static partial class F_2
             int l27 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 80);
             m.G0 = l5;
@@ -49722,6 +50089,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F836(PythonModule m, int l0)
     {
         unchecked
@@ -49775,6 +50143,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F838(PythonModule m, int l0)
     {
         unchecked
@@ -49789,6 +50158,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F839(PythonModule m, int l0)
     {
         unchecked
@@ -49875,6 +50245,7 @@ internal static partial class F_2
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = (l0 - 4);
             i0 = *(int*)(M + (uint)l1);
             l3 = (i0 & (-4));
@@ -50012,6 +50383,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F844(PythonModule m, int l0)
     {
         unchecked
@@ -50035,6 +50407,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F845(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -50143,6 +50516,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F848(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -50160,6 +50534,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l3 = 11253792;
             i0 = F_2.F836(m, l1);
             if ((((i0 == 0) ? 1 : 0) | (((uint)(l2 - 4) < (uint)(-2)) ? 1 : 0)) != 0) goto L0;
@@ -50230,6 +50605,7 @@ internal static partial class F_2
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l2 != 0)) goto L2;
             i0 = F_17.F3865(m, 8442496, l2);
             if (i0 == 0) goto L0;
@@ -50312,6 +50688,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F853(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -50409,6 +50786,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F856(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -50428,6 +50806,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F857(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -50440,6 +50819,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F858(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -50898,6 +51278,7 @@ internal static partial class F_2
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l1 = (i0 - 16);
             m.G0 = l1;
@@ -51058,6 +51439,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F870(PythonModule m, int l0)
     {
         unchecked
@@ -51178,6 +51560,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F872(PythonModule m, int l0)
     {
         unchecked
@@ -51196,6 +51579,7 @@ internal static partial class F_2
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 12));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -51287,6 +51671,7 @@ internal static partial class F_2
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l6 = i0;
             *(int*)(M + (uint)l2) = 0;
@@ -51491,6 +51876,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -51567,6 +51953,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F879(PythonModule m, int l0)
     {
         unchecked
@@ -51589,6 +51976,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F880(PythonModule m, int l0)
     {
         unchecked
@@ -51626,6 +52014,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F882(PythonModule m, int l0)
     {
         unchecked
@@ -51638,6 +52027,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F883(PythonModule m, int l0)
     {
         unchecked
@@ -51648,6 +52038,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F884(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -51655,6 +52046,7 @@ internal static partial class F_2
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 28));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -51739,6 +52131,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F887(PythonModule m, int l0)
     {
         unchecked
@@ -51816,6 +52209,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F889(PythonModule m, int l0)
     {
         unchecked
@@ -51889,6 +52283,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F892(PythonModule m, int l0)
     {
         unchecked
@@ -51953,6 +52348,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F894(PythonModule m, int l0)
     {
         unchecked
@@ -52114,6 +52510,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F896(PythonModule m, int l0)
     {
         unchecked
@@ -52131,6 +52528,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F897(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -52141,6 +52539,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F898(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52218,6 +52617,7 @@ internal static partial class F_2
             int l12 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 48);
             m.G0 = l5;
@@ -52435,6 +52835,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F901(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52448,6 +52849,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F902(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52458,6 +52860,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F903(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -52468,6 +52871,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F904(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52478,6 +52882,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F905(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -52488,6 +52893,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F906(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52500,6 +52906,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F907(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52512,6 +52919,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F908(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52561,6 +52969,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F910(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52575,6 +52984,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F911(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52635,6 +53045,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F914(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52645,6 +53056,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F915(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52655,6 +53067,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F916(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52667,6 +53080,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F917(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52679,6 +53093,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F918(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -52691,6 +53106,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F919(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52703,6 +53119,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F920(PythonModule m, int l0)
     {
         unchecked
@@ -52817,6 +53234,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F923(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52886,6 +53304,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F926(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52902,6 +53321,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F927(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -52912,6 +53332,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F928(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -53473,6 +53894,7 @@ internal static partial class F_2
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -53676,6 +54098,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F940(PythonModule m, int l0)
     {
         unchecked
@@ -53710,6 +54133,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F942(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -53718,6 +54142,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F943(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -53824,6 +54249,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F946(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -53832,6 +54258,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F947(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -54049,6 +54476,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F950(PythonModule m, int l0, int l1, double l2)
     {
         unchecked
@@ -54074,6 +54502,7 @@ internal static partial class F_2
             int l1 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if ((l0 & 1) != 0) goto L0;
             i1 = *(int*)(M + (uint)l0);
             l1 = (i1 - 1);
@@ -54276,6 +54705,7 @@ internal static partial class F_2
             double d0 = 0d;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 48);
             m.G0 = l2;
@@ -54418,6 +54848,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F957(PythonModule m, int l0)
     {
         unchecked
@@ -54425,6 +54856,7 @@ internal static partial class F_2
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             if (!(l1 == 11236012)) goto L1;
@@ -54460,6 +54892,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F959(PythonModule m, int l0)
     {
         unchecked
@@ -54715,6 +55148,7 @@ internal static partial class F_2
             double d0 = 0d, d1 = 0d;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 != 11236012)) goto L3;
             i1 = ((l1 != 0) ? l1 : 11297072);
             i0 = F_2.F962(m, 11236012, i1);
@@ -55662,6 +56096,7 @@ internal static partial class F_2
             double d0 = 0d, d1 = 0d, d2 = 0d, d3 = 0d, d4 = 0d;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 32);
             m.G0 = l7;
@@ -55834,6 +56269,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F977(PythonModule m, int l0)
     {
         unchecked
@@ -55871,6 +56307,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F979(PythonModule m, int l0)
     {
         unchecked
@@ -55884,6 +56321,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F980(PythonModule m, int l0)
     {
         unchecked
@@ -55896,6 +56334,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F981(PythonModule m, int l0)
     {
         unchecked
@@ -56068,6 +56507,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F985(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -56078,6 +56518,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F986(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -56088,6 +56529,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F987(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -56101,6 +56543,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F988(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -56240,6 +56683,7 @@ internal static partial class F_2
             double d0 = 0d, d1 = 0d;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 32);
             m.G0 = l2;
@@ -56775,6 +57219,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F994(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -56918,6 +57363,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F997(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -56974,6 +57420,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F999(PythonModule m, int l0)
     {
         unchecked
@@ -57007,6 +57454,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1001(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -57023,6 +57471,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1002(PythonModule m, int l0)
     {
         unchecked
@@ -57177,6 +57626,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1006(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -57193,6 +57643,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1007(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -57210,6 +57661,7 @@ internal static partial class F_2
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1008(PythonModule m, int l0)
     {
         unchecked
@@ -57447,6 +57899,7 @@ internal static partial class F_2
             int l15 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 16);
             m.G0 = l6;
@@ -57949,6 +58402,7 @@ internal static partial class F_2
             int l10 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -58129,6 +58583,7 @@ internal static partial class F_2
             int l5 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -58694,6 +59149,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1026(PythonModule m, int l0)
     {
         unchecked
@@ -58751,6 +59207,7 @@ internal static partial class F_3
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l2 = i0;
             i0 = *(int*)(M + (uint)l2);
@@ -58816,6 +59273,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1030(PythonModule m, int l0)
     {
         unchecked
@@ -59026,6 +59484,7 @@ internal static partial class F_3
             int l7 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (l1 < 0) goto L1;
             i0 = *(int*)(M + (uint)(l0 + 4));
             if (i0 != 11237580) goto L1;
@@ -59083,6 +59542,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1034(PythonModule m, int l0)
     {
         unchecked
@@ -59209,6 +59669,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1038(PythonModule m, int l0)
     {
         unchecked
@@ -59228,6 +59689,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1039(PythonModule m, int l0)
     {
         unchecked
@@ -60081,6 +60543,7 @@ internal static partial class F_3
             int i0 = 0, i1 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_19.F4362(m);
             i0 = *(int*)(M + (uint)(i0 + 8));
             l1 = (i0 + 4144);
@@ -60665,6 +61128,7 @@ internal static partial class F_3
             double d0 = 0d, d1 = 0d, d2 = 0d;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l1 = (i0 - 192);
             m.G0 = l1;
@@ -61256,6 +61720,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1053(PythonModule m, int l0)
     {
         unchecked
@@ -62050,6 +62515,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1062(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -62062,6 +62528,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1063(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -62072,6 +62539,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1064(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -62082,6 +62550,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1065(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -62092,6 +62561,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1066(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -62110,6 +62580,7 @@ internal static partial class F_3
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             l1 = (l0 + 8);
             i0 = *(int*)(M + (uint)l1);
@@ -62254,6 +62725,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1070(PythonModule m, int l0)
     {
         unchecked
@@ -62365,6 +62837,7 @@ internal static partial class F_3
             int l4 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 32);
             m.G0 = l4;
@@ -62618,6 +63091,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1076(PythonModule m, int l0)
     {
         unchecked
@@ -62669,6 +63143,7 @@ internal static partial class F_3
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -63107,6 +63582,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1086(PythonModule m, int l0)
     {
         unchecked
@@ -63267,6 +63743,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1088(PythonModule m, int l0)
     {
         unchecked
@@ -63371,6 +63848,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1091(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -63381,6 +63859,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1092(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -63937,6 +64416,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1099(PythonModule m, int l0)
     {
         unchecked
@@ -64064,6 +64544,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1103(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -64081,6 +64562,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1104(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -64679,6 +65161,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1113(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -64693,6 +65176,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1114(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -64705,6 +65189,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1115(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -64767,6 +65252,7 @@ internal static partial class F_3
             int i0 = 0, i1 = 0, i2 = 0;
             long j0 = 0L, j1 = 0L, j2 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l10 = (i0 - 80);
             m.G0 = l10;
@@ -65640,6 +66126,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1118(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -65683,6 +66170,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1120(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -65725,6 +66213,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1122(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -65764,6 +66253,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1124(PythonModule m, int l0)
     {
         unchecked
@@ -65774,6 +66264,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1125(PythonModule m, int l0)
     {
         unchecked
@@ -65930,6 +66421,7 @@ internal static partial class F_3
             int l9 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -66109,6 +66601,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1130(PythonModule m, int l0)
     {
         unchecked
@@ -66125,6 +66618,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1131(PythonModule m, int l0)
     {
         unchecked
@@ -66141,6 +66635,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1132(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -66151,6 +66646,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1133(PythonModule m, int l0)
     {
         unchecked
@@ -66188,6 +66684,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1135(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -66575,6 +67072,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1140(PythonModule m, int l0)
     {
         unchecked
@@ -66592,6 +67090,7 @@ internal static partial class F_3
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 24));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -67052,12 +67551,14 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1145(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 8));
             F_0.F116(m, i0);
@@ -67070,6 +67571,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1146(PythonModule m, int l0)
     {
         unchecked
@@ -67080,6 +67582,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1147(PythonModule m, int l0)
     {
         unchecked
@@ -67116,6 +67619,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1149(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67126,6 +67630,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1150(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67142,6 +67647,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1151(PythonModule m, int l0)
     {
         unchecked
@@ -67174,6 +67680,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1153(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67305,6 +67812,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1157(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67315,6 +67823,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1158(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67325,6 +67834,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1159(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67335,6 +67845,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1160(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67428,6 +67939,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1163(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67498,6 +68010,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1165(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67508,6 +68021,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1166(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67518,6 +68032,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1167(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67580,6 +68095,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1170(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67595,6 +68111,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1171(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67697,6 +68214,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1173(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67780,6 +68298,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1175(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -67792,6 +68311,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1176(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67835,6 +68355,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1178(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67845,6 +68366,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1179(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -67886,6 +68408,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1181(PythonModule m, int l0)
     {
         unchecked
@@ -67976,6 +68499,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1184(PythonModule m, int l0)
     {
         unchecked
@@ -68001,6 +68525,7 @@ internal static partial class F_3
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -68104,6 +68629,7 @@ internal static partial class F_3
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_3.F1187(m, l0);
             l1 = i0;
             if (!(l1 == 0)) goto L1;
@@ -68142,6 +68668,7 @@ internal static partial class F_3
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             i0 = F_2.F878(m, i0);
             l0 = i0;
@@ -68280,6 +68807,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1191(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68337,6 +68865,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1193(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68347,6 +68876,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1194(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -68406,6 +68936,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1196(PythonModule m, int l0)
     {
         unchecked
@@ -68523,6 +69054,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1201(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -69044,6 +69576,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1212(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -69054,6 +69587,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1213(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -69088,6 +69622,7 @@ internal static partial class F_3
             int l18 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 32);
             m.G0 = l5;
@@ -69461,6 +69996,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1215(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -69715,6 +70251,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1219(PythonModule m, int l0)
     {
         unchecked
@@ -69843,6 +70380,7 @@ internal static partial class F_3
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 1600);
             m.G0 = l5;
@@ -70402,6 +70940,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1223(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -70434,6 +70973,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1225(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -70455,6 +70995,7 @@ internal static partial class F_3
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l2 + 1568));
             l2 = i0;
             i1 = *(int*)(M + (uint)(l0 + 4));
@@ -70500,6 +71041,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1227(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -70524,6 +71066,7 @@ internal static partial class F_3
             int l8 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l3 = i0;
             i1 = *(int*)(M + (uint)(l1 + 8));
@@ -70593,6 +71136,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1230(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -70643,6 +71187,7 @@ internal static partial class F_3
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             long j0 = 0L, j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l6 = (l0 + (l1 << 4));
             l3 = (l6 + 36);
             i1 = *(int*)(M + (uint)(l6 + 52));
@@ -71304,6 +71849,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1232(PythonModule m, int l0)
     {
         unchecked
@@ -71611,6 +72157,7 @@ internal static partial class F_3
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l3 = i0;
             l4 = (l3 - 1);
@@ -71635,6 +72182,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1240(PythonModule m, int l0)
     {
         unchecked
@@ -71833,6 +72381,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1242(PythonModule m, int l0)
     {
         unchecked
@@ -71887,6 +72436,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1244(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -72019,6 +72569,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1248(PythonModule m, int l0)
     {
         unchecked
@@ -72100,6 +72651,7 @@ internal static partial class F_3
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l7 = (l2 + (l4 << 2));
             i1 = *(int*)(M + (uint)l7);
             l8 = (l0 + 1564);
@@ -72181,6 +72733,7 @@ internal static partial class F_3
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i5 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l7 = (l2 + (l4 << 2));
             i0 = *(int*)(M + (uint)l7);
             l8 = (l0 + 1564);
@@ -72490,6 +73043,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1257(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -72609,6 +73163,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1260(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -72631,6 +73186,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1261(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73053,6 +73609,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1266(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73067,6 +73624,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1267(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73076,6 +73634,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1268(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73088,6 +73647,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1269(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73443,6 +74003,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1275(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73533,6 +74094,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1278(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -73655,6 +74217,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1282(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -74197,6 +74760,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1296(PythonModule m, int l0)
     {
         unchecked
@@ -74207,6 +74771,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1297(PythonModule m, int l0)
     {
         unchecked
@@ -74535,6 +75100,7 @@ internal static partial class F_3
             int l1 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             l1 = i0;
             if (l1 > 1073741823) goto L0;
@@ -74868,6 +75434,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1309(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -75219,6 +75786,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1317(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -75229,6 +75797,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1318(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -75239,6 +75808,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1319(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -75249,6 +75819,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1320(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -75305,6 +75876,7 @@ internal static partial class F_3
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             long j2 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l12 = (i0 - 48);
             m.G0 = l12;
@@ -76177,6 +76749,7 @@ internal static partial class F_3
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1324(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -77081,6 +77654,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1335(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -77508,6 +78082,7 @@ internal static partial class F_4
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             long j0 = 0L, j1 = 0L, j2 = 0L, j3 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 16);
             m.G0 = l6;
@@ -78090,6 +78665,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1344(PythonModule m, int l0, long l1)
     {
         unchecked
@@ -78738,6 +79314,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1347(PythonModule m, int l0)
     {
         unchecked
@@ -79521,6 +80098,7 @@ internal static partial class F_4
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l1 = i0;
             if (!((l1 & 4) != 0)) goto L1;
@@ -79734,6 +80312,7 @@ internal static partial class F_4
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 != 11243284)) goto L3;
             i0 = F_4.F1361(m, 11243284, l1, l2);
             l1 = i0;
@@ -79998,6 +80577,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1366(PythonModule m, int l0)
     {
         unchecked
@@ -80038,6 +80618,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1368(PythonModule m, int l0)
     {
         unchecked
@@ -80562,6 +81143,7 @@ internal static partial class F_4
             int l14 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 80);
             m.G0 = l3;
@@ -81574,6 +82156,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1379(PythonModule m, int l0)
     {
         unchecked
@@ -81584,6 +82167,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1380(PythonModule m, int l0)
     {
         unchecked
@@ -81594,6 +82178,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1381(PythonModule m, int l0)
     {
         unchecked
@@ -82053,6 +82638,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1389(PythonModule m, int l0)
     {
         unchecked
@@ -82461,6 +83047,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1394(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82471,6 +83058,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1395(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82844,6 +83432,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1401(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82927,6 +83516,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1404(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82935,6 +83525,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1405(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82943,6 +83534,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1406(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -82951,6 +83543,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1408(PythonModule m)
     {
         unchecked
@@ -82994,6 +83587,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1410(PythonModule m, int l0)
     {
         unchecked
@@ -83255,6 +83849,7 @@ internal static partial class F_4
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l1 + 12));
             l2 = i0;
             if (l2 != (-1)) goto L0;
@@ -83700,6 +84295,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1423(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -84006,6 +84602,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1429(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -84070,6 +84667,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1431(PythonModule m, int l0)
     {
         unchecked
@@ -84116,6 +84714,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1433(PythonModule m, int l0)
     {
         unchecked
@@ -84299,6 +84898,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1439(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -84550,6 +85150,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1444(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -84748,6 +85349,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1449(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -84765,6 +85367,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1450(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -84898,6 +85501,7 @@ internal static partial class F_4
             int l8 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 16);
             m.G0 = l5;
@@ -85259,6 +85863,7 @@ internal static partial class F_4
             int l16 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -86633,6 +87238,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1467(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87059,6 +87665,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1469(PythonModule m, int l0)
     {
         unchecked
@@ -87161,6 +87768,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1472(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -87178,6 +87786,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1473(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -87188,6 +87797,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1474(PythonModule m, int l0)
     {
         unchecked
@@ -87388,6 +87998,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1478(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -87429,6 +88040,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1480(PythonModule m, int l0)
     {
         unchecked
@@ -87483,6 +88095,7 @@ internal static partial class F_4
             int l6 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             if (!(i0 <= 1073741823)) goto L1;
             *(int*)(M + (uint)l0) = 1;
@@ -87761,6 +88374,7 @@ internal static partial class F_4
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 24));
             l3 = i0;
             i0 = *(int*)(M + (uint)(l3 + 16));
@@ -87833,6 +88447,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1485(PythonModule m, int l0)
     {
         unchecked
@@ -88082,6 +88697,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1488(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -88134,6 +88750,7 @@ internal static partial class F_4
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -88300,6 +88917,7 @@ internal static partial class F_4
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -88358,6 +88976,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1497(PythonModule m, int l0)
     {
         unchecked
@@ -88374,6 +88993,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1498(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -88747,6 +89367,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1502(PythonModule m, int l0)
     {
         unchecked
@@ -88992,6 +89613,7 @@ internal static partial class F_4
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 16);
             m.G0 = l6;
@@ -89142,6 +89764,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1506(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -89201,6 +89824,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1508(PythonModule m, int l0)
     {
         unchecked
@@ -89217,6 +89841,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1509(PythonModule m, int l0)
     {
         unchecked
@@ -89446,6 +90071,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1513(PythonModule m, int l0)
     {
         unchecked
@@ -89456,6 +90082,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1514(PythonModule m, int l0)
     {
         unchecked
@@ -89466,6 +90093,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1515(PythonModule m, int l0)
     {
         unchecked
@@ -89615,6 +90243,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1520(PythonModule m, int l0)
     {
         unchecked
@@ -89634,6 +90263,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1521(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -89746,6 +90376,7 @@ internal static partial class F_4
             int l9 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l7 = (i0 - 16);
             m.G0 = l7;
@@ -89969,6 +90600,7 @@ internal static partial class F_4
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l4 = i0;
             i0 = *(int*)(M + (uint)(l4 + 84));
@@ -90183,6 +90815,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1534(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90225,6 +90858,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1536(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90265,6 +90899,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1538(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90405,6 +91040,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1541(PythonModule m, int l0)
     {
         unchecked
@@ -90456,6 +91092,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1543(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90531,6 +91168,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1545(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -90545,6 +91183,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1546(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90558,6 +91197,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1547(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90830,6 +91470,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1552(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90840,6 +91481,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1553(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90850,6 +91492,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1554(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90860,6 +91503,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1555(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -90898,6 +91542,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1557(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90907,6 +91552,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1558(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -90917,6 +91563,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1559(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91037,6 +91684,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1563(PythonModule m, int l0)
     {
         unchecked
@@ -91528,6 +92176,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1568(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91544,6 +92193,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1569(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91556,6 +92206,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1570(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91572,6 +92223,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1571(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -91588,6 +92240,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1572(PythonModule m, int l0)
     {
         unchecked
@@ -91605,6 +92258,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1573(PythonModule m, int l0)
     {
         unchecked
@@ -91625,6 +92279,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1574(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -91635,6 +92290,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1575(PythonModule m, int l0)
     {
         unchecked
@@ -91672,6 +92328,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1577(PythonModule m)
     {
         unchecked
@@ -91994,6 +92651,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1585(PythonModule m, int l0)
     {
         unchecked
@@ -93153,6 +93811,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1605(PythonModule m)
     {
         unchecked
@@ -93403,6 +94062,7 @@ internal static partial class F_4
             int l15 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l2 != 1)) goto L2;
             i0 = ((l7 != 0) ? (l7 + 4) : 0);
             l12 = i0;
@@ -93464,6 +94124,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1609(PythonModule m, int l0)
     {
         unchecked
@@ -93720,6 +94381,7 @@ internal static partial class F_4
             int l14 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 != 1)) goto L2;
             i0 = ((l8 != 0) ? (l8 + 4) : 0);
             l11 = i0;
@@ -93916,6 +94578,7 @@ internal static partial class F_4
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1619(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -95501,6 +96164,7 @@ internal static partial class F_4
             int l12 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l2 == 1)) goto L1;
             i0 = F_4.F1634(m, l0, l1, l3, l4, l5, l6);
             return i0;
@@ -96346,6 +97010,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1643(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96380,6 +97045,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1645(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96412,6 +97078,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1647(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96422,6 +97089,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1648(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96478,6 +97146,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1650(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96511,6 +97180,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1652(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96521,6 +97191,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1653(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96531,6 +97202,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1654(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -96714,6 +97386,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             i0 = F_5.F1662(m, i0, l0);
             l4 = i0;
@@ -96743,6 +97416,7 @@ internal static partial class F_5
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -96797,6 +97471,7 @@ internal static partial class F_5
             int l6 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -96850,6 +97525,7 @@ internal static partial class F_5
             int l5 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l4 = i0;
             i0 = F_5.F1661(m, l4, l0, l3);
@@ -96881,6 +97557,7 @@ internal static partial class F_5
             int l6 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11608240);
             l6 = i0;
             i0 = *(int*)(M + (uint)(l0 + 8));
@@ -96943,6 +97620,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1662(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97077,6 +97755,7 @@ internal static partial class F_5
             int l8 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -97129,6 +97808,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             i0 = (int)*(byte*)(M + (uint)(i0 + 9));
             if ((i0 & 2) == 0) goto L1;
@@ -97237,6 +97917,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1670(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97252,6 +97933,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1671(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97349,6 +98031,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1674(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -97365,6 +98048,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1675(PythonModule m, int l0)
     {
         unchecked
@@ -97494,6 +98178,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1680(PythonModule m, int l0)
     {
         unchecked
@@ -97844,6 +98529,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1691(PythonModule m, int l0)
     {
         unchecked
@@ -97911,6 +98597,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1693(PythonModule m, int l0)
     {
         unchecked
@@ -97927,6 +98614,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1694(PythonModule m, int l0)
     {
         unchecked
@@ -98493,6 +99181,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1701(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -98512,6 +99201,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -98591,6 +99281,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 12));
             l3 = i0;
             if (l3 == 0) goto L1;
@@ -98628,6 +99319,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -98736,6 +99428,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1707(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -98758,6 +99451,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = 0;
             i0 = F_5.F1826(m, l0, 11309728);
             l2 = i0;
@@ -99147,6 +99841,7 @@ internal static partial class F_5
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 12));
             F_0.F116(m, i0);
@@ -99161,6 +99856,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1715(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -99181,6 +99877,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 16));
             l4 = i0;
             i0 = *(int*)(M + (uint)(l0 + 12));
@@ -99409,6 +100106,7 @@ internal static partial class F_5
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -99626,12 +100324,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1722(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 12));
             F_0.F116(m, i0);
@@ -99730,6 +100430,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -99971,6 +100672,7 @@ internal static partial class F_5
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 56));
             F_0.F116(m, i0);
@@ -100097,6 +100799,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 56));
             l3 = i0;
             if (!(l3 != 0)) goto L2;
@@ -100168,6 +100871,7 @@ internal static partial class F_5
             int l10 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l3 = 11253792;
             i0 = F_5.F1737(m, l0);
             if (i0 == 0) goto L0;
@@ -100283,6 +100987,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1737(PythonModule m, int l0)
     {
         unchecked
@@ -100293,6 +100998,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1738(PythonModule m, int l0)
     {
         unchecked
@@ -100481,6 +101187,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1742(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -100777,6 +101484,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1748(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -101028,6 +101736,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1751(PythonModule m, int l0)
     {
         unchecked
@@ -101038,6 +101747,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1752(PythonModule m, int l0)
     {
         unchecked
@@ -101048,6 +101758,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1753(PythonModule m, int l0)
     {
         unchecked
@@ -101242,6 +101953,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1756(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101849,6 +102561,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1766(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101859,6 +102572,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1767(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101869,6 +102583,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1768(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101879,6 +102594,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1769(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -101901,6 +102617,7 @@ internal static partial class F_5
             int l7 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             if (!(l1 == 11250712)) goto L4;
@@ -101980,6 +102697,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1771(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102202,6 +102920,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1776(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102218,6 +102937,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1777(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102234,6 +102954,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1778(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -102250,6 +102971,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1779(PythonModule m, int l0)
     {
         unchecked
@@ -102257,6 +102979,7 @@ internal static partial class F_5
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             l1 = (l0 + 4);
             i1 = *(int*)(M + (uint)l1);
@@ -102299,6 +103022,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1781(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -102309,6 +103033,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1782(PythonModule m, int l0)
     {
         unchecked
@@ -102458,6 +103183,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1784(PythonModule m, int l0)
     {
         unchecked
@@ -102691,6 +103417,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1788(PythonModule m, int l0)
     {
         unchecked
@@ -102779,6 +103506,7 @@ internal static partial class F_5
         {
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -102931,6 +103659,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1794(PythonModule m, int l0)
     {
         unchecked
@@ -102998,6 +103727,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1796(PythonModule m, int l0)
     {
         unchecked
@@ -103065,6 +103795,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1798(PythonModule m, int l0)
     {
         unchecked
@@ -103088,6 +103819,7 @@ internal static partial class F_5
             int l8 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l3 = i0;
             l2 = l3;
@@ -103174,6 +103906,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1800(PythonModule m, int l0)
     {
         unchecked
@@ -103190,6 +103923,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1801(PythonModule m, int l0)
     {
         unchecked
@@ -103209,6 +103943,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1802(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -103227,6 +103962,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1803(PythonModule m, int l0)
     {
         unchecked
@@ -103234,6 +103970,7 @@ internal static partial class F_5
             int l1 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             *(int*)(M + (uint)l0) = 1;
             i0 = *(int*)(M + (uint)11293512);
             l1 = i0;
@@ -103245,6 +103982,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1804(PythonModule m, int l0)
     {
         unchecked
@@ -103293,6 +104031,7 @@ internal static partial class F_5
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             i0 = *(int*)(M + (uint)(l1 + 196));
@@ -103356,6 +104095,7 @@ internal static partial class F_5
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -103441,6 +104181,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -103513,6 +104254,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 32);
             m.G0 = l2;
@@ -103745,6 +104487,7 @@ internal static partial class F_5
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i1 = *(int*)(M + (uint)(l0 + 4));
             i0 = l0;
             l0 = i1;
@@ -103769,6 +104512,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             L0:;
             i0 = *(int*)(M + (uint)l0);
             l3 = i0;
@@ -103855,6 +104599,7 @@ internal static partial class F_5
             int l5 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -103997,6 +104742,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1819(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104020,6 +104766,7 @@ internal static partial class F_5
             int l10 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 32);
             m.G0 = l4;
@@ -104192,6 +104939,7 @@ internal static partial class F_5
             int l8 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -104323,6 +105071,7 @@ internal static partial class F_5
             int l2 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (l0 == 11206960) goto L0;
             if ((((l0 == 11206976) ? 1 : 0) | ((l0 == 11253016) ? 1 : 0)) != 0)
             {
@@ -104366,6 +105115,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1823(PythonModule m, int l0)
     {
         unchecked
@@ -104384,6 +105134,7 @@ internal static partial class F_5
             int l2 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             i0 = *(int*)(M + (uint)(l1 + 60));
@@ -104416,6 +105167,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = *(int*)(M + (uint)(i0 + 32));
             l2 = i0;
@@ -104451,6 +105203,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -104530,6 +105283,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1828(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104557,6 +105311,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = *(int*)(M + (uint)(i0 + 32));
             l3 = i0;
@@ -104605,6 +105360,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = *(int*)(M + (uint)(i0 + 36));
             l3 = i0;
@@ -104633,6 +105389,7 @@ internal static partial class F_5
             int l5 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 48);
             m.G0 = l3;
@@ -104816,6 +105573,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1834(PythonModule m, int l0)
     {
         unchecked
@@ -104834,6 +105592,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1835(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104854,6 +105613,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1836(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -104864,6 +105624,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1837(PythonModule m, int l0)
     {
         unchecked
@@ -104880,6 +105641,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1838(PythonModule m, int l0)
     {
         unchecked
@@ -104908,6 +105670,7 @@ internal static partial class F_5
             int l14 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l10 = (i0 - 16);
             m.G0 = l10;
@@ -105196,6 +105959,7 @@ internal static partial class F_5
             int l7 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 + (-64));
             m.G0 = l5;
@@ -105378,6 +106142,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1841(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -105388,6 +106153,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1842(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -105404,6 +106170,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1843(PythonModule m, int l0)
     {
         unchecked
@@ -105416,6 +106183,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1844(PythonModule m, int l0)
     {
         unchecked
@@ -105586,6 +106354,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1847(PythonModule m, int l0)
     {
         unchecked
@@ -105596,6 +106365,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1848(PythonModule m, int l0)
     {
         unchecked
@@ -105604,6 +106374,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1849(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -105614,6 +106385,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1850(PythonModule m, int l0)
     {
         unchecked
@@ -105624,6 +106396,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1851(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -105634,6 +106407,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1852(PythonModule m, int l0)
     {
         unchecked
@@ -105685,6 +106459,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1854(PythonModule m, int l0)
     {
         unchecked
@@ -105802,6 +106577,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1857(PythonModule m, int l0)
     {
         unchecked
@@ -105819,6 +106595,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1858(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105827,6 +106604,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1860(PythonModule m, int l0)
     {
         unchecked
@@ -105842,6 +106620,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1861(PythonModule m, int l0)
     {
         unchecked
@@ -105857,6 +106636,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1864(PythonModule m, int l0)
     {
         unchecked
@@ -105869,6 +106649,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1865(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -105922,6 +106703,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -105965,6 +106747,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1868(PythonModule m)
     {
         unchecked
@@ -105985,6 +106768,7 @@ internal static partial class F_5
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             l2 = i0;
             j1 = *(long*)(M + (uint)l2);
@@ -106363,6 +107147,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -106432,6 +107217,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1876(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106442,6 +107228,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1877(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -106485,6 +107272,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1879(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -106905,6 +107693,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1888(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -106968,6 +107757,7 @@ internal static partial class F_5
             int i0 = 0, i1 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l1 = (i0 - 208);
             m.G0 = l1;
@@ -107672,6 +108462,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1894(PythonModule m, int l0)
     {
         unchecked
@@ -107878,6 +108669,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1898(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -107913,6 +108705,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1900(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108008,6 +108801,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1903(PythonModule m)
     {
         unchecked
@@ -108484,6 +109278,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1911(PythonModule m, int l0)
     {
         unchecked
@@ -108531,6 +109326,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1913(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -108678,6 +109474,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1919(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -108698,6 +109495,7 @@ internal static partial class F_5
             int l7 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (l0 == 0) goto L0;
             i0 = *(int*)(M + (uint)(l0 + 1580));
             if (i0 == 0) goto L0;
@@ -108723,6 +109521,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1921(PythonModule m, int l0)
     {
         unchecked
@@ -108831,6 +109630,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1924(PythonModule m)
     {
         unchecked
@@ -108854,6 +109654,7 @@ internal static partial class F_5
             int i0 = 0, i1 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 32);
             m.G0 = l2;
@@ -109497,6 +110298,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1933(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -109584,6 +110386,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1936(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -109597,6 +110400,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1937(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -109606,6 +110410,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1938(PythonModule m)
     {
         unchecked
@@ -110119,6 +110924,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1944(PythonModule m, int l0)
     {
         unchecked
@@ -110135,6 +110941,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1945(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -110151,6 +110958,7 @@ internal static partial class F_5
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (l0 == 0) goto L2;
             i1 = *(int*)(M + (uint)11206084);
             if (l0 == i1) goto L2;
@@ -110181,6 +110989,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1947(PythonModule m)
     {
         unchecked
@@ -110225,6 +111034,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1950(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -110300,6 +111110,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1953(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -110375,6 +111186,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1956(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -110465,6 +111277,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1958(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111173,6 +111986,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1971(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -111793,6 +112607,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1979(PythonModule m, int l0)
     {
         unchecked
@@ -111815,6 +112630,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1980(PythonModule m, int l0)
     {
         unchecked
@@ -111896,6 +112712,7 @@ internal static partial class F_5
             int l21 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l12 = (i0 - 16);
             m.G0 = l12;
@@ -112789,6 +113606,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1992(PythonModule m, int l0, int l1, long l2, int l3)
     {
         unchecked
@@ -112888,6 +113706,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1995(PythonModule m, int l0)
     {
         unchecked
@@ -112900,6 +113719,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1996(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -112911,6 +113731,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1997(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -112924,6 +113745,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F1998(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -112935,6 +113757,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F1999(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -112944,6 +113767,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2000(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113024,6 +113848,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2003(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113033,6 +113858,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2004(PythonModule m, int l0)
     {
         unchecked
@@ -113068,6 +113894,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2006(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113078,6 +113905,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2007(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -113087,6 +113915,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2008(PythonModule m, int l0)
     {
         unchecked
@@ -113129,6 +113958,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2010(PythonModule m, int l0)
     {
         unchecked
@@ -113149,6 +113979,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2011(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113291,6 +114122,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2014(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113356,12 +114188,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2016(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11288820);
             i3 = *(int*)(M + (uint)11288828);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_); ((delegate*<object, int, int, int, void>)ce.Fn)(ce.Instance, i0, l0, l1); }
@@ -113369,12 +114203,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2017(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 >= 0)) goto L1;
             i0 = *(int*)(M + (uint)11288684);
             i2 = *(int*)(M + (uint)11288688);
@@ -113387,6 +114223,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2018(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113397,12 +114234,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2019(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 >= 0)) goto L1;
             i0 = *(int*)(M + (uint)11288684);
             i3 = *(int*)(M + (uint)11288696);
@@ -113415,12 +114254,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2020(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11288684);
             i2 = *(int*)(M + (uint)11288700);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_); ((delegate*<object, int, int, void>)ce.Fn)(ce.Instance, i0, l0); }
@@ -113428,12 +114269,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2021(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 >= 0)) goto L1;
             i0 = *(int*)(M + (uint)11288704);
             i2 = *(int*)(M + (uint)11288708);
@@ -113446,6 +114289,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2022(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113456,12 +114300,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2023(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 >= 0)) goto L1;
             i0 = *(int*)(M + (uint)11288704);
             i3 = *(int*)(M + (uint)11288716);
@@ -113474,12 +114320,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2024(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11288704);
             i2 = *(int*)(M + (uint)11288720);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_); ((delegate*<object, int, int, void>)ce.Fn)(ce.Instance, i0, l0); }
@@ -113496,6 +114344,7 @@ internal static partial class F_5
             int l3 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = F_42.F10060(m, l0);
             l1 = i0;
             if ((uint)l1 > (uint)536870910) goto L0;
@@ -113514,6 +114363,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2026(PythonModule m, int l0)
     {
         unchecked
@@ -113524,6 +114374,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2027(PythonModule m, int l0)
     {
         unchecked
@@ -113534,12 +114385,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2029(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 >= 0)) goto L1;
             i0 = *(int*)(M + (uint)11288724);
             i2 = *(int*)(M + (uint)11288728);
@@ -113552,6 +114405,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2030(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113562,12 +114416,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2031(PythonModule m, int l0, int l1)
     {
         unchecked
         {
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 >= 0)) goto L1;
             i0 = *(int*)(M + (uint)11288724);
             i3 = *(int*)(M + (uint)11288736);
@@ -113580,12 +114436,14 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2032(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)11288724);
             i2 = *(int*)(M + (uint)11288740);
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_); ((delegate*<object, int, int, void>)ce.Fn)(ce.Instance, i0, l0); }
@@ -113593,6 +114451,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2033(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113612,6 +114471,7 @@ internal static partial class F_5
             int l5 = 0;
             int i0 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if ((uint)l2 > (uint)2147483635) goto L0;
             l3 = (l2 + 12);
             i0 = *(int*)(M + (uint)(l1 + 4));
@@ -113642,6 +114502,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2035(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -113660,6 +114521,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2036(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -113679,6 +114541,7 @@ internal static partial class F_5
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l1 != 0)) goto L1;
             i1 = (int)*(sbyte*)(M + (uint)l0);
             F_5.F2038(m, 8541812, i1, l1);
@@ -113935,6 +114798,7 @@ internal static partial class F_5
             int l7 = 0;
             int i0 = 0, i1 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 128);
             m.G0 = l5;
@@ -114015,6 +114879,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2042(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -114026,6 +114891,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2043(PythonModule m, int l0)
     {
         unchecked
@@ -114041,6 +114907,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2044(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -114052,6 +114919,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2045(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -114062,6 +114930,7 @@ internal static partial class F_5
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2046(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -114215,6 +115084,7 @@ internal static partial class F_5
 
 internal static partial class F_6
 {
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2050(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -114234,6 +115104,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2051(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -114281,6 +115152,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2053(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -114335,6 +115207,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2055(PythonModule m, int l0)
     {
         unchecked
@@ -114373,6 +115246,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2057(PythonModule m, long l0, long l1, int l2)
     {
         unchecked
@@ -114388,6 +115262,7 @@ internal static partial class F_6
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_16.F3829(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 52));
             if (!(i0 != 0)) goto L1;
@@ -114401,6 +115276,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2059(PythonModule m, int l0)
     {
         unchecked
@@ -114419,6 +115295,7 @@ internal static partial class F_6
             int i0 = 0, i2 = 0;
             long j1 = 0L;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 32);
             m.G0 = l3;
@@ -114452,6 +115329,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2061(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -114470,6 +115348,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2062(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -114515,6 +115394,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2064(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -114579,6 +115459,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2066(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -114933,6 +115814,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2073(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -115094,6 +115976,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2075(PythonModule m, int l0, int l1, int l2, int l3)
     {
         unchecked
@@ -115109,6 +115992,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2076(PythonModule m, int l0)
     {
         unchecked
@@ -115148,6 +116032,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2078(PythonModule m, int l0)
     {
         unchecked
@@ -115216,6 +116101,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2080(PythonModule m, int l0)
     {
         unchecked
@@ -115228,6 +116114,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2081(PythonModule m, int l0)
     {
         unchecked
@@ -115363,6 +116250,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2084(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -115923,6 +116811,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2090(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -116022,6 +116911,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2093(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -116126,6 +117016,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2096(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -116365,6 +117256,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2100(PythonModule m, int l0)
     {
         unchecked
@@ -116779,6 +117671,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2105(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -116821,6 +117714,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2107(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -116876,6 +117770,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2109(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -116902,6 +117797,7 @@ internal static partial class F_6
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 12));
             l2 = i0;
             F_16.F3829(m, l0);
@@ -117134,6 +118030,7 @@ internal static partial class F_6
             int l10 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -117253,6 +118150,7 @@ internal static partial class F_6
             int l5 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l1 + 4));
             l3 = i0;
             if ((((l3 == 11259296) ? 1 : 0) | ((l3 == 11259856) ? 1 : 0)) != 0) goto L0;
@@ -117714,6 +118612,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2122(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -117730,6 +118629,7 @@ internal static partial class F_6
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             l0 = i0;
@@ -117788,6 +118688,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2125(PythonModule m, int l0)
     {
         unchecked
@@ -117907,6 +118808,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2129(PythonModule m, int l0)
     {
         unchecked
@@ -117917,6 +118819,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2130(PythonModule m, int l0)
     {
         unchecked
@@ -117950,6 +118853,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2132(PythonModule m, int l0)
     {
         unchecked
@@ -117981,6 +118885,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2134(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -118034,6 +118939,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2137(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -118113,6 +119019,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2140(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -118130,6 +119037,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2141(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -120291,6 +121199,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2171(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120301,6 +121210,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2172(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120312,6 +121222,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2173(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -120423,6 +121334,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2177(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -120864,6 +121776,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2187(PythonModule m, int l0)
     {
         unchecked
@@ -120874,6 +121787,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2188(PythonModule m, int l0)
     {
         unchecked
@@ -120884,6 +121798,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2189(PythonModule m, int l0)
     {
         unchecked
@@ -120894,6 +121809,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2190(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -121007,6 +121923,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2193(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -121689,6 +122606,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2204(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -121753,6 +122671,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2206(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -122533,6 +123452,7 @@ internal static partial class F_6
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l3 = i0;
             i0 = (int)*(byte*)(M + (uint)(l3 + 85));
@@ -123067,6 +123987,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2226(PythonModule m, int l0)
     {
         unchecked
@@ -123479,6 +124400,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2233(PythonModule m, int l0)
     {
         unchecked
@@ -123901,6 +124823,7 @@ internal static partial class F_6
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l1 = (l0 + 8);
             i0 = *(int*)(M + (uint)l1);
             if (!((((i0 == 0) ? 1 : 0) & ((l0 == 11338936) ? 1 : 0)) == 0)) goto L1;
@@ -124072,6 +124995,7 @@ internal static partial class F_6
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l3 = i0;
             l4 = (l3 - 1);
@@ -124228,6 +125152,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2247(PythonModule m, int l0)
     {
         unchecked
@@ -124292,6 +125217,7 @@ internal static partial class F_6
             int l5 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             if (!(l0 != 11261760)) goto L3;
             i0 = F_6.F2249(m, 11261760, l1);
             l2 = i0;
@@ -124395,6 +125321,7 @@ internal static partial class F_6
             int l7 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)l0);
             l3 = i0;
             if (l3 == 0) goto L1;
@@ -125111,6 +126038,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2262(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -125140,6 +126068,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2264(PythonModule m, int l0)
     {
         unchecked
@@ -125150,6 +126079,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2265(PythonModule m, int l0)
     {
         unchecked
@@ -125190,6 +126120,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2267(PythonModule m, int l0)
     {
         unchecked
@@ -125302,6 +126233,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2270(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -125322,6 +126254,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2271(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -125454,6 +126387,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2275(PythonModule m)
     {
         unchecked
@@ -125513,6 +126447,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2277(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -125532,6 +126467,7 @@ internal static partial class F_6
             int l4 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l1 + 192));
             if (!(i0 == 0)) goto L3;
             i0 = (int)*(byte*)(M + (uint)(l1 + 85));
@@ -125632,6 +126568,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2281(PythonModule m, int l0)
     {
         unchecked
@@ -125660,6 +126597,7 @@ internal static partial class F_6
             int l8 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l2 = (i0 - 16);
             m.G0 = l2;
@@ -125733,6 +126671,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2283(PythonModule m, int l0)
     {
         unchecked
@@ -125828,6 +126767,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2285(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -125882,6 +126822,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2287(PythonModule m, int l0)
     {
         unchecked
@@ -125892,6 +126833,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2288(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -125968,18 +126910,21 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2290(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
         {
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i2 = *(int*)(M + (uint)(l0 + 152));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, 0); }
             return i0;
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2291(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -126022,6 +126967,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2293(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -126047,6 +126993,7 @@ internal static partial class F_6
             int l3 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = F_6.F2295(m, i0, l1);
             l1 = i0;
@@ -126074,6 +127021,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2295(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -126288,6 +127236,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2299(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -126334,6 +127283,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2301(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -126344,6 +127294,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2302(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -126358,6 +127309,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2303(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -126409,6 +127361,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2305(PythonModule m, int l0, int l1, int l2, int l3, int l4)
     {
         unchecked
@@ -126595,6 +127548,7 @@ internal static partial class F_6
             int l22 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i4 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l6 = (i0 - 112);
             m.G0 = l6;
@@ -127499,6 +128453,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2313(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -127526,6 +128481,7 @@ internal static partial class F_6
             int l6 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l1 = i0;
             i0 = (int)*(byte*)(M + (uint)(l1 + 85));
@@ -127746,6 +128702,7 @@ internal static partial class F_6
             int l1 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 128));
             l1 = i0;
             if (!(l1 != 0)) goto L1;
@@ -127834,6 +128791,7 @@ internal static partial class F_6
             int l17 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l11 = (i0 - 112);
             m.G0 = l11;
@@ -129710,6 +130668,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2320(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -129720,6 +130679,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2321(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -129730,6 +130690,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2322(PythonModule m, int l0)
     {
         unchecked
@@ -129740,6 +130701,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2323(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -129750,6 +130712,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2324(PythonModule m, int l0)
     {
         unchecked
@@ -129830,6 +130793,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2327(PythonModule m, int l0)
     {
         unchecked
@@ -129909,6 +130873,7 @@ internal static partial class F_6
             int l3 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 8));
             l2 = i0;
             i0 = ((l2 > 0) ? l2 : 0);
@@ -130029,6 +130994,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2331(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -130041,6 +131007,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2332(PythonModule m, int l0)
     {
         unchecked
@@ -130056,6 +131023,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2333(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -130078,6 +131046,7 @@ internal static partial class F_6
             int l6 = 0;
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             l4 = (l0 + 84);
             i0 = *(int*)(M + (uint)l4);
             l3 = i0;
@@ -130124,6 +131093,7 @@ internal static partial class F_6
             int l7 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 32);
             m.G0 = l5;
@@ -130228,6 +131198,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2336(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -130381,6 +131352,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2338(PythonModule m, int l0)
     {
         unchecked
@@ -130401,6 +131373,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2339(PythonModule m, int l0)
     {
         unchecked
@@ -130503,6 +131476,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2342(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -130526,6 +131500,7 @@ internal static partial class F_6
             int l1 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             F_6.F2338(m, l0);
             F_9.F3039(m, l0);
@@ -130649,6 +131624,7 @@ internal static partial class F_6
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -130726,6 +131702,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2346(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -130756,6 +131733,7 @@ internal static partial class F_6
             int l10 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 48);
             m.G0 = l3;
@@ -131007,6 +131985,7 @@ internal static partial class F_6
             int l4 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 224);
             m.G0 = l4;
@@ -131179,6 +132158,7 @@ internal static partial class F_6
             int l24 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 224);
             m.G0 = l5;
@@ -131987,6 +132967,7 @@ internal static partial class F_6
             int l3 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l2 = i0;
             l1 = l2;
@@ -132049,6 +133030,7 @@ internal static partial class F_6
             int l10 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             l6 = i0;
             l5 = l6;
@@ -132428,6 +133410,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2358(PythonModule m, int l0)
     {
         unchecked
@@ -132469,6 +133452,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2360(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -132485,6 +133469,7 @@ internal static partial class F_6
         {
             int i0 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             switch ((l2 - 2))
             {
             case 0:
@@ -132557,6 +133542,7 @@ internal static partial class F_6
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2362(PythonModule m, int l0)
     {
         unchecked
@@ -132617,6 +133603,7 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2364(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -132651,6 +133638,7 @@ internal static partial class F_7
             int l19 = 0;
             int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 + (-64));
             m.G0 = l3;
@@ -133120,6 +134108,7 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2366(PythonModule m, int l0)
     {
         unchecked
@@ -133132,12 +134121,14 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static void F2367(PythonModule m, int l0)
     {
         unchecked
         {
             int i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i1 = *(int*)(M + (uint)(l0 + 4));
             i1 = *(int*)(M + (uint)(i1 + 160));
             { ref TableEntry ce = ref m.Tab0.Callee((uint)i1, Ti_); ((delegate*<object, int, void>)ce.Fn)(ce.Instance, l0); }
@@ -133218,12 +134209,14 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2369(PythonModule m, int l0)
     {
         unchecked
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i1 = *(int*)(M + (uint)(l0 + 4));
             i1 = *(int*)(M + (uint)(i1 + 44));
             i0 = l0;
@@ -133302,6 +134295,7 @@ internal static partial class F_7
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l5 = (i0 - 32);
             m.G0 = l5;
@@ -134015,6 +135009,7 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2379(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -134031,6 +135026,7 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2380(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -134073,6 +135069,7 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2382(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -134159,6 +135156,7 @@ internal static partial class F_7
             int l4 = 0;
             int i0 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l3 = (i0 - 16);
             m.G0 = l3;
@@ -134195,6 +135193,7 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2385(PythonModule m, int l0, int l1)
     {
         unchecked
@@ -134320,6 +135319,7 @@ internal static partial class F_7
             int l13 = 0;
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l8 = (i0 - 16);
             m.G0 = l8;
@@ -134425,6 +135425,7 @@ internal static partial class F_7
         {
             int i0 = 0, i1 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             F_1.F585(m, l0);
             i0 = *(int*)(M + (uint)(l0 + 12));
             F_0.F116(m, i0);
@@ -134509,6 +135510,7 @@ internal static partial class F_7
         }
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     internal static int F2392(PythonModule m, int l0, int l1, int l2)
     {
         unchecked
@@ -134528,6 +135530,7 @@ internal static partial class F_7
             int l5 = 0;
             int i0 = 0, i3 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -134884,6 +135887,7 @@ internal static partial class F_7
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = m.G0;
             l4 = (i0 - 16);
             m.G0 = l4;
@@ -134949,6 +135953,7 @@ internal static partial class F_7
             int l6 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l0 + 4));
             i0 = F_6.F2297(m, i0, l1, l2);
             l5 = 1;
@@ -135000,6 +136005,7 @@ internal static partial class F_7
             int l4 = 0;
             int i0 = 0, i1 = 0, i2 = 0;
             byte* M = m.Mem0.Base;
+            byte __sp; if ((nuint)(&__sp) - m.__stackLimit > m.__stackSpan) StackGuard.Enter(&__sp, ref m.__stackLimit, ref m.__stackSpan);
             i0 = *(int*)(M + (uint)(l1 + 4));
             l4 = i0;
             i0 = (int)*(byte*)(M + (uint)(l4 + 85));
@@ -135015,4123 +136021,6 @@ internal static partial class F_7
             { ref TableEntry ce = ref m.Tab0.Callee((uint)l4, Tiiii_i); i2 = ((delegate*<object, int, int, int, int, int>)ce.Fn)(ce.Instance, l1, l2, l3, 0); }
             i0 = F_1.F534(m, l0, l1, i2);
             return i0;
-        }
-    }
-
-    internal static void F2399(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int l12 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            l7 = (l1 + 16);
-            l8 = (l1 + 8);
-            l1 = 0;
-            L0:;
-            i0 = *(int*)(M + (uint)l8);
-            if (!(i0 > l1)) goto L5;
-            i0 = *(int*)(M + (uint)(l7 + (l1 << 2)));
-            l5 = i0;
-            i0 = *(int*)(M + (uint)(l5 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            if (i0 >= 0) goto L1;
-            i0 = F_6.F2267(m, l5);
-            l6 = i0;
-            if (l6 == 0) goto L1;
-            i1 = F_3.F1289(m, l0);
-            l2 = i1;
-            *(int*)(M + (uint)l4 + 12UL) = l2;
-            if (l2 != 0) goto L3;
-            F_16.F3726(m);
-            *(int*)(M + (uint)l4 + 8UL) = 0;
-            i0 = F_6.F2267(m, l5);
-            l9 = i0;
-            if (l9 == 0) goto L6;
-            L7:;
-            i0 = F_4.F1423(m, l9, (l4 + 8), (l4 + 12), (l4 + 4));
-            if (i0 == 0) goto L6;
-            i0 = *(int*)(M + (uint)l4 + 4UL);
-            l10 = i0;
-            l12 = 0;
-            i0 = *(int*)(M + (uint)(l10 + 8));
-            l10 = i0;
-            if (l10 == 11253016) goto L9;
-            i0 = *(int*)(M + (uint)l10);
-            l11 = i0;
-            if (l11 <= 0) goto L9;
-            if (!((uint)l11 <= (uint)1073741823)) goto L11;
-            *(int*)(M + (uint)l10) = (l11 + 1);
-            L11:;
-            l12 = l10;
-            L9:;
-            i0 = l12;
-            l2 = i0;
-            if (l2 == 0) goto L7;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (!(l0 == l2)) goto L13;
-            if (l3 > 1073741823) goto L14;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l2) = l3;
-            if (l3 != 0) goto L14;
-            F_5.F1799(m, l2);
-            L14:;
-            i0 = *(int*)(M + (uint)l4 + 12UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (l3 > 1073741823) goto L3;
-            *(int*)(M + (uint)l2) = (l3 + 1);
-            goto L3;
-            L13:;
-            if (l3 > 1073741823) goto L7;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l2) = l3;
-            if (l3 != 0) goto L7;
-            F_5.F1799(m, l2);
-            goto L7;
-            L6:;
-            l2 = 0;
-            goto L2;
-            L5:;
-            m.G0 = (l4 + 16);
-            return;
-            L3:;
-            i0 = F_4.F1450(m, l6, l2);
-            if (i0 == 0) goto L2;
-            F_16.F3726(m);
-            L2:;
-            if (l2 == 0) goto L15;
-            i0 = *(int*)(M + (uint)l2);
-            l11 = i0;
-            if (l11 > 1073741823) goto L15;
-            l11 = (l11 - 1);
-            *(int*)(M + (uint)l2) = l11;
-            if (l11 != 0) goto L15;
-            F_5.F1799(m, l2);
-            L15:;
-            if (!(l6 != 0)) goto L19;
-            i0 = *(int*)(M + (uint)(l6 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 32) != 0) goto L17;
-            L19:;
-            F_16.F3744(m, 8575799, 4248);
-            i0 = (-1);
-            goto L16;
-            L17:;
-            i0 = *(int*)(M + (uint)(l6 + 8));
-            L16:;
-            if (i0 != 0) goto L1;
-            i0 = (int)*(byte*)(M + (uint)(l5 + 84));
-            if (!((i0 & 2) != 0)) goto L23;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = F_6.F2263(m, i0, l5);
-            l11 = (i0 + 20);
-            i0 = *(int*)(M + (uint)l11);
-            l10 = i0;
-            if (l10 == 0) goto L20;
-            *(int*)(M + (uint)l11) = 0;
-            i0 = *(int*)(M + (uint)l10);
-            l11 = i0;
-            if (l11 > 1073741823) goto L20;
-            l11 = (l11 - 1);
-            *(int*)(M + (uint)l10) = l11;
-            if (l11 == 0) goto L21;
-            goto L20;
-            L23:;
-            l11 = (l5 + 180);
-            i0 = *(int*)(M + (uint)l11);
-            l10 = i0;
-            if (l10 == 0) goto L20;
-            *(int*)(M + (uint)l11) = 0;
-            i0 = *(int*)(M + (uint)l10);
-            l11 = i0;
-            if (l11 > 1073741823) goto L20;
-            l11 = (l11 - 1);
-            *(int*)(M + (uint)l10) = l11;
-            if (l11 != 0) goto L20;
-            L21:;
-            F_5.F1799(m, l10);
-            L20:;
-            L1:;
-            l1 = (l1 + 1);
-            goto L0;
-            throw W.Unreachable();
-        }
-    }
-
-    internal static int F2400(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 16);
-            m.G0 = l5;
-            l3 = l2;
-            L0:;
-            i0 = *(int*)(M + (uint)l3);
-            l6 = i0;
-            if (!(l6 != 0)) goto L2;
-            i0 = F_6.F2357(m, l0, l6);
-            l3 = (l3 + 4);
-            goto L0;
-            L2:;
-            i0 = F_6.F2267(m, l0);
-            l6 = i0;
-            if (l6 == 0) goto L3;
-            *(int*)(M + (uint)l5 + 12UL) = 0;
-            L4:;
-            i0 = F_4.F1423(m, l6, (l5 + 12), 0, (l5 + 8));
-            if (!(i0 == 0)) goto L6;
-            l4 = 0;
-            goto L3;
-            L6:;
-            i0 = *(int*)(M + (uint)l5 + 8UL);
-            l7 = i0;
-            l9 = 0;
-            i0 = *(int*)(M + (uint)(l7 + 8));
-            l7 = i0;
-            if (l7 == 11253016) goto L8;
-            i0 = *(int*)(M + (uint)l7);
-            l8 = i0;
-            if (l8 <= 0) goto L8;
-            if (!((uint)l8 <= (uint)1073741823)) goto L10;
-            *(int*)(M + (uint)l7) = (l8 + 1);
-            L10:;
-            l9 = l7;
-            L8:;
-            i0 = l9;
-            l0 = i0;
-            if (l0 == 0) goto L4;
-            i0 = F_6.F2264(m, l0);
-            l3 = i0;
-            if (l3 == 0) goto L11;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 32) == 0) goto L11;
-            i0 = F_4.F1472(m, l3, l1);
-            l3 = i0;
-            if (!(l3 < 0)) goto L13;
-            l4 = (-1);
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L3;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L3;
-            F_5.F1799(m, l0);
-            goto L3;
-            L13:;
-            if (l3 == 0) goto L11;
-            i0 = *(int*)(M + (uint)l0);
-            l3 = i0;
-            if (l3 > 1073741823) goto L4;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l0) = l3;
-            if (l3 != 0) goto L4;
-            F_5.F1799(m, l0);
-            goto L4;
-            L11:;
-            i0 = F_7.F2400(m, l0, l1, l2);
-            l10 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l4 = i0;
-            if (l4 > 1073741823) goto L14;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l0) = l4;
-            if (l4 != 0) goto L14;
-            F_5.F1799(m, l0);
-            L14:;
-            l4 = (-1);
-            if (l10 >= 0) goto L4;
-            L3:;
-            m.G0 = (l5 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F2401(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0, i3 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 80);
-            m.G0 = l3;
-            if (!(l0 != 0)) goto L3;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            if (i0 < 0) goto L1;
-            L3:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216412);
-            i0 = F_16.F3702(m, i0, 8687316, 0);
-            goto L0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 4) != 0)) goto L6;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l7 = i0;
-            if (l7 > 0) goto L4;
-            L6:;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l3) = i1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8422096, l3);
-            goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)(l1 + 16));
-            l5 = i0;
-            i0 = *(int*)(M + (uint)(l5 + 4));
-            l4 = i0;
-            i0 = *(int*)(M + (uint)(l4 + 84));
-            if (!(i0 >= 0)) goto L8;
-            i0 = *(int*)(M + (uint)(l4 + 12));
-            l1 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l3 + 16UL) = i1;
-            *(int*)(M + (uint)l3 + 20UL) = l1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8664103, (l3 + 16));
-            goto L0;
-            L8:;
-            i0 = F_6.F2291(m, l5, l0);
-            if (!(i0 != 0)) goto L10;
-            l4 = l5;
-            L12:;
-            if (l4 == 0) goto L11;
-            i0 = *(int*)(M + (uint)(l4 + 156));
-            l6 = i0;
-            if (!(l6 == 1105)) goto L14;
-            i0 = *(int*)(M + (uint)(l4 + 128));
-            l4 = i0;
-            goto L12;
-            L14:;
-            i1 = *(int*)(M + (uint)(l0 + 156));
-            if (l6 == i1) goto L11;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            l2 = i0;
-            if (!(l6 == 0)) goto L16;
-            i1 = *(int*)(M + (uint)(l5 + 12));
-            *(int*)(M + (uint)l3 + 48UL) = i1;
-            i0 = F_16.F3702(m, l2, 8440483, (l3 + 48));
-            goto L0;
-            L16:;
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            l0 = i0;
-            i0 = *(int*)(M + (uint)(l5 + 12));
-            l5 = i0;
-            i1 = *(int*)(M + (uint)(l4 + 12));
-            *(int*)(M + (uint)l3 + 72UL) = i1;
-            *(int*)(M + (uint)l3 + 68UL) = l5;
-            *(int*)(M + (uint)l3 + 64UL) = l0;
-            i0 = F_16.F3702(m, l2, 8680031, (l3 - (-64)));
-            goto L0;
-            L11:;
-            i0 = F_6.F2240(m, l1, 1, l7);
-            l4 = i0;
-            if (!(l4 == 0)) goto L18;
-            l1 = 0;
-            goto L0;
-            L18:;
-            i3 = *(int*)(M + (uint)(l0 + 156));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l5, l4, l2); }
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l4);
-            goto L0;
-            L10:;
-            i0 = *(int*)(M + (uint)(l5 + 12));
-            l1 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            l0 = i1;
-            *(int*)(M + (uint)l3 + 32UL) = l0;
-            *(int*)(M + (uint)l3 + 36UL) = l1;
-            *(int*)(M + (uint)l3 + 40UL) = l1;
-            *(int*)(M + (uint)l3 + 44UL) = l0;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8453858, (l3 + 32));
-            L0:;
-            m.G0 = (l3 + 80);
-            return l1;
-        }
-    }
-
-    internal static int F2402(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_7.F2404(m, l0, 11309156, l1, l2);
-            return i0;
-        }
-    }
-
-    internal static int F2403(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)11608240);
-            l4 = i0;
-            i0 = F_5.F1826(m, l0, 11311868);
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            i0 = F_1.F556(m, l4, l3, l0, l1, l2);
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l3);
-            L0:;
-            return l5;
-        }
-    }
-
-    internal static int F2404(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i0 = *(int*)(M + (uint)11608240);
-            l6 = i0;
-            *(int*)(M + (uint)l4 + 12UL) = 1;
-            i0 = F_7.F2382(m, l0, l1, (l4 + 12));
-            l1 = i0;
-            if (l1 < 0) goto L0;
-            i0 = *(int*)(M + (uint)l4 + 12UL);
-            l5 = (i0 & (-2));
-            if (!(l1 != 0)) goto L2;
-            i0 = F_1.F556(m, l6, l5, l0, l2, l3);
-            l5 = i0;
-            goto L0;
-            L2:;
-            i0 = F_1.F550(m, l6, l5, l2, l3);
-            l5 = i0;
-            L0:;
-            i0 = *(int*)(M + (uint)l4 + 12UL);
-            F_3.F1076(m, i0);
-            m.G0 = (l4 + 16);
-            return l5;
-        }
-    }
-
-    internal static int F2405(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_7.F2406(m, l0);
-            l0 = i0;
-            if (!(l0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 2) != 0)) goto L3;
-            return l0;
-            L3:;
-            i0 = F_0.F266(m, l0);
-            l3 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L4;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L4;
-            F_5.F1799(m, l0);
-            L4:;
-            return l3;
-        }
-    }
-
-    internal static int F2406(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int l12 = 0;
-            int l13 = 0;
-            int l14 = 0;
-            int l15 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l6 = (i0 - 1056);
-            m.G0 = l6;
-            i0 = F_1.F589(m, l0);
-            if (!(i0 == 0)) goto L2;
-            i0 = F_6.F2315(m, l0);
-            if (i0 < 0) goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l0 + 168));
-            l10 = i0;
-            i0 = *(int*)(M + (uint)(l10 + 8));
-            l9 = i0;
-            i0 = ((l9 > 0) ? l9 : 0);
-            l11 = i0;
-            l2 = (l11 + 1);
-            l12 = (l10 + 16);
-            l1 = l12;
-            L4:;
-            l2 = (l2 - 1);
-            if (l2 == 0) goto L3;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            l1 = (l1 + 4);
-            i0 = *(int*)(M + (uint)(l3 + 172));
-            if (i0 != 0) goto L4;
-            i1 = *(int*)(M + (uint)(l3 + 12));
-            *(int*)(M + (uint)l6 + 32UL) = i1;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8685237, (l6 + 32));
-            goto L0;
-            L3:;
-            if (!(l9 != 1)) goto L8;
-            l3 = (l10 + 20);
-            l1 = 0;
-            l4 = l9;
-            goto L6;
-            L8:;
-            i0 = *(int*)(M + (uint)l12);
-            i0 = *(int*)(M + (uint)(i0 + 172));
-            l4 = i0;
-            i0 = *(int*)(M + (uint)(l4 + 8));
-            l2 = i0;
-            i0 = F_6.F2231(m, (l2 + 1));
-            l3 = i0;
-            if (l3 == 0) goto L5;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (!(l1 <= 1073741823)) goto L10;
-            *(int*)(M + (uint)l0) = (l1 + 1);
-            L10:;
-            l1 = 16;
-            *(int*)(M + (uint)(l3 + 16)) = l0;
-            i0 = ((l2 > 0) ? l2 : 0);
-            l2 = i0;
-            L11:;
-            if (l2 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + l4));
-            l8 = i0;
-            i0 = *(int*)(M + (uint)l8);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L13;
-            *(int*)(M + (uint)l8) = (l0 + 1);
-            L13:;
-            *(int*)(M + (uint)((l1 + l3) + 4)) = l8;
-            l2 = (l2 - 1);
-            l1 = (l1 + 4);
-            goto L11;
-            L6:;
-            L14:;
-            if (!(l1 != l11)) goto L17;
-            l8 = (l1 + 1);
-            i0 = *(int*)(M + (uint)(l12 + (l1 << 2)));
-            l5 = i0;
-            l2 = l4;
-            l1 = l3;
-            L18:;
-            l2 = (l2 - 1);
-            if (l2 == 0) goto L15;
-            i0 = *(int*)(M + (uint)l1);
-            l7 = i0;
-            l1 = (l1 + 4);
-            if (l5 != l7) goto L18;
-            i0 = F_7.F2414(m, l5);
-            l1 = i0;
-            if (l1 == 0) goto L5;
-            i0 = *(int*)(M + (uint)11216016);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 16) != 0)) goto L21;
-            *(int*)(M + (uint)l6 + 16UL) = l1;
-            i0 = F_16.F3702(m, l0, 8586662, (l6 + 16));
-            goto L19;
-            L21:;
-            F_16.F3716(m, l0, 8425622);
-            L19:;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l1);
-            goto L0;
-            L17:;
-            l3 = (l9 + 1);
-            if ((uint)l3 > (uint)536870911) goto L24;
-            l2 = (l3 << 2);
-            l13 = l2;
-            if (!(l13 >= 0)) goto L27;
-            i0 = *(int*)(M + (uint)11288704);
-            i2 = *(int*)(M + (uint)11288708);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, i0, l13); }
-            goto L26;
-            L27:;
-            i0 = 0;
-            L26:;
-            l8 = i0;
-            if (l8 == 0) goto L24;
-            l1 = 0;
-            L28:;
-            if (!(l11 != 0)) goto L30;
-            i1 = *(int*)(M + (uint)((l1 + l10) + 16));
-            i1 = *(int*)(M + (uint)(i1 + 172));
-            *(int*)(M + (uint)(l1 + l8)) = i1;
-            l11 = (l11 - 1);
-            l1 = (l1 + 4);
-            goto L28;
-            L30:;
-            *(int*)(M + (uint)(l8 + (l9 << 2))) = l10;
-            i0 = F_3.F1195(m, 1);
-            l9 = i0;
-            if (!(l9 == 0)) goto L32;
-            F_5.F2024(m, l8);
-            goto L5;
-            L32:;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (!(l1 <= 1073741823)) goto L34;
-            *(int*)(M + (uint)l0) = (l1 + 1);
-            L34:;
-            i0 = *(int*)(M + (uint)(l9 + 12));
-            *(int*)(M + (uint)i0) = l0;
-            if (!(l2 >= 0)) goto L37;
-            i0 = *(int*)(M + (uint)11288704);
-            i2 = *(int*)(M + (uint)11288708);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, i0, l2); }
-            goto L36;
-            L37:;
-            i0 = 0;
-            L36:;
-            l0 = i0;
-            if (!(l0 != 0)) goto L39;
-            l1 = l3;
-            l2 = l0;
-            L40:;
-            if (!(l1 != 0)) goto L42;
-            *(int*)(M + (uint)l2) = 0;
-            l1 = (l1 - 1);
-            l2 = (l2 + 4);
-            goto L40;
-            L42:;
-            L43:;
-            l4 = 0;
-            l10 = 0;
-            L44:;
-            if (!(l3 != l10)) goto L48;
-            l1 = (l10 << 2);
-            i0 = *(int*)(M + (uint)(l0 + l1));
-            l2 = i0;
-            i1 = *(int*)(M + (uint)(l1 + l8));
-            l1 = i1;
-            i1 = *(int*)(M + (uint)(l1 + 8));
-            if (!(l2 >= i1)) goto L50;
-            l4 = (l4 + 1);
-            goto L45;
-            L50:;
-            i0 = *(int*)(M + (uint)((l1 + (l2 << 2)) + 16));
-            l12 = i0;
-            l11 = 0;
-            L51:;
-            if (!(l3 != l11)) goto L53;
-            l1 = (l11 << 2);
-            i0 = *(int*)(M + (uint)(l8 + l1));
-            l7 = i0;
-            i1 = *(int*)(M + (uint)(l0 + l1));
-            l2 = i1;
-            l1 = ((l7 + (l2 << 2)) + 20);
-            i0 = *(int*)(M + (uint)(l7 + 8));
-            l5 = i0;
-            L54:;
-            l2 = (l2 + 1);
-            if (!(l5 > l2)) goto L56;
-            i0 = *(int*)(M + (uint)l1);
-            l15 = i0;
-            l1 = (l1 + 4);
-            if (l15 != l12) goto L54;
-            goto L45;
-            L56:;
-            l11 = (l11 + 1);
-            goto L51;
-            L53:;
-            i0 = F_3.F1205(m, l9, l12);
-            if (i0 < 0) goto L46;
-            l2 = l3;
-            l1 = l0;
-            l4 = l8;
-            L57:;
-            if (l2 == 0) goto L43;
-            i0 = *(int*)(M + (uint)l1);
-            l5 = i0;
-            i1 = *(int*)(M + (uint)l4);
-            l7 = i1;
-            i1 = *(int*)(M + (uint)(l7 + 8));
-            if (l5 >= i1) goto L58;
-            i0 = *(int*)(M + (uint)((l7 + (l5 << 2)) + 16));
-            if (i0 != l12) goto L58;
-            *(int*)(M + (uint)l1) = (l5 + 1);
-            L58:;
-            l2 = (l2 - 1);
-            l1 = (l1 + 4);
-            l4 = (l4 + 4);
-            goto L57;
-            L48:;
-            if (!(l3 != l4)) goto L61;
-            i0 = F_4.F1408(m);
-            l5 = i0;
-            if (l5 == 0) goto L46;
-            l1 = l0;
-            l2 = l8;
-            L62:;
-            if (!(l3 != 0)) goto L64;
-            i0 = *(int*)(M + (uint)l1);
-            l7 = i0;
-            i1 = *(int*)(M + (uint)l2);
-            l4 = i1;
-            i1 = *(int*)(M + (uint)(l4 + 8));
-            if (l7 >= i1) goto L65;
-            i1 = *(int*)(M + (uint)((l4 + (l7 << 2)) + 16));
-            i0 = F_4.F1442(m, l5, i1, 11253016);
-            if (i0 >= 0) goto L65;
-            i0 = *(int*)(M + (uint)l5);
-            l1 = i0;
-            if (l1 > 1073741823) goto L46;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l5) = l1;
-            if (l1 == 0) goto L59;
-            goto L46;
-            L65:;
-            l3 = (l3 - 1);
-            l1 = (l1 + 4);
-            l2 = (l2 + 4);
-            goto L62;
-            L64:;
-            i0 = *(int*)(M + (uint)(l5 + 8));
-            l15 = i0;
-            i0 = F_18.F4248(m, (l6 + 48), 1000, 8436990, 0);
-            l1 = i0;
-            *(int*)(M + (uint)l6 + 1052UL) = 0;
-            l4 = (l15 - 1);
-            L66:;
-            i0 = F_4.F1423(m, l5, (l6 + 1052), (l6 + 44), (l6 + 40));
-            if (!((((i0 == 0) ? 1 : 0) | (((uint)l1 > (uint)999) ? 1 : 0)) == 0)) goto L70;
-            i0 = *(int*)(M + (uint)l6 + 44UL);
-            i0 = F_7.F2414(m, i0);
-            l7 = i0;
-            if (!(l7 != 0)) goto L73;
-            l3 = 8612652;
-            i0 = *(int*)(M + (uint)(l7 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if ((i0 & 16) == 0) goto L71;
-            i0 = F_8.F2745(m, l7);
-            l3 = i0;
-            if (l3 != 0) goto L71;
-            L73:;
-            if (l7 == 0) goto L74;
-            i0 = *(int*)(M + (uint)l7);
-            l14 = i0;
-            if (l14 > 1073741823) goto L74;
-            l14 = (l14 - 1);
-            *(int*)(M + (uint)l7) = l14;
-            if (l14 != 0) goto L74;
-            F_5.F1799(m, l7);
-            L74:;
-            i0 = *(int*)(M + (uint)l5);
-            l1 = i0;
-            if (l1 > 1073741823) goto L46;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l5) = l1;
-            if (l1 == 0) goto L59;
-            goto L46;
-            L71:;
-            *(int*)(M + (uint)l6) = l3;
-            l3 = (l6 + 48);
-            i0 = F_18.F4248(m, (l3 + l1), (1000 - l1), 8454665, l6);
-            l2 = i0;
-            if (l7 == 0) goto L75;
-            i0 = *(int*)(M + (uint)l7);
-            l14 = i0;
-            if (l14 > 1073741823) goto L75;
-            l14 = (l14 - 1);
-            *(int*)(M + (uint)l7) = l14;
-            if (l14 != 0) goto L75;
-            F_5.F1799(m, l7);
-            L75:;
-            l2 = (l1 + l2);
-            if (l4 == 0) goto L68;
-            l1 = (l2 + 1);
-            if ((uint)l1 > (uint)999) goto L68;
-            *(byte*)(M + (uint)(l1 + l3)) = (byte)0;
-            *(byte*)(M + (uint)(l2 + l3)) = (byte)44;
-            goto L67;
-            L70:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, (l6 + 48));
-            i0 = *(int*)(M + (uint)l5);
-            l1 = i0;
-            if (l1 > 1073741823) goto L46;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l5) = l1;
-            if (l1 != 0) goto L46;
-            goto L59;
-            L68:;
-            l1 = l2;
-            L67:;
-            l4 = (l4 - 1);
-            goto L66;
-            L61:;
-            F_5.F2024(m, l0);
-            l3 = l9;
-            goto L22;
-            L59:;
-            F_5.F1799(m, l5);
-            L46:;
-            F_5.F2024(m, l0);
-            goto L23;
-            L45:;
-            l10 = (l10 + 1);
-            goto L44;
-            L39:;
-            i0 = F_16.F3736(m);
-            goto L23;
-            L24:;
-            i0 = F_16.F3736(m);
-            goto L5;
-            L23:;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)l9);
-            l0 = i0;
-            if (l0 > 1073741823) goto L22;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l9) = l0;
-            if (l0 != 0) goto L22;
-            F_5.F1799(m, l9);
-            L22:;
-            F_5.F2024(m, l8);
-            goto L0;
-            L15:;
-            l4 = (l4 - 1);
-            l3 = (l3 + 4);
-            l1 = l8;
-            goto L14;
-            L5:;
-            l3 = 0;
-            L0:;
-            m.G0 = (l6 + 1056);
-            return l3;
-        }
-    }
-
-    internal static int F2407(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_6.F2268(m, l0);
-            return i0;
-        }
-    }
-
-    internal static int F2408(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_4.F1408(m);
-            return i0;
-        }
-    }
-
-    internal static int F2409(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_0.F283(m, l1, l0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L2;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = ((l1 != 0) ? 11206960 : 11206976);
-            l0 = i0;
-            L0:;
-            return l0;
-        }
-    }
-
-    internal static int F2410(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_0.F289(m, l1, l0);
-            l1 = i0;
-            if (!(l1 == (-1))) goto L2;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = ((l1 != 0) ? 11206960 : 11206976);
-            l0 = i0;
-            L0:;
-            return l0;
-        }
-    }
-
-    internal static int F2411(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            i0 = F_4.F1408(m);
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            i0 = F_7.F2412(m, l1, l0);
-            if (i0 != 0) goto L0;
-            i0 = F_4.F1462(m, l1);
-            l2 = i0;
-            L0:;
-            F_0.F116(m, l1);
-            return l2;
-        }
-    }
-
-    internal static int F2412(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            i0 = F_5.F1817(m, l1, 11309728, (l4 + 12));
-            if (i0 < 0) goto L1;
-            i0 = *(int*)(M + (uint)l4 + 12UL);
-            l2 = i0;
-            if (!(l2 != 0)) goto L3;
-            i0 = F_4.F1467(m, l0, l2);
-            l7 = i0;
-            i0 = *(int*)(M + (uint)l4 + 12UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l5 = i0;
-            if (l5 > 1073741823) goto L4;
-            l5 = (l5 - 1);
-            *(int*)(M + (uint)l2) = l5;
-            if (l5 != 0) goto L4;
-            F_5.F1799(m, l2);
-            L4:;
-            if (l7 < 0) goto L1;
-            L3:;
-            l3 = 0;
-            i0 = F_5.F1817(m, l1, 11308956, (l4 + 8));
-            if (i0 < 0) goto L1;
-            i0 = *(int*)(M + (uint)l4 + 8UL);
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            l1 = 0;
-            i0 = F_0.F258(m, l2);
-            l3 = i0;
-            if (!(l3 >= 0)) goto L7;
-            L9:;
-            i0 = *(int*)(M + (uint)l4 + 8UL);
-            l2 = i0;
-            if (l1 == l3) goto L8;
-            i0 = F_0.F192(m, l2, l1);
-            l2 = i0;
-            if (!(l2 == 0)) goto L11;
-            i0 = *(int*)(M + (uint)l4 + 8UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L1;
-            l3 = (-1);
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L5;
-            goto L0;
-            L11:;
-            i0 = F_7.F2412(m, l0, l2);
-            l7 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l6 = i0;
-            if (l6 > 1073741823) goto L12;
-            l6 = (l6 - 1);
-            *(int*)(M + (uint)l2) = l6;
-            if (l6 != 0) goto L12;
-            F_5.F1799(m, l2);
-            L12:;
-            l1 = (l1 + 1);
-            if (l7 >= 0) goto L9;
-            i0 = *(int*)(M + (uint)l4 + 8UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L1;
-            l3 = (-1);
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L5;
-            goto L0;
-            L8:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (!(l0 > 1073741823)) goto L14;
-            l3 = 0;
-            goto L0;
-            L14:;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            l3 = 0;
-            if (l0 != 0) goto L0;
-            goto L5;
-            L7:;
-            l3 = (-1);
-            i0 = *(int*)(M + (uint)l4 + 8UL);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            L5:;
-            F_5.F1799(m, l2);
-            goto L0;
-            L1:;
-            l3 = (-1);
-            L0:;
-            m.G0 = (l4 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F2413(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i1 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if ((i1 & 2) == 0)
-            {
-                i0 = 208;
-                goto L0;
-            }
-            i1 = *(int*)(M + (uint)(l0 + 440));
-            l0 = i1;
-            if (l0 == 0)
-            {
-                i0 = 468;
-                goto L0;
-            }
-            i0 = F_4.F1480(m, l0);
-            i0 = (i0 + 468);
-            L0:;
-            i0 = F_3.F1289(m, i0);
-            return i0;
-        }
-    }
-
-    internal static int F2414(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            i0 = F_5.F1817(m, l0, 11311780, (l1 + 12));
-            if (!(i0 != 0)) goto L2;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            goto L0;
-            L2:;
-            i0 = F_5.F1810(m, l0);
-            L0:;
-            l2 = i0;
-            m.G0 = (l1 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F2415(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            l4 = (-1);
-            i0 = F_7.F2416(m, l0, l1, 8582662);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l3 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l3 + 87));
-            if (!((i0 & 16) == 0)) goto L2;
-            i0 = *(int*)(M + (uint)(l3 + 12));
-            l1 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l2) = i1;
-            *(int*)(M + (uint)l2 + 4UL) = l1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8685960, l2);
-            goto L0;
-            L2:;
-            i0 = F_8.F2744(m, l1, (l2 + 12));
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            i0 = F_42.F10052(m, l3);
-            i1 = *(int*)(M + (uint)l2 + 12UL);
-            if (!(i0 != i1)) goto L4;
-            i0 = *(int*)(M + (uint)11216040);
-            F_16.F3716(m, i0, 8427283);
-            goto L0;
-            L4:;
-            l4 = 0;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            *(int*)(M + (uint)(l0 + 12)) = l3;
-            l3 = (l0 + 428);
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l5 = i0;
-            if (!(l5 <= 1073741823)) goto L6;
-            *(int*)(M + (uint)l1) = (l5 + 1);
-            L6:;
-            *(int*)(M + (uint)l3) = l1;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L0;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L0;
-            F_5.F1799(m, l0);
-            L0:;
-            m.G0 = (l2 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F2416(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 48);
-            m.G0 = l3;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if (!((i0 & 1) != 0)) goto L2;
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            l0 = i0;
-            *(int*)(M + (uint)l3 + 32UL) = l2;
-            *(int*)(M + (uint)l3 + 36UL) = l0;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8686659, (l3 + 32));
-            goto L0;
-            L2:;
-            if (!(l1 == 0)) goto L4;
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            l0 = i0;
-            *(int*)(M + (uint)l3) = l2;
-            *(int*)(M + (uint)l3 + 4UL) = l0;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8686708, l3);
-            goto L0;
-            L4:;
-            *(int*)(M + (uint)l3 + 24UL) = l1;
-            *(int*)(M + (uint)l3 + 20UL) = l2;
-            *(int*)(M + (uint)l3 + 16UL) = l0;
-            i0 = F_22.F4807(m, 8581228, 8599356, (l3 + 16));
-            l0 = ((i0 ^ (-1)) >>> 31);
-            L0:;
-            m.G0 = (l3 + 48);
-            return l0;
-        }
-    }
-
-    internal static int F2417(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            l3 = (-1);
-            i0 = F_7.F2416(m, l0, l1, 8582623);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l4 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l4 + 87));
-            if (!((i0 & 16) == 0)) goto L2;
-            i0 = *(int*)(M + (uint)(l4 + 12));
-            l1 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l2) = i1;
-            *(int*)(M + (uint)l2 + 4UL) = l1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8685908, l2);
-            goto L0;
-            L2:;
-            l3 = (l0 + 436);
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l4 = i0;
-            if (!(l4 <= 1073741823)) goto L4;
-            *(int*)(M + (uint)l1) = (l4 + 1);
-            L4:;
-            *(int*)(M + (uint)l3) = l1;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L0;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L0;
-            F_5.F1799(m, l0);
-            L0:;
-            m.G0 = (l2 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F2418(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10111(m, l0, 168);
-            return i0;
-        }
-    }
-
-    internal static int F2419(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int l12 = 0;
-            int l13 = 0;
-            int l14 = 0;
-            int l15 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 80);
-            m.G0 = l2;
-            l11 = (-1);
-            i0 = F_7.F2416(m, l0, l1, 8581141);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l3 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l3 + 87));
-            if (!((i0 & 4) == 0)) goto L2;
-            i0 = *(int*)(M + (uint)(l3 + 12));
-            l1 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l2) = i1;
-            *(int*)(M + (uint)l2 + 4UL) = l1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8452960, l2);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l3 = i0;
-            if (!(l3 != 0)) goto L6;
-            i0 = ((l3 > 0) ? l3 : 0);
-            l3 = i0;
-            l5 = (l1 + 16);
-            l7 = l5;
-            L7:;
-            if (!(l3 != 0)) goto L9;
-            i0 = *(int*)(M + (uint)l7);
-            l4 = i0;
-            i0 = *(int*)(M + (uint)(l4 + 4));
-            l6 = i0;
-            i0 = *(int*)(M + (uint)(l6 + 84));
-            if (!(i0 >= 0)) goto L11;
-            i0 = *(int*)(M + (uint)(l6 + 12));
-            l1 = i0;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l2 + 48UL) = i1;
-            *(int*)(M + (uint)l2 + 52UL) = l1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8685770, (l2 + 48));
-            goto L0;
-            L11:;
-            i0 = *(int*)(M + (uint)(l4 + 172));
-            l6 = i0;
-            i0 = F_6.F2292(m, l6, l4, l0);
-            if (!(i0 == 0)) goto L14;
-            if (l6 == 0) goto L12;
-            l14 = l4;
-            L16:;
-            if (!(l14 == l0)) goto L18;
-            i0 = 1;
-            goto L15;
-            L18:;
-            i0 = *(int*)(M + (uint)(l14 + 128));
-            l14 = i0;
-            if (l14 != 0) goto L16;
-            i0 = ((l0 == 11263320) ? 1 : 0);
-            L15:;
-            if (i0 == 0) goto L12;
-            L14:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8536554);
-            goto L0;
-            L12:;
-            l3 = (l3 - 1);
-            l7 = (l7 + 4);
-            goto L7;
-            L9:;
-            i0 = F_6.F2311(m, l1);
-            l8 = i0;
-            if (l8 == 0) goto L0;
-            l3 = (l0 + 128);
-            i0 = *(int*)(M + (uint)l3);
-            i0 = F_7.F2420(m, i0, l8, 8581141);
-            if (i0 == 0) goto L0;
-            i0 = *(int*)(M + (uint)l3);
-            l9 = i0;
-            i0 = *(int*)(M + (uint)(l0 + 168));
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l3 = i0;
-            if (!(l3 <= 1073741823)) goto L20;
-            *(int*)(M + (uint)l1) = (l3 + 1);
-            L20:;
-            F_6.F2313(m, l0, l1);
-            i0 = *(int*)(M + (uint)l8);
-            l3 = i0;
-            if (!(l3 <= 1073741823)) goto L22;
-            *(int*)(M + (uint)l8) = (l3 + 1);
-            L22:;
-            *(int*)(M + (uint)(l0 + 128)) = l8;
-            i0 = F_3.F1195(m, 0);
-            l4 = i0;
-            if (l4 == 0) goto L4;
-            i0 = F_7.F2421(m, l0, l4);
-            if (!(i0 >= 0)) goto L24;
-            i0 = *(int*)(M + (uint)l4);
-            l3 = i0;
-            if (l3 > 1073741823) goto L25;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l4) = l3;
-            if (l3 != 0) goto L25;
-            F_5.F1799(m, l4);
-            L25:;
-            l11 = 0;
-            i0 = *(int*)(M + (uint)(l0 + 168));
-            if (i0 != l1) goto L26;
-            F_7.F2399(m, l0, l6);
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l1 = i0;
-            i0 = ((l1 > 0) ? l1 : 0);
-            l3 = i0;
-            L27:;
-            if (!(l3 != 0)) goto L29;
-            i2 = *(int*)(M + (uint)l5);
-            i2 = F_7.F2377(m, i2, l0);
-            i0 = (l11 ^ (((-1) ^ l11) & -(((i2 < 0)) ? 1 : 0)));
-            l11 = i0;
-            l3 = (l3 - 1);
-            l5 = (l5 + 4);
-            goto L27;
-            L29:;
-            F_6.F2282(m, l0);
-            l3 = 11263744;
-            L30:;
-            i0 = *(int*)(M + (uint)l3);
-            if (i0 == 0) goto L26;
-            i1 = *(int*)(M + (uint)(l3 + 24));
-            i0 = F_6.F2348(m, l0, i1);
-            l3 = (l3 + 28);
-            goto L30;
-            L26:;
-            i0 = F_19.F4346(m);
-            l0 = (i0 + 113873);
-            i0 = (int)*(byte*)(M + (uint)l0);
-            l1 = i0;
-            if (!(l1 != 255)) goto L32;
-            *(byte*)(M + (uint)l0) = (byte)(l1 + 1);
-            L32:;
-            i0 = *(int*)(M + (uint)l6);
-            l0 = i0;
-            if (l0 > 1073741823) goto L33;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l6) = l0;
-            if (l0 != 0) goto L33;
-            F_5.F1799(m, l6);
-            L33:;
-            i0 = *(int*)(M + (uint)l9);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l9) = l0;
-            if (l0 == 0) goto L3;
-            goto L0;
-            L24:;
-            i0 = *(int*)(M + (uint)(l4 + 8));
-            l7 = i0;
-            l3 = (l7 - 1);
-            l7 = ((l7 << 2) - 4);
-            l12 = (l4 + 12);
-            L34:;
-            if (!(l3 < 0)) goto L36;
-            i0 = *(int*)(M + (uint)l4);
-            l3 = i0;
-            if (l3 > 1073741823) goto L4;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l4) = l3;
-            if (l3 != 0) goto L4;
-            F_5.F1799(m, l4);
-            goto L4;
-            L36:;
-            *(int*)(M + (uint)l2 + 68UL) = 0;
-            i0 = *(int*)(M + (uint)l12);
-            i0 = *(int*)(M + (uint)(i0 + l7));
-            l15 = i0;
-            *(int*)(M + (uint)l2 + 40UL) = (l2 + 68);
-            *(int*)(M + (uint)l2 + 36UL) = (l2 + 72);
-            *(int*)(M + (uint)l2 + 32UL) = (l2 + 76);
-            i0 = F_17.F3862(m, l15, 8698573, 2, 3, (l2 + 32));
-            i0 = *(int*)(M + (uint)l2 + 76UL);
-            l10 = i0;
-            i0 = *(int*)(M + (uint)(l10 + 172));
-            i1 = *(int*)(M + (uint)l2 + 72UL);
-            if (i0 != i1) goto L37;
-            i0 = *(int*)(M + (uint)l2 + 68UL);
-            l5 = i0;
-            if (l5 == 0) goto L38;
-            i0 = *(int*)(M + (uint)l5);
-            l13 = i0;
-            if (l13 > 1073741823) goto L38;
-            *(int*)(M + (uint)l5) = (l13 + 1);
-            L38:;
-            if (!(l5 != 0)) goto L40;
-            i0 = (int)*(byte*)(M + (uint)(l10 + 84));
-            if (!((i0 & 2) != 0)) goto L42;
-            F_5.F1846(m, l5);
-            L42:;
-            L40:;
-            *(int*)(M + (uint)(l10 + 172)) = l5;
-            i0 = *(int*)(M + (uint)l2 + 72UL);
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l5);
-            l10 = i0;
-            if (l10 > 1073741823) goto L37;
-            l10 = (l10 - 1);
-            *(int*)(M + (uint)l5) = l10;
-            if (l10 != 0) goto L37;
-            F_5.F1799(m, l5);
-            L37:;
-            l3 = (l3 - 1);
-            l7 = (l7 - 4);
-            goto L34;
-            L6:;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l2 + 16UL) = i1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8680228, (l2 + 16));
-            goto L0;
-            L4:;
-            i1 = *(int*)(M + (uint)(l0 + 168));
-            if (!(l1 == i1)) goto L44;
-            F_6.F2313(m, l0, l6);
-            *(int*)(M + (uint)(l0 + 128)) = l9;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L45;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L45;
-            F_5.F1799(m, l1);
-            L45:;
-            i0 = *(int*)(M + (uint)l8);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l8) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l8);
-            goto L0;
-            L44:;
-            i0 = *(int*)(M + (uint)l6);
-            l0 = i0;
-            if (l0 > 1073741823) goto L46;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l6) = l0;
-            if (l0 != 0) goto L46;
-            F_5.F1799(m, l6);
-            L46:;
-            i0 = *(int*)(M + (uint)l9);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l9) = l0;
-            if (l0 != 0) goto L0;
-            L3:;
-            F_5.F1799(m, l9);
-            L0:;
-            m.G0 = (l2 + 80);
-            return l11;
-        }
-    }
-
-    internal static int F2420(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int l9 = 0;
-            int l10 = 0;
-            int l11 = 0;
-            int l12 = 0;
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l6 = (i0 - 16);
-            m.G0 = l6;
-            i0 = *(int*)(M + (uint)(l1 + 160));
-            i1 = *(int*)(M + (uint)(l0 + 160));
-            if (!(i0 != i1)) goto L3;
-            l7 = 8686360;
-            goto L1;
-            L3:;
-            l4 = l1;
-            L4:;
-            l12 = 0;
-            i0 = *(int*)(M + (uint)(l4 + 128));
-            l11 = i0;
-            if (l11 == 0) goto L6;
-            i0 = *(int*)(M + (uint)(l4 + 16));
-            i1 = *(int*)(M + (uint)(l11 + 16));
-            if (i0 != i1) goto L6;
-            i0 = *(int*)(M + (uint)(l4 + 20));
-            i1 = *(int*)(M + (uint)(l11 + 20));
-            if (i0 != i1) goto L6;
-            i0 = *(int*)(M + (uint)(l4 + 144));
-            i1 = *(int*)(M + (uint)(l11 + 144));
-            if (i0 != i1) goto L6;
-            i0 = *(int*)(M + (uint)(l4 + 104));
-            i1 = *(int*)(M + (uint)(l11 + 104));
-            if (i0 != i1) goto L6;
-            i0 = *(int*)(M + (uint)(l11 + 84));
-            i1 = *(int*)(M + (uint)(l4 + 84));
-            if (((i0 ^ i1) & 16384) != 0) goto L6;
-            i0 = *(int*)(M + (uint)(l4 + 24));
-            l10 = i0;
-            if (!(l10 == 1094)) goto L8;
-            i0 = 1;
-            goto L5;
-            L8:;
-            i1 = *(int*)(M + (uint)(l11 + 24));
-            l12 = ((l10 == i1) ? 1 : 0);
-            L6:;
-            i0 = l12;
-            L5:;
-            if (!(i0 != 0)) goto L10;
-            i0 = *(int*)(M + (uint)(l4 + 128));
-            l4 = i0;
-            goto L4;
-            L10:;
-            l5 = l0;
-            L12:;
-            l12 = 0;
-            i0 = *(int*)(M + (uint)(l5 + 128));
-            l11 = i0;
-            if (l11 == 0) goto L14;
-            i0 = *(int*)(M + (uint)(l5 + 16));
-            i1 = *(int*)(M + (uint)(l11 + 16));
-            if (i0 != i1) goto L14;
-            i0 = *(int*)(M + (uint)(l5 + 20));
-            i1 = *(int*)(M + (uint)(l11 + 20));
-            if (i0 != i1) goto L14;
-            i0 = *(int*)(M + (uint)(l5 + 144));
-            i1 = *(int*)(M + (uint)(l11 + 144));
-            if (i0 != i1) goto L14;
-            i0 = *(int*)(M + (uint)(l5 + 104));
-            i1 = *(int*)(M + (uint)(l11 + 104));
-            if (i0 != i1) goto L14;
-            i0 = *(int*)(M + (uint)(l11 + 84));
-            i1 = *(int*)(M + (uint)(l5 + 84));
-            if (((i0 ^ i1) & 16384) != 0) goto L14;
-            i0 = *(int*)(M + (uint)(l5 + 24));
-            l10 = i0;
-            if (!(l10 == 1094)) goto L16;
-            i0 = 1;
-            goto L13;
-            L16:;
-            i1 = *(int*)(M + (uint)(l11 + 24));
-            l12 = ((l10 == i1) ? 1 : 0);
-            L14:;
-            i0 = l12;
-            L13:;
-            if (!(i0 != 0)) goto L18;
-            i0 = *(int*)(M + (uint)(l5 + 128));
-            l5 = i0;
-            goto L12;
-            L18:;
-            if (!(l4 != l5)) goto L20;
-            l7 = 8686308;
-            i0 = *(int*)(M + (uint)(l4 + 128));
-            l3 = i0;
-            i1 = *(int*)(M + (uint)(l5 + 128));
-            if (l3 != i1) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 16));
-            l3 = i0;
-            i1 = *(int*)(M + (uint)(l4 + 144));
-            if (!(l3 == i1)) goto L22;
-            i2 = *(int*)(M + (uint)(l5 + 144));
-            i0 = ((i2 == l3) ? (l3 + 4) : l3);
-            l3 = i0;
-            L22:;
-            i1 = *(int*)(M + (uint)(l4 + 104));
-            if (!(l3 == i1)) goto L24;
-            i2 = *(int*)(M + (uint)(l5 + 104));
-            i0 = ((i2 == l3) ? (l3 + 4) : l3);
-            l3 = i0;
-            L24:;
-            i0 = (int)*(byte*)(M + (uint)(l4 + 85));
-            if ((i0 & 2) == 0) goto L1;
-            i0 = (int)*(byte*)(M + (uint)(l5 + 85));
-            if ((i0 & 2) == 0) goto L1;
-            i0 = *(int*)(M + (uint)(l4 + 432));
-            l8 = i0;
-            if (l8 == 0) goto L25;
-            i0 = *(int*)(M + (uint)(l5 + 432));
-            l9 = i0;
-            if (l9 == 0) goto L25;
-            i0 = F_5.F1818(m, l8, l9, 2);
-            if (i0 != 1) goto L1;
-            i0 = *(int*)(M + (uint)(l8 + 8));
-            l3 = ((i0 << 2) + l3);
-            L25:;
-            i1 = *(int*)(M + (uint)(l4 + 16));
-            if (l3 != i1) goto L1;
-            i1 = *(int*)(M + (uint)(l5 + 16));
-            if (l3 != i1) goto L1;
-            L20:;
-            i0 = *(int*)(M + (uint)(l1 + 84));
-            i1 = *(int*)(M + (uint)(l0 + 84));
-            if (((i0 ^ i1) & 28) == 0) goto L11;
-            l7 = 8686308;
-            goto L1;
-            L11:;
-            l4 = 1;
-            goto L0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            l0 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 12));
-            l1 = i0;
-            *(int*)(M + (uint)l6) = l2;
-            *(int*)(M + (uint)l6 + 4UL) = l1;
-            *(int*)(M + (uint)l6 + 8UL) = l0;
-            l4 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, l7, l6);
-            L0:;
-            m.G0 = (l6 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F2421(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 32);
-            m.G0 = l2;
-            i0 = F_7.F2375(m, l0, (l2 + 28));
-            l3 = i0;
-            if (l3 <= 0) goto L0;
-            i0 = *(int*)(M + (uint)(l0 + 172));
-            l4 = i0;
-            i0 = *(int*)(M + (uint)l2 + 28UL);
-            l5 = i0;
-            if (!(l5 != 0)) goto L3;
-            *(int*)(M + (uint)l2 + 24UL) = l5;
-            *(int*)(M + (uint)l2 + 20UL) = l4;
-            *(int*)(M + (uint)l2 + 16UL) = l0;
-            i0 = F_6.F2236(m, 3, (l2 + 16));
-            goto L1;
-            L3:;
-            *(int*)(M + (uint)l2 + 4UL) = l4;
-            *(int*)(M + (uint)l2) = l0;
-            i0 = F_6.F2236(m, 2, l2);
-            L1:;
-            l6 = i0;
-            l3 = (-1);
-            if (!(l6 != 0)) goto L5;
-            i0 = F_3.F1205(m, l1, l6);
-            l3 = i0;
-            L5:;
-            F_0.F116(m, l6);
-            if (!(l3 < 0)) goto L9;
-            F_7.F2422(m, l0, l5);
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L6;
-            l3 = (-1);
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 == 0) goto L7;
-            goto L0;
-            L9:;
-            F_0.F116(m, l5);
-            i0 = F_6.F2266(m, l0);
-            if (i0 == 0) goto L0;
-            i0 = F_6.F2268(m, l0);
-            l4 = i0;
-            if (l4 == 0) goto L6;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)(l4 + 8));
-            l5 = i0;
-            i0 = ((l5 > 0) ? l5 : 0);
-            l5 = (i0 + 1);
-            l6 = (l4 + 12);
-            L10:;
-            l5 = (l5 - 1);
-            if (!(l5 != 0)) goto L12;
-            i0 = *(int*)(M + (uint)l6);
-            l7 = (i0 + l0);
-            l0 = (l0 + 4);
-            i0 = *(int*)(M + (uint)l7);
-            i0 = F_7.F2421(m, i0, l1);
-            l3 = i0;
-            if (l3 >= 0) goto L10;
-            L12:;
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 != 0) goto L0;
-            L7:;
-            F_5.F1799(m, l4);
-            goto L0;
-            L6:;
-            l3 = (-1);
-            L0:;
-            m.G0 = (l2 + 32);
-            return l3;
-        }
-    }
-
-    internal static void F2422(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            if (!(l1 != 0)) goto L1;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 84));
-            if (!((i0 & 2) != 0)) goto L3;
-            F_5.F1846(m, l1);
-            L3:;
-            L1:;
-            *(int*)(M + (uint)(l0 + 172)) = l1;
-            return;
-        }
-    }
-
-    internal static int F2423(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_6.F2286(m, l0);
-            return i0;
-        }
-    }
-
-    internal static int F2424(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            l2 = (-1);
-            i0 = F_7.F2416(m, l0, l1, 8582671);
-            if (i0 == 0) goto L0;
-            F_6.F2281(m, l0);
-            i0 = F_6.F2264(m, l0);
-            l0 = i0;
-            i0 = F_4.F1458(m, l0, 11310008, 0);
-            if (i0 < 0) goto L0;
-            i0 = F_4.F1442(m, l0, 11311684, l1);
-            l2 = i0;
-            L0:;
-            return l2;
-        }
-    }
-
-    internal static int F2425(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_6.F2264(m, l0);
-            l2 = i0;
-            if (!(l1 != 0)) goto L4;
-            i0 = F_5.F1822(m, l1);
-            l3 = i0;
-            if (l3 >= 0) goto L2;
-            goto L0;
-            L4:;
-            l3 = 1;
-            i0 = F_4.F1458(m, l2, 11308484, 0);
-            l1 = i0;
-            if (l1 != 0) goto L1;
-            i0 = *(int*)(M + (uint)11216144);
-            F_16.F3711(m, i0, 11308484);
-            goto L0;
-            L2:;
-            l3 = ((l3 == 0) ? 1 : 0);
-            i0 = F_4.F1442(m, l2, 11308484, l1);
-            l1 = i0;
-            L1:;
-            if (l1 < 0) goto L0;
-            F_6.F2282(m, l0);
-            l0 = (l0 + 84);
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (!(l3 == 0)) goto L7;
-            *(int*)(M + (uint)l0) = (l1 | 1048576);
-            goto L5;
-            L7:;
-            *(int*)(M + (uint)l0) = (l1 & (-1048577));
-            L5:;
-            return 0;
-            L0:;
-            return (-1);
-        }
-    }
-
-    internal static int F2426(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_6.F2264(m, l0);
-            l0 = i0;
-            if (!(l0 == 0)) goto L1;
-            return 11253016;
-            L1:;
-            i0 = F_2.F669(m, l0);
-            return i0;
-        }
-    }
-
-    internal static int F2427(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if ((i0 & 2) != 0) goto L1;
-            i0 = *(int*)(M + (uint)(l0 + 88));
-            l2 = i0;
-            if (l2 == 0) goto L1;
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            i0 = F_6.F2270(m, i0, l2);
-            goto L0;
-            L1:;
-            i0 = F_6.F2264(m, l0);
-            i0 = F_4.F1436(m, i0, 11309856, (l1 + 12));
-            if (!(i0 == 0)) goto L4;
-            i0 = *(int*)(M + (uint)11253016);
-            l0 = i0;
-            if (!(l0 <= 1073741823)) goto L6;
-            *(int*)(M + (uint)11253016) = (l0 + 1);
-            L6:;
-            *(int*)(M + (uint)l1 + 12UL) = 11253016;
-            goto L2;
-            L4:;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            l2 = i0;
-            if (l2 == 0) goto L2;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 136));
-            l3 = i0;
-            if (l3 == 0) goto L2;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l3, Tiii_i); i1 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l2, 0, l0); }
-            *(int*)(M + (uint)l1 + 12UL) = i1;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L2;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L2;
-            F_5.F1799(m, l2);
-            L2:;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            L0:;
-            l4 = i0;
-            m.G0 = (l1 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F2428(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_7.F2416(m, l0, l1, 8582957);
-            if (!(i0 == 0)) goto L1;
-            return (-1);
-            L1:;
-            F_6.F2281(m, l0);
-            i0 = F_6.F2264(m, l0);
-            i0 = F_4.F1442(m, i0, 11309856, l1);
-            return i0;
-        }
-    }
-
-    internal static int F2429(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            i1 = *(int*)(M + (uint)(l0 + 88));
-            i0 = F_6.F2274(m, i0, i1, 0);
-            return i0;
-        }
-    }
-
-    internal static int F2430(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 32);
-            m.G0 = l1;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if (!((i0 & 2) == 0)) goto L2;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l1) = i1;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216144);
-            i0 = F_16.F3702(m, i0, 8688616, l1);
-            goto L0;
-            L2:;
-            i0 = F_6.F2265(m, l0);
-            l3 = i0;
-            i0 = F_4.F1436(m, l3, 11308812, (l1 + 28));
-            if (!(i0 < 0)) goto L5;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 != 0) goto L0;
-            goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)l1 + 28UL);
-            l2 = i0;
-            if (!(l2 == 0)) goto L9;
-            i0 = F_4.F1436(m, l3, 11308848, (l1 + 28));
-            if (!(i0 < 0)) goto L11;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L11:;
-            i0 = *(int*)(M + (uint)l1 + 28UL);
-            l2 = i0;
-            if (l2 == 0) goto L7;
-            L9:;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 136));
-            l4 = i0;
-            if (l4 == 0) goto L6;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l4, Tiii_i); i1 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l2, 0, l0); }
-            *(int*)(M + (uint)l1 + 28UL) = i1;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L6;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L6;
-            F_5.F1799(m, l2);
-            goto L6;
-            L7:;
-            i0 = F_5.F1825(m, l0, 8582530);
-            l2 = i0;
-            if (!(l2 == 0)) goto L13;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L13:;
-            i0 = F_5.F1844(m, l2);
-            if (!(i0 != 0)) goto L16;
-            i1 = F_1.F552(m, l2, 11297088);
-            l4 = i1;
-            *(int*)(M + (uint)l1 + 28UL) = l4;
-            if (!(l4 == 0)) goto L18;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L19;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 != 0) goto L19;
-            F_5.F1799(m, l3);
-            L19:;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (l3 > 1073741823) goto L0;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l2) = l3;
-            if (l3 != 0) goto L0;
-            F_5.F1799(m, l2);
-            goto L0;
-            L18:;
-            i0 = *(int*)(M + (uint)(l4 + 4));
-            l4 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l4 + 87));
-            if ((i0 & 32) != 0) goto L14;
-            i1 = *(int*)(M + (uint)(l4 + 12));
-            *(int*)(M + (uint)l1 + 16UL) = i1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8685036, (l1 + 16));
-            i0 = *(int*)(M + (uint)l1 + 28UL);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l4 = i0;
-            if (l4 > 1073741823) goto L20;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l0) = l4;
-            if (l4 != 0) goto L20;
-            F_5.F1799(m, l0);
-            L20:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L21;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L21;
-            F_5.F1799(m, l2);
-            L21:;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L16:;
-            i1 = F_4.F1408(m);
-            *(int*)(M + (uint)l1 + 28UL) = i1;
-            L14:;
-            i0 = *(int*)(M + (uint)l2);
-            l4 = i0;
-            if (l4 > 1073741823) goto L22;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l2) = l4;
-            if (l4 != 0) goto L22;
-            F_5.F1799(m, l2);
-            L22:;
-            i0 = *(int*)(M + (uint)l1 + 28UL);
-            l2 = i0;
-            if (l2 == 0) goto L6;
-            i0 = F_4.F1442(m, l3, 11308848, l2);
-            if (!(i0 != 0)) goto L24;
-            i0 = *(int*)(M + (uint)l1 + 28UL);
-            l0 = i0;
-            if (l0 == 0) goto L6;
-            *(int*)(M + (uint)l1 + 28UL) = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L6;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L6;
-            F_5.F1799(m, l0);
-            goto L6;
-            L24:;
-            F_6.F2281(m, l0);
-            L6:;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L25;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 != 0) goto L25;
-            F_5.F1799(m, l3);
-            L25:;
-            i0 = *(int*)(M + (uint)l1 + 28UL);
-            l0 = i0;
-            goto L0;
-            L3:;
-            F_5.F1799(m, l3);
-            L0:;
-            m.G0 = (l1 + 32);
-            return l0;
-        }
-    }
-
-    internal static int F2431(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if (!((i0 & 1) != 0)) goto L4;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l3) = i1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8686760, l3);
-            goto L2;
-            L4:;
-            l4 = (-1);
-            i0 = F_6.F2265(m, l0);
-            l2 = i0;
-            i0 = F_4.F1481(m, l2, 8580868);
-            l5 = i0;
-            if (!(l5 < 0)) goto L6;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            goto L1;
-            L6:;
-            if (!(l5 != 0)) goto L10;
-            if (!(l1 != 0)) goto L12;
-            i0 = F_4.F1442(m, l2, 11308812, l1);
-            l1 = i0;
-            goto L8;
-            L12:;
-            i0 = F_4.F1458(m, l2, 11308812, 0);
-            l1 = i0;
-            if (l1 != 0) goto L8;
-            i0 = *(int*)(M + (uint)11216144);
-            F_16.F3716(m, i0, 8580868);
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L2;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L1;
-            goto L0;
-            L10:;
-            if (!(l1 != 0)) goto L14;
-            i0 = F_4.F1442(m, l2, 11308848, l1);
-            l1 = i0;
-            goto L7;
-            L14:;
-            i0 = F_4.F1458(m, l2, 11308848, 0);
-            l1 = i0;
-            if (l1 != 0) goto L7;
-            i0 = *(int*)(M + (uint)11216144);
-            F_16.F3716(m, i0, 8580868);
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L2;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L1;
-            goto L0;
-            L8:;
-            if (!(l1 < 0)) goto L16;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L1;
-            goto L0;
-            L16:;
-            i0 = F_4.F1458(m, l2, 11308848, 0);
-            l1 = i0;
-            L7:;
-            if (!(l1 < 0)) goto L18;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L1;
-            goto L0;
-            L18:;
-            i0 = F_4.F1458(m, l2, 11308772, 0);
-            if (!(i0 < 0)) goto L20;
-            F_6.F2281(m, l0);
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L2;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L1;
-            goto L0;
-            L20:;
-            i0 = F_4.F1458(m, l2, 11308736, 0);
-            l6 = i0;
-            F_6.F2281(m, l0);
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L21;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L21;
-            F_5.F1799(m, l2);
-            L21:;
-            l4 = (l6 >> 31);
-            goto L0;
-            L2:;
-            l4 = (-1);
-            goto L0;
-            L1:;
-            F_5.F1799(m, l2);
-            L0:;
-            m.G0 = (l3 + 16);
-            return l4;
-        }
-    }
-
-    internal static int F2432(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if (!((i0 & 2) == 0)) goto L2;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l3) = i1;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)11216144);
-            i0 = F_16.F3702(m, i0, 8688668, l3);
-            goto L0;
-            L2:;
-            i0 = F_6.F2265(m, l0);
-            l1 = i0;
-            i0 = F_4.F1436(m, l1, 11308736, (l3 + 12));
-            if (!(i0 < 0)) goto L5;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L0;
-            goto L3;
-            L5:;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l2 = i0;
-            if (!(l2 == 0)) goto L9;
-            i0 = F_4.F1436(m, l1, 11308772, (l3 + 12));
-            if (!(i0 < 0)) goto L11;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L11:;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l2 = i0;
-            if (l2 == 0) goto L7;
-            L9:;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 136));
-            l4 = i0;
-            if (l4 == 0) goto L6;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l4, Tiii_i); i1 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l2, 0, l0); }
-            *(int*)(M + (uint)l3 + 12UL) = i1;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L6;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L6;
-            F_5.F1799(m, l2);
-            goto L6;
-            L7:;
-            *(int*)(M + (uint)l3 + 12UL) = 11253016;
-            i0 = F_4.F1442(m, l1, 11308772, 11253016);
-            if (i0 >= 0) goto L6;
-            l0 = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 == 0) goto L3;
-            goto L0;
-            L6:;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L12;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L12;
-            F_5.F1799(m, l1);
-            L12:;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l0 = i0;
-            goto L0;
-            L3:;
-            F_5.F1799(m, l1);
-            L0:;
-            m.G0 = (l3 + 16);
-            return l0;
-        }
-    }
-
-    internal static int F2433(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l4 = (i0 - 16);
-            m.G0 = l4;
-            if (!(l1 == 0)) goto L2;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8520442);
-            l3 = (-1);
-            goto L0;
-            L2:;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if (!((i0 & 1) != 0)) goto L4;
-            i1 = *(int*)(M + (uint)(l0 + 12));
-            *(int*)(M + (uint)l4) = i1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8686822, l4);
-            l3 = (-1);
-            goto L0;
-            L4:;
-            if (l1 == 11253016) goto L5;
-            i0 = F_5.F1844(m, l1);
-            if (i0 != 0) goto L5;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8528501);
-            l3 = (-1);
-            goto L0;
-            L5:;
-            l3 = (-1);
-            i0 = F_6.F2265(m, l0);
-            l2 = i0;
-            i0 = F_4.F1442(m, l2, 11308772, l1);
-            if (!(i0 < 0)) goto L7;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l2);
-            goto L0;
-            L7:;
-            if (l1 == 11253016) goto L8;
-            i0 = F_4.F1458(m, l2, 11308848, 0);
-            if (i0 != (-1)) goto L8;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L9;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L9;
-            F_5.F1799(m, l2);
-            L9:;
-            F_6.F2281(m, l0);
-            goto L0;
-            L8:;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L10;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L10;
-            F_5.F1799(m, l2);
-            L10:;
-            F_6.F2281(m, l0);
-            l3 = 0;
-            L0:;
-            m.G0 = (l4 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F2434(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            if (!(l0 == 11262916)) goto L2;
-            i0 = F_6.F2231(m, 0);
-            goto L0;
-            L2:;
-            i0 = F_6.F2264(m, l0);
-            i0 = F_4.F1436(m, i0, 11313580, (l1 + 12));
-            if (!(i0 == 0)) goto L4;
-            i0 = F_6.F2231(m, 0);
-            goto L0;
-            L4:;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            L0:;
-            l2 = i0;
-            m.G0 = (l1 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F2435(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_7.F2416(m, l0, l1, 8580977);
-            if (!(i0 == 0)) goto L1;
-            return (-1);
-            L1:;
-            i0 = F_6.F2264(m, l0);
-            i0 = F_4.F1442(m, i0, 11313580, l1);
-            l1 = i0;
-            if (!(l1 != 0)) goto L3;
-            i0 = l1;
-            goto L2;
-            L3:;
-            F_6.F2281(m, l0);
-            i0 = 0;
-            L2:;
-            return i0;
-        }
-    }
-
-    internal static void F2437(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l3 = i0;
-            if (!(l3 != 11262916)) goto L3;
-            *(int*)(M + (uint)l2 + 12UL) = 1;
-            *(int*)(M + (uint)l2 + 8UL) = 1;
-            i0 = F_6.F2297(m, l3, 11325284, (l2 + 12));
-            i0 = F_6.F2297(m, 11262916, 11325284, (l2 + 8));
-            i0 = *(int*)(M + (uint)l2 + 12UL);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)l2 + 8UL);
-            l4 = i0;
-            F_3.F1076(m, l4);
-            i0 = *(int*)(M + (uint)l2 + 12UL);
-            F_3.F1076(m, i0);
-            if ((uint)(l6 ^ l4) > (uint)1) goto L1;
-            L3:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            l3 = i0;
-            i0 = ((l3 > 0) ? l3 : 0);
-            l3 = (i0 + 1);
-            l1 = (l1 + 16);
-            l4 = (l0 + 172);
-            L4:;
-            l3 = (l3 - 1);
-            if (l3 == 0) goto L0;
-            i0 = *(int*)(M + (uint)l1);
-            l5 = i0;
-            i0 = (int)*(ushort*)(M + (uint)(l5 + 206));
-            if ((uint)i0 > (uint)29999) goto L1;
-            l1 = (l1 + 4);
-            i0 = *(int*)(M + (uint)l4);
-            i0 = F_6.F2292(m, i0, l0, l5);
-            if (i0 != 0) goto L4;
-            L1:;
-            F_6.F2280(m, l0, 0);
-            *(short*)(M + (uint)(l0 + 206)) = (short)30000;
-            i0 = (int)*(byte*)(M + (uint)(l0 + 85));
-            if ((i0 & 2) == 0) goto L0;
-            *(int*)(M + (uint)(l0 + 456)) = 0;
-            L0:;
-            m.G0 = (l2 + 16);
-            return;
-        }
-    }
-
-    internal static int F2438(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_7.F2439(m, i0);
-            l2 = i0;
-            if (!(l2 != 0)) goto L2;
-            i0 = F_7.F2440(m, l2);
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 136));
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            i2 = *(int*)(M + (uint)(l0 + 4));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l1, l0, i2); }
-            return i0;
-            L2:;
-            i0 = F_4.F1522(m, l0, l1);
-            return i0;
-            L0:;
-            F_7.F2441(m, l0);
-            return 0;
-        }
-    }
-
-    internal static int F2439(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            L0:;
-            l1 = l0;
-            i0 = *(int*)(M + (uint)(l1 + 128));
-            l0 = i0;
-            if (!(l0 == 0)) goto L2;
-            return 0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l1 + 144));
-            if (i0 == 0) goto L0;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 85));
-            if ((i0 & 2) != 0) goto L0;
-            return l1;
-        }
-    }
-
-    internal static int F2440(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_6.F2333(m, l0, 11309728);
-            l0 = i0;
-            if (!(l0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i0 = l0;
-            i1 = 0;
-            i2 = *(int*)(M + (uint)(l0 + 4));
-            i2 = *(int*)(M + (uint)(i2 + 140));
-            i2 = ((i2 != 0) ? 1 : 0);
-            i0 = ((i2 != 0) ? i0 : i1);
-            return i0;
-        }
-    }
-
-    internal static void F2441(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            F_42.F10170(m, l0, 8424558);
-            return;
-        }
-    }
-
-    internal static int F2442(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_7.F2439(m, i0);
-            l2 = i0;
-            if (!(l2 != 0)) goto L2;
-            i0 = F_7.F2440(m, l2);
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 140));
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l3, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l2, l0, l1); }
-            return i0;
-            L2:;
-            i0 = F_6.F2306(m, l0, l1);
-            return i0;
-            L0:;
-            F_7.F2441(m, l0);
-            return (-1);
-        }
-    }
-
-    internal static int F2443(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 104));
-            l1 = i0;
-            if (!(l1 == 0)) goto L1;
-            i0 = *(int*)(M + (uint)11216144);
-            F_16.F3716(m, i0, 8582405);
-            return 0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + l1));
-            l0 = i0;
-            i0 = ((l0 != 0) ? l0 : 11253016);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (!(l1 <= 1073741823)) goto L3;
-            *(int*)(M + (uint)l0) = (l1 + 1);
-            L3:;
-            return l0;
-        }
-    }
-
-    internal static int F2444(PythonModule m)
-    {
-        unchecked
-        {
-            int l0 = 0;
-            int i0 = 0;
-            i0 = F_17.F3951(m, 11318648);
-            l0 = i0;
-            if (l0 != 0) goto L0;
-            l0 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = F_17.F3987(m, 11318648);
-            l0 = i0;
-            L0:;
-            return l0;
-        }
-    }
-
-    internal static int F2445(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            i0 = F_3.F1294(m, l1);
-            l4 = i0;
-            if (!(l4 == (-1))) goto L2;
-            l1 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            l1 = 0;
-            i0 = F_5.F1817(m, l0, 11312444, (l3 + 12));
-            if (i0 < 0) goto L0;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            if (i0 == 0) goto L3;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = F_5.F1826(m, i0, 11312444);
-            l2 = i0;
-            if (!(l2 == 0)) goto L5;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l0);
-            goto L0;
-            L5:;
-            i0 = *(int*)(M + (uint)11608240);
-            i0 = *(int*)(M + (uint)(i0 + 8));
-            i0 = *(int*)(M + (uint)(i0 + 114588));
-            l5 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 > 1073741823) goto L6;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l2) = l1;
-            if (l1 != 0) goto L6;
-            F_5.F1799(m, l2);
-            L6:;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l1 = i0;
-            if (!(l2 != l5)) goto L8;
-            i0 = F_7.F2366(m, l1);
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l3 + 12UL);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l0);
-            goto L0;
-            L8:;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L3;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L3;
-            F_5.F1799(m, l1);
-            L3:;
-            i0 = F_7.F2446(m, l0, l4);
-            l1 = i0;
-            L0:;
-            m.G0 = (l3 + 16);
-            return l1;
-        }
-    }
-
-    internal static int F2446(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int l8 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l5 = (i0 - 160);
-            m.G0 = l5;
-            if (!(l1 >= 2)) goto L7;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 156));
-            if (!(i0 == 0)) goto L9;
-            i1 = *(int*)(M + (uint)(l1 + 12));
-            *(int*)(M + (uint)l5) = i1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8415378, l5);
-            goto L0;
-            L9:;
-            i0 = F_6.F2294(m, l0, 11310440);
-            l1 = i0;
-            if (!(l1 != 0)) goto L12;
-            i0 = F_7.F2366(m, l1);
-            l4 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L13;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L13;
-            F_5.F1799(m, l1);
-            L13:;
-            if (l4 == 0) goto L1;
-            i0 = *(int*)(M + (uint)(l4 + 4));
-            l1 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 87));
-            if (!((i0 & 4) == 0)) goto L15;
-            i1 = *(int*)(M + (uint)(l1 + 12));
-            *(int*)(M + (uint)l5 + 80UL) = i1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8683681, (l5 + 80));
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 != 0) goto L0;
-            goto L2;
-            L15:;
-            i0 = *(int*)(M + (uint)(l4 + 8));
-            l1 = i0;
-            if (!(l1 != 2)) goto L17;
-            *(int*)(M + (uint)l5 + 128UL) = l1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216040);
-            i0 = F_16.F3702(m, i0, 8549264, (l5 + 128));
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 == 0) goto L2;
-            goto L0;
-            L17:;
-            i0 = *(int*)(M + (uint)(l4 + 16));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (!(l1 <= 1073741823)) goto L19;
-            *(int*)(M + (uint)l2) = (l1 + 1);
-            L19:;
-            i0 = *(int*)(M + (uint)(l4 + 20));
-            l3 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l1 = i0;
-            if (!(l1 <= 1073741823)) goto L21;
-            *(int*)(M + (uint)l3) = (l1 + 1);
-            L21:;
-            i0 = *(int*)(M + (uint)l4);
-            l1 = i0;
-            if (l1 > 1073741823) goto L22;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l4) = l1;
-            if (l1 != 0) goto L22;
-            F_5.F1799(m, l4);
-            L22:;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            l1 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 87));
-            if (!((i0 & 4) == 0)) goto L24;
-            i1 = *(int*)(M + (uint)(l1 + 12));
-            *(int*)(M + (uint)l5 + 96UL) = i1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8683786, (l5 + 96));
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L25;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L25;
-            F_5.F1799(m, l2);
-            L25:;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 != 0) goto L0;
-            goto L3;
-            L24:;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            l1 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 87));
-            if (!((i0 & 32) != 0)) goto L27;
-            l1 = l2;
-            goto L10;
-            L27:;
-            i1 = *(int*)(M + (uint)(l1 + 12));
-            *(int*)(M + (uint)l5 + 112UL) = i1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8682536, (l5 + 112));
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L28;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L28;
-            F_5.F1799(m, l2);
-            L28:;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 == 0) goto L3;
-            goto L0;
-            L12:;
-            l1 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = F_6.F2294(m, l0, 11310404);
-            l3 = i0;
-            if (!(l3 != 0)) goto L30;
-            i0 = F_7.F2366(m, l3);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l3);
-            l4 = i0;
-            if (l4 > 1073741823) goto L31;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l3) = l4;
-            if (l4 != 0) goto L31;
-            F_5.F1799(m, l3);
-            L31:;
-            if (l2 == 0) goto L0;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            l1 = i0;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 87));
-            if (!((i0 & 4) != 0)) goto L33;
-            l1 = l2;
-            goto L10;
-            L33:;
-            i1 = *(int*)(M + (uint)(l1 + 12));
-            *(int*)(M + (uint)l5 + 64UL) = i1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8683735, (l5 - (-64)));
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l2);
-            goto L0;
-            L30:;
-            l3 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L10:;
-            i0 = F_7.F2444(m);
-            l4 = i0;
-            if (!(l4 == 0)) goto L35;
-            F_0.F116(m, l1);
-            F_0.F116(m, l3);
-            goto L1;
-            L35:;
-            if (!(l3 != 0)) goto L40;
-            i0 = *(int*)(M + (uint)(l3 + 8));
-            if (i0 != 0) goto L38;
-            L40:;
-            F_0.F116(m, l3);
-            i0 = F_5.F1826(m, l4, 11311896);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l4);
-            l3 = i0;
-            if (l3 > 1073741823) goto L41;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l4) = l3;
-            if (l3 != 0) goto L41;
-            F_5.F1799(m, l4);
-            L41:;
-            if (!(l2 == 0)) goto L43;
-            F_0.F116(m, l1);
-            goto L1;
-            L43:;
-            if (!(l1 != 0)) goto L45;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            goto L44;
-            L45:;
-            i0 = 0;
-            L44:;
-            l3 = i0;
-            i0 = F_6.F2231(m, (l3 + 1));
-            l4 = i0;
-            if (!(l4 == 0)) goto L47;
-            F_0.F116(m, l1);
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            goto L4;
-            L47:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l7 = i0;
-            i0 = *(int*)(M + (uint)l7);
-            l6 = i0;
-            if (!(l6 <= 1073741823)) goto L49;
-            *(int*)(M + (uint)l7) = (l6 + 1);
-            L49:;
-            l6 = 16;
-            *(int*)(M + (uint)(l4 + 16)) = l7;
-            i0 = ((l3 > 0) ? l3 : 0);
-            l3 = i0;
-            L50:;
-            if (l3 == 0) goto L37;
-            i0 = *(int*)(M + (uint)(l1 + l6));
-            l7 = i0;
-            i0 = *(int*)(M + (uint)l7);
-            l8 = i0;
-            if (!(l8 <= 1073741823)) goto L52;
-            *(int*)(M + (uint)l7) = (l8 + 1);
-            L52:;
-            *(int*)(M + (uint)((l4 + l6) + 4)) = l7;
-            l3 = (l3 - 1);
-            l6 = (l6 + 4);
-            goto L50;
-            L38:;
-            if (!(l1 != 0)) goto L54;
-            i0 = F_5.F1826(m, l4, 11311928);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l4);
-            l6 = i0;
-            if (l6 > 1073741823) goto L55;
-            l6 = (l6 - 1);
-            *(int*)(M + (uint)l4) = l6;
-            if (l6 != 0) goto L55;
-            F_5.F1799(m, l4);
-            L55:;
-            if (!(l2 == 0)) goto L57;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L58;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L58;
-            F_5.F1799(m, l1);
-            L58:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 == 0) goto L3;
-            goto L0;
-            L57:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l4 = i0;
-            *(int*)(M + (uint)l5 + 56UL) = l3;
-            *(int*)(M + (uint)l5 + 48UL) = l4;
-            *(int*)(M + (uint)l5 + 52UL) = l1;
-            i0 = F_6.F2236(m, 3, (l5 + 48));
-            l4 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l6 = i0;
-            if (l6 > 1073741823) goto L59;
-            l6 = (l6 - 1);
-            *(int*)(M + (uint)l1) = l6;
-            if (l6 != 0) goto L59;
-            F_5.F1799(m, l1);
-            L59:;
-            i0 = *(int*)(M + (uint)l3);
-            l1 = i0;
-            if (l1 > 1073741823) goto L60;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l3) = l1;
-            if (l1 != 0) goto L60;
-            F_5.F1799(m, l3);
-            L60:;
-            l6 = 0;
-            if (l4 != 0) goto L36;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 == 0) goto L4;
-            goto L0;
-            L54:;
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L61;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 != 0) goto L61;
-            F_5.F1799(m, l4);
-            L61:;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L62;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 != 0) goto L62;
-            F_5.F1799(m, l3);
-            L62:;
-            F_16.F3744(m, 8575993, 7714);
-            goto L1;
-            L37:;
-            F_0.F116(m, l1);
-            l6 = 0;
-            if (l1 != 0) goto L36;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            l1 = i0;
-            if ((l1 & 33554432) != 0) goto L36;
-            l6 = (((l1 ^ (-1)) >>> 29) & 1);
-            L36:;
-            i0 = F_7.F2363(m, l0, l6);
-            l6 = i0;
-            if (!(l6 == 0)) goto L64;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L65;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L65;
-            F_5.F1799(m, l2);
-            L65:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l4);
-            goto L0;
-            L64:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 2) == 0)) goto L69;
-            l3 = 11253016;
-            i0 = *(int*)(M + (uint)11253016);
-            l1 = i0;
-            if (l1 > 1073741823) goto L67;
-            *(int*)(M + (uint)11253016) = (l1 + 1);
-            goto L67;
-            L69:;
-            i0 = F_0.F263(m, l0);
-            l3 = i0;
-            if (l3 == 0) goto L66;
-            L67:;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 32) == 0)) goto L71;
-            l0 = 11253016;
-            i0 = *(int*)(M + (uint)11253016);
-            l1 = i0;
-            if (l1 > 1073741823) goto L5;
-            *(int*)(M + (uint)11253016) = (l1 + 1);
-            goto L5;
-            L71:;
-            i0 = F_2.F710(m, l0, 11323396);
-            l1 = i0;
-            if (!(l1 == 0)) goto L74;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L66;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 == 0) goto L72;
-            goto L66;
-            L74:;
-            i0 = F_0.F263(m, l1);
-            l0 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l7 = i0;
-            if (l7 > 1073741823) goto L75;
-            l7 = (l7 - 1);
-            *(int*)(M + (uint)l1) = l7;
-            if (l7 != 0) goto L75;
-            F_5.F1799(m, l1);
-            L75:;
-            if (l0 != 0) goto L5;
-            i0 = *(int*)(M + (uint)l3);
-            l0 = i0;
-            if (l0 > 1073741823) goto L66;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l3) = l0;
-            if (l0 != 0) goto L66;
-            L72:;
-            F_5.F1799(m, l3);
-            L66:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L76;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L76;
-            F_5.F1799(m, l2);
-            L76:;
-            i0 = *(int*)(M + (uint)l4);
-            l0 = i0;
-            if (l0 > 1073741823) goto L77;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l4) = l0;
-            if (l0 != 0) goto L77;
-            F_5.F1799(m, l4);
-            L77:;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)l6);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l6) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l6);
-            goto L0;
-            L7:;
-            i0 = F_7.F2444(m);
-            l2 = i0;
-            if (l2 == 0) goto L1;
-            *(int*)(M + (uint)l5 + 148UL) = l1;
-            *(int*)(M + (uint)l5 + 144UL) = l0;
-            i0 = F_1.F560(m, l2, 8394354, 8501298, (l5 + 144));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l2);
-            goto L0;
-            L5:;
-            *(int*)(M + (uint)(l5 + 32)) = l0;
-            *(int*)(M + (uint)l5 + 28UL) = l3;
-            *(int*)(M + (uint)l5 + 24UL) = l6;
-            *(int*)(M + (uint)l5 + 20UL) = l4;
-            *(int*)(M + (uint)l5 + 16UL) = l2;
-            i0 = F_6.F2236(m, 5, (l5 + 16));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l2);
-            l7 = i0;
-            if (l7 > 1073741823) goto L78;
-            l7 = (l7 - 1);
-            *(int*)(M + (uint)l2) = l7;
-            if (l7 != 0) goto L78;
-            F_5.F1799(m, l2);
-            L78:;
-            i0 = *(int*)(M + (uint)l4);
-            l2 = i0;
-            if (l2 > 1073741823) goto L79;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l4) = l2;
-            if (l2 != 0) goto L79;
-            F_5.F1799(m, l4);
-            L79:;
-            i0 = *(int*)(M + (uint)l6);
-            l2 = i0;
-            if (l2 > 1073741823) goto L80;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l6) = l2;
-            if (l2 != 0) goto L80;
-            F_5.F1799(m, l6);
-            L80:;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            if (l2 > 1073741823) goto L81;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (l2 != 0) goto L81;
-            F_5.F1799(m, l3);
-            L81:;
-            i0 = *(int*)(M + (uint)l0);
-            l2 = i0;
-            if (l2 > 1073741823) goto L0;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l0) = l2;
-            if (l2 != 0) goto L0;
-            F_5.F1799(m, l0);
-            goto L0;
-            L4:;
-            F_5.F1799(m, l2);
-            goto L0;
-            L3:;
-            F_5.F1799(m, l3);
-            goto L0;
-            L2:;
-            F_5.F1799(m, l4);
-            goto L0;
-            L1:;
-            l1 = 0;
-            L0:;
-            m.G0 = (l5 + 160);
-            return l1;
-        }
-    }
-
-    internal static int F2447(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_7.F2446(m, l0, 0);
-            return i0;
-        }
-    }
-
-    internal static int F2448(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            return 11253792;
-        }
-    }
-
-    internal static int F2449(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 16) == 0)) goto L2;
-            F_16.F3848(m, 8580657, 8405304, 8455318, l1);
-            l1 = 0;
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l1 + 8));
-            if (!(i0 > 0)) goto L4;
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i1 = *(int*)(M + (uint)(i1 + 12));
-            *(int*)(M + (uint)l2) = i1;
-            l1 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8580576, l2);
-            goto L0;
-            L4:;
-            i0 = F_5.F1809(m, l0);
-            l1 = i0;
-            L0:;
-            m.G0 = (l2 + 16);
-            return l1;
-        }
-    }
-
-    internal static int F2450(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 20));
-            l2 = i0;
-            if (!(l2 <= 0)) goto L1;
-            i0 = 0;
-            goto L0;
-            L1:;
-            i0 = *(int*)(M + (uint)(l0 + 8));
-            i0 = (i0 * l2);
-            L0:;
-            i1 = *(int*)(M + (uint)(l1 + 16));
-            i0 = F_3.F1287(m, (i0 + i1));
-            return i0;
-        }
-    }
-
-    internal static int F2451(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l1 = (i0 - 16);
-            m.G0 = l1;
-            *(int*)(M + (uint)l1 + 12UL) = 0;
-            *(int*)(M + (uint)l1 + 8UL) = 0;
-            i0 = F_5.F1817(m, l0, 11309728, (l1 + 12));
-            if (!(i0 >= 0)) goto L1;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            l2 = i0;
-            if (l2 == 0) goto L3;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 32) == 0)) goto L5;
-            i0 = *(int*)(M + (uint)l2);
-            l3 = i0;
-            if (l3 > 1073741823) goto L3;
-            l3 = (l3 - 1);
-            *(int*)(M + (uint)l2) = l3;
-            if (l3 != 0) goto L3;
-            F_5.F1799(m, l2);
-            goto L3;
-            L5:;
-            i0 = F_4.F1474(m, l2);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            l3 = i0;
-            *(int*)(M + (uint)l1 + 12UL) = l2;
-            i0 = *(int*)(M + (uint)l3);
-            l4 = i0;
-            if (l4 > 1073741823) goto L2;
-            l2 = (l4 - 1);
-            *(int*)(M + (uint)l3) = l2;
-            if (!(l2 == 0)) goto L7;
-            F_5.F1799(m, l3);
-            L7:;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            l2 = i0;
-            goto L2;
-            L3:;
-            i1 = F_4.F1408(m);
-            l2 = i1;
-            *(int*)(M + (uint)l1 + 12UL) = l2;
-            L2:;
-            if (!(l2 == 0)) goto L10;
-            l2 = 0;
-            goto L8;
-            L10:;
-            l2 = 0;
-            i0 = F_5.F1817(m, l0, 11309256, (l1 + 8));
-            if (i0 < 0) goto L8;
-            i0 = *(int*)(M + (uint)l1 + 8UL);
-            l0 = i0;
-            if (!(l0 != 0)) goto L12;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            i0 = F_7.F2412(m, i0, l0);
-            if (i0 < 0) goto L8;
-            L12:;
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            i0 = F_4.F1462(m, i0);
-            l2 = i0;
-            L8:;
-            i0 = *(int*)(M + (uint)l1 + 8UL);
-            F_0.F116(m, i0);
-            i0 = *(int*)(M + (uint)l1 + 12UL);
-            F_0.F116(m, i0);
-            L1:;
-            m.G0 = (l1 + 16);
-            return l2;
-        }
-    }
-
-    internal static int F2452(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10111(m, l0, 4);
-            return i0;
-        }
-    }
-
-    internal static int F2453(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 32);
-            m.G0 = l3;
-            if (!(l1 == 0)) goto L2;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8520409);
-            l4 = (-1);
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)(l2 + 84));
-            if (!(i0 >= 0)) goto L4;
-            i1 = *(int*)(M + (uint)(l2 + 12));
-            *(int*)(M + (uint)l3) = i1;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8415480, l3);
-            l4 = (-1);
-            goto L0;
-            L4:;
-            *(int*)(M + (uint)l3 + 24UL) = l1;
-            *(int*)(M + (uint)l3 + 20UL) = 8580807;
-            *(int*)(M + (uint)l3 + 16UL) = l0;
-            l4 = (-1);
-            i0 = F_22.F4807(m, 8581228, 8599356, (l3 + 16));
-            if (i0 < 0) goto L0;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l2 = i0;
-            i0 = F_6.F2291(m, l1, 11249372);
-            if (!(i0 != 0)) goto L7;
-            i0 = F_6.F2291(m, l2, 11249372);
-            if (i0 != 0) goto L5;
-            L7:;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 85));
-            if (!((i0 & 1) == 0)) goto L9;
-            i0 = (int)*(byte*)(M + (uint)(l2 + 85));
-            if ((i0 & 1) == 0) goto L5;
-            L9:;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8436414, 0);
-            goto L0;
-            L5:;
-            i0 = F_7.F2420(m, l2, l1, 8580807);
-            if (i0 == 0) goto L0;
-            i0 = (int)*(byte*)(M + (uint)(l2 + 84));
-            if (!((i0 & 4) != 0)) goto L11;
-            i0 = *(int*)(M + (uint)(l0 - 12));
-            l5 = i0;
-            if (!(l5 == 0)) goto L13;
-            i0 = F_4.F1518(m, l0);
-            l5 = i0;
-            if (l5 == 0) goto L0;
-            L13:;
-            i0 = F_4.F1530(m, l5, l0);
-            if (i0 < 0) goto L0;
-            L11:;
-            i0 = (int)*(byte*)(M + (uint)(l1 + 85));
-            if ((i0 & 2) == 0) goto L14;
-            i0 = *(int*)(M + (uint)l1);
-            l4 = i0;
-            if (l4 > 1073741823) goto L14;
-            *(int*)(M + (uint)l1) = (l4 + 1);
-            L14:;
-            *(int*)(M + (uint)(l0 + 4)) = l1;
-            i0 = (int)*(byte*)(M + (uint)(l2 + 85));
-            if ((i0 & 2) == 0) goto L15;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L15;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L15;
-            F_5.F1799(m, l2);
-            L15:;
-            l4 = 0;
-            i0 = F_19.F4346(m);
-            l0 = (i0 + 113872);
-            i0 = (int)*(byte*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 == 255) goto L0;
-            *(byte*)(M + (uint)l0) = (byte)(l1 + 1);
-            L0:;
-            m.G0 = (l3 + 32);
-            return l4;
-        }
-    }
-
-    internal static void F2454(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i2 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = *(int*)(M + (uint)(l0 + 8));
-            l2 = i0;
-            if (l2 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l0 + 12));
-            l3 = i0;
-            if (l3 == 0) goto L0;
-            i2 = *(int*)(M + (uint)(l2 + 4));
-            i2 = *(int*)(M + (uint)(i2 + 80));
-            i2 = *(int*)(M + (uint)(i2 + 4));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i2, Tii_); ((delegate*<object, int, int, void>)ce.Fn)(ce.Instance, l2, l1); }
-            i0 = *(int*)(M + (uint)(l2 + 32));
-            if (i0 == l3) goto L1;
-            i0 = *(int*)(M + (uint)(l3 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 80));
-            l2 = i0;
-            if (l2 == 0) goto L1;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            if (i0 != 1106) goto L1;
-            F_7.F2456(m, l3, l1);
-            L1:;
-            l2 = (l0 + 8);
-            i0 = *(int*)(M + (uint)l2);
-            l1 = i0;
-            if (l1 == 0) goto L2;
-            *(int*)(M + (uint)l2) = 0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L2;
-            l2 = (l2 - 1);
-            *(int*)(M + (uint)l1) = l2;
-            if (l2 != 0) goto L2;
-            F_5.F1799(m, l1);
-            L2:;
-            l1 = (l0 + 12);
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 == 0) goto L0;
-            *(int*)(M + (uint)l1) = 0;
-            i0 = *(int*)(M + (uint)l0);
-            l1 = i0;
-            if (l1 > 1073741823) goto L0;
-            l1 = (l1 - 1);
-            *(int*)(M + (uint)l0) = l1;
-            if (l1 != 0) goto L0;
-            F_5.F1799(m, l0);
-            L0:;
-            return;
-        }
-    }
-
-    internal static void F2455(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int l7 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            F_7.F2456(m, l0, l1);
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            l7 = i0;
-            i0 = *(int*)(M + (uint)(l7 + 172));
-            l5 = i0;
-            if (l5 == 0) goto L0;
-            i0 = *(int*)(M + (uint)(l5 + 8));
-            l6 = i0;
-            l2 = (l6 - 1);
-            i0 = ((l2 > 0) ? l2 : 0);
-            l2 = i0;
-            l3 = (l5 + 16);
-            L1:;
-            if (!(l2 != l4)) goto L4;
-            i1 = *(int*)(M + (uint)l3);
-            if (l7 != i1) goto L2;
-            l2 = l4;
-            L4:;
-            l4 = (l2 + 1);
-            if (l4 >= l6) goto L0;
-            l3 = (((l2 << 2) + l5) + 20);
-            L5:;
-            if (l4 >= l6) goto L0;
-            i0 = *(int*)(M + (uint)l3);
-            l2 = i0;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 84));
-            if (i0 >= 0) goto L7;
-            i0 = *(int*)(M + (uint)(l2 + 80));
-            l2 = i0;
-            if (l2 == 0) goto L7;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            l2 = i0;
-            if (l2 == 0) goto L7;
-            if (l2 != 1106) goto L6;
-            L7:;
-            l3 = (l3 + 4);
-            l4 = (l4 + 1);
-            goto L5;
-            L6:;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Tii_); ((delegate*<object, int, int, void>)ce.Fn)(ce.Instance, l0, l1); }
-            goto L0;
-            L2:;
-            l3 = (l3 + 4);
-            l4 = (l4 + 1);
-            goto L1;
-            L0:;
-            return;
-        }
-    }
-
-    internal static void F2456(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int l4 = 0;
-            int l5 = 0;
-            int l6 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 48);
-            m.G0 = l3;
-            i0 = F_16.F3724(m);
-            l6 = i0;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            l2 = i0;
-            i0 = *(int*)(M + (uint)(l2 + 4));
-            l5 = i0;
-            if (!(l5 == 11263536)) goto L3;
-            i0 = *(int*)(M + (uint)(l2 + 8));
-            l1 = i0;
-            if (l1 == 0) goto L0;
-            i0 = *(int*)(M + (uint)l1);
-            l2 = i0;
-            if (l2 > 1073741823) goto L1;
-            *(int*)(M + (uint)l1) = (l2 + 1);
-            goto L1;
-            L3:;
-            i0 = F_4.F1584(m, l1);
-            l1 = i0;
-            if (!(l1 == 0)) goto L5;
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i1 = *(int*)(M + (uint)(i1 + 12));
-            *(int*)(M + (uint)l3 + 32UL) = i1;
-            F_16.F3749(m, 8453778, (l3 + 32));
-            goto L0;
-            L5:;
-            l2 = (l1 + 20);
-            i1 = *(int*)(M + (uint)l2);
-            *(int*)(M + (uint)l2) = (i1 | 32);
-            L1:;
-            *(int*)(M + (uint)l3 + 44UL) = l1;
-            *(int*)(M + (uint)l3 + 40UL) = l0;
-            i0 = F_7.F2381(m, 11312512, (l3 + 40), 2);
-            l2 = i0;
-            if (!(l2 == 0)) goto L8;
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i1 = *(int*)(M + (uint)(i1 + 12));
-            *(int*)(M + (uint)l3 + 16UL) = i1;
-            F_16.F3749(m, 8453900, (l3 + 16));
-            goto L6;
-            L8:;
-            i0 = *(int*)(M + (uint)l2);
-            l4 = i0;
-            if (l4 > 1073741823) goto L6;
-            l4 = (l4 - 1);
-            *(int*)(M + (uint)l2) = l4;
-            if (l4 != 0) goto L6;
-            F_5.F1799(m, l2);
-            L6:;
-            if (l5 == 11263536) goto L9;
-            i0 = F_2.F710(m, l1, 11328064);
-            l2 = i0;
-            if (!(l2 == 0)) goto L11;
-            i1 = *(int*)(M + (uint)(l0 + 4));
-            i1 = *(int*)(M + (uint)(i1 + 12));
-            *(int*)(M + (uint)l3) = i1;
-            F_16.F3749(m, 8453778, l3);
-            goto L9;
-            L11:;
-            i0 = *(int*)(M + (uint)l2);
-            l0 = i0;
-            if (l0 > 1073741823) goto L9;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l2) = l0;
-            if (l0 != 0) goto L9;
-            F_5.F1799(m, l2);
-            L9:;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            F_16.F3704(m, l6);
-            m.G0 = (l3 + 48);
-            return;
-        }
-    }
-
-    internal static int F2457(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int i0 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i0 = F_6.F2299(m, l0, 11312552);
-            l1 = i0;
-            if (l1 != 0) goto L0;
-            l1 = 0;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            i0 = *(int*)(M + (uint)(i0 + 12));
-            l1 = i0;
-            *(int*)(M + (uint)l2 + 4UL) = l0;
-            *(int*)(M + (uint)l2) = l1;
-            i0 = F_7.F2690(m, 8613390, l2);
-            l1 = i0;
-            L0:;
-            m.G0 = (l2 + 16);
-            return l1;
-        }
-    }
-
-    internal static int F2458(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_7.F2459(m, l1, 0);
-            if (!(i0 != 0)) goto L1;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Ti_i); i0 = ((delegate*<object, int, int>)ce.Fn)(ce.Instance, l0); }
-            goto L0;
-            L1:;
-            i0 = 0;
-            L0:;
-            return i0;
-        }
-    }
-
-    internal static int F2459(PythonModule m, int l0, int l1)
-    {
-        unchecked
-        {
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            i0 = *(int*)(M + (uint)(l0 + 4));
-            if (!(i0 != 11261760)) goto L2;
-            i0 = *(int*)(M + (uint)11216412);
-            F_16.F3716(m, i0, 8534256);
-            goto L0;
-            L2:;
-            l3 = 1;
-            i1 = *(int*)(M + (uint)(l0 + 8));
-            l0 = i1;
-            if (l1 == l0) goto L0;
-            *(int*)(M + (uint)l2 + 8UL) = l0;
-            *(int*)(M + (uint)l2) = l1;
-            i1 = ((l1 != 0) ? 8698573 : 8454670);
-            *(int*)(M + (uint)l2 + 4UL) = i1;
-            l3 = 0;
-            i0 = *(int*)(M + (uint)11216016);
-            i0 = F_16.F3702(m, i0, 8550073, l2);
-            L0:;
-            m.G0 = (l2 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F2460(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int l1 = 0;
-            int l2 = 0;
-            int l3 = 0;
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l2 = (i0 - 16);
-            m.G0 = l2;
-            *(int*)(M + (uint)l2 + 12UL) = 0;
-            i0 = F_6.F2300(m, l0, 11310544, (l2 + 12));
-            l1 = i0;
-            i0 = *(int*)(M + (uint)l2 + 12UL);
-            i0 = ((l1 != 0) ? i0 : 1);
-            if (!(i0 != 0)) goto L2;
-            l3 = (-1);
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            i0 = F_5.F1823(m, l0);
-            l3 = i0;
-            goto L0;
-            L2:;
-            i0 = *(int*)(M + (uint)(l1 + 4));
-            i0 = (int)*(byte*)(M + (uint)(i0 + 87));
-            if (!((i0 & 1) == 0)) goto L4;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L5;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L5;
-            F_5.F1799(m, l1);
-            L5:;
-            i0 = *(int*)(M + (uint)11216016);
-            F_16.F3716(m, i0, 8468060);
-            l3 = (-1);
-            goto L0;
-            L4:;
-            i0 = F_3.F1295(m, l1);
-            l0 = i0;
-            if (l0 != (-1)) goto L6;
-            l0 = (-1);
-            i0 = F_16.F3717(m);
-            if (i0 == 0) goto L6;
-            F_16.F3726(m);
-            i1 = *(int*)(M + (uint)11243344);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)i1, Ti_i); i0 = ((delegate*<object, int, int>)ce.Fn)(ce.Instance, l1); }
-            l0 = i0;
-            L6:;
-            i0 = (((uint)l0 >= (uint)(-2)) ? (-2) : l0);
-            l3 = i0;
-            i0 = *(int*)(M + (uint)l1);
-            l0 = i0;
-            if (l0 > 1073741823) goto L0;
-            l0 = (l0 - 1);
-            *(int*)(M + (uint)l1) = l0;
-            if (l0 != 0) goto L0;
-            F_5.F1799(m, l1);
-            L0:;
-            m.G0 = (l2 + 16);
-            return l3;
-        }
-    }
-
-    internal static int F2461(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int i0 = 0;
-            i0 = F_7.F2459(m, l1, 0);
-            if (i0 == 0) goto L0;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Ti_i); i0 = ((delegate*<object, int, int>)ce.Fn)(ce.Instance, l0); }
-            l0 = i0;
-            if (!(l0 == (-1))) goto L2;
-            i0 = F_16.F3717(m);
-            if (i0 != 0) goto L0;
-            L2:;
-            i0 = F_3.F1287(m, l0);
-            l3 = i0;
-            L0:;
-            return l3;
-        }
-    }
-
-    internal static int F2462(PythonModule m, int l0, int l1, int l2, int l3)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Tiii_i); i0 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, l1, l3); }
-            return i0;
-        }
-    }
-
-    internal static int F2463(PythonModule m, int l0)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10171(m, l0, 11313380);
-            return i0;
-        }
-    }
-
-    internal static int F2464(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0, i1 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = F_7.F2459(m, l1, 1);
-            if (!(i0 == 0)) goto L1;
-            return 0;
-            L1:;
-            i1 = *(int*)(M + (uint)(l1 + 16));
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Tii_i); i0 = ((delegate*<object, int, int, int>)ce.Fn)(ce.Instance, l0, i1); }
-            return i0;
-        }
-    }
-
-    internal static int F2465(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int i0 = 0;
-            i0 = F_42.F10172(m, l0, l1, l2, 11313104, 11309632);
-            return i0;
-        }
-    }
-
-    internal static int F2466(PythonModule m, int l0, int l1, int l2)
-    {
-        unchecked
-        {
-            int l3 = 0;
-            int l4 = 0;
-            int i0 = 0, i2 = 0, i3 = 0, i4 = 0;
-            byte* M = m.Mem0.Base;
-            i0 = m.G0;
-            l3 = (i0 - 16);
-            m.G0 = l3;
-            *(int*)(M + (uint)l3) = (l3 + 12);
-            *(int*)(M + (uint)l3 + 4UL) = (l3 + 8);
-            i0 = F_17.F3862(m, l1, 8581235, 2, 2, l3);
-            if (i0 == 0) goto L0;
-            i0 = F_7.F2467(m, l0, l2, 8581235);
-            if (i0 == 0) goto L0;
-            i3 = *(int*)(M + (uint)l3 + 12UL);
-            i4 = *(int*)(M + (uint)l3 + 8UL);
-            { ref TableEntry ce = ref m.Tab0.Callee((uint)l2, Tiii_i); i2 = ((delegate*<object, int, int, int, int>)ce.Fn)(ce.Instance, l0, i3, i4); }
-            i0 = ((i2 >= 0) ? 11253016 : 0);
-            l4 = i0;
-            L0:;
-            m.G0 = (l3 + 16);
-            return l4;
         }
     }
 
