@@ -15,7 +15,7 @@
   <PropertyGroup>
     <IsPackable>true</IsPackable>
     <PackageId>PythonWasm2Cs</PackageId>
-    <Version>0.1.1</Version>
+    <Version>0.1.2</Version>
     <Authors>guitarrapc</Authors>
     <Description>CPython 3.14 as goccy/python-wasm builds it for WebAssembly, translated into C# by wasm2cs, with its standard library, the Wasm2Cs.Runtime it runs on and a WASI preview1 implementation (Wasm2Cs.Wasi) that gives the interpreter nothing of the host unless configured.</Description>
     <!-- CPython's license stack (LICENSE). What else the interpreter carries: THIRD-PARTY.md, licenses/. -->
@@ -38,7 +38,7 @@
     -->
     <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Runtime/Wasm2Cs.Runtime.csproj" PrivateAssets="all" />
     <ProjectReference Include="../../external/wasm2cs/src/Wasm2Cs.Wasi/Wasm2Cs.Wasi.csproj" PrivateAssets="all" />
-    <EmbeddedResource Include="Generated/PythonModule.data.deflate" LogicalName="PythonModule.data.deflate" />
+    <EmbeddedResource Include="Generated/PythonModule.data.bin" LogicalName="PythonModule.data.bin" />
     <EmbeddedResource Include="stdlib.zip" LogicalName="PythonWasm2Cs.stdlib.zip" />
   </ItemGroup>
   <ItemGroup>

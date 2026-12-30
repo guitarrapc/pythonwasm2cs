@@ -3577,10 +3577,9 @@ public sealed unsafe partial class PythonModule
 
     private static byte[] __LoadData()
     {
-        using var s = typeof(PythonModule).Assembly.GetManifestResourceStream("PythonModule.data.deflate") ?? throw new InvalidOperationException("embedded resource PythonModule.data.deflate is missing");
-        using var z = new System.IO.Compression.DeflateStream(s, System.IO.Compression.CompressionMode.Decompress);
-        var b = new byte[2627773];
-        z.ReadExactly(b);
+        using var s = typeof(PythonModule).Assembly.GetManifestResourceStream("PythonModule.data.bin") ?? throw new InvalidOperationException("embedded resource PythonModule.data.bin is missing");
+        var b = new byte[s.Length];
+        s.ReadExactly(b);
         return b;
     }
 
